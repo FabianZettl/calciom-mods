@@ -1,0 +1,10 @@
+[paket]
+id = "echte-wettbewerbe"
+name = "Echte Liga- und Pokalnamen"
+art = "vereine"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien."
+calciom = ">=0.7"
+beschreibung = "Die echten Namen der Ligen, Pokale und Wettbewerbe."
+hinweis = "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern."

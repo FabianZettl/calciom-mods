@@ -1,0 +1,10 @@
+[paket]
+id = "echte-presse"
+name = "Echte Presse"
+art = "presse"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Webseiten der Medienhäuser, eigene Recherche), keine Spieldateien."
+calciom = ">=0.7"
+beschreibung = "Echte Zeitungen, Sender, Podcasts und Journalisten statt der erfundenen."
+hinweis = "Enthält Namen echter Personen. CalcioM legt ihnen nur neutrale Texte in den Mund, Gerüchte bekommen eine erfundene Quelle. Namen und Marken gehören ihren Inhabern."

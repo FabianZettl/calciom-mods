@@ -1,0 +1,10 @@
+[paket]
+id = "echte-vereinsfuehrung"
+name = "Echte Vereinsführungen und Stadien"
+art = "vereine"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien."
+calciom = ">=0.7"
+beschreibung = "Präsidenten, Vorstände, Sportdirektoren, Stadion- und Trainingsgeländenamen der Vereine."
+hinweis = "Enthält Namen echter Personen und Orte, Stand der Wikipedia-Seiten vom 23.11.2026. Namen und Marken gehören ihren Inhabern."

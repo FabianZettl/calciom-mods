@@ -1,0 +1,146 @@
+{
+ "name": "CalcioM-Pakete",
+ "betreiber": "Fabian Zettl",
+ "pakete": [
+  {
+   "id": "echte-partnervereine",
+   "name": "Echte Partner- und Zweitvereine",
+   "art": "vereine",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, Vereinsseiten), keine Spieldateien.",
+   "calciom": ">=0.7",
+   "beschreibung": "Echte Kooperationen und zweite Mannschaften der Vereine.",
+   "hinweis": "Namen und Marken gehören ihren Inhabern.",
+   "groesse": 1629,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 399,
+     "sha256": "07459c39fe4cde49b692e4a2df4c3ccf18162128c7534c632cfe74f208fba191"
+    },
+    {
+     "pfad": "kooperationen.json",
+     "groesse": 620,
+     "sha256": "36f5cf2fe1ae0640f0d05bc13f8a2dbd3732ce917565389299365c8a4910d67d"
+    },
+    {
+     "pfad": "zweite_mannschaften.json",
+     "groesse": 610,
+     "sha256": "409d16c8b8de3284d417b427b365f44acd41c86c112ede570d33364189ecb7b1"
+    }
+   ]
+  },
+  {
+   "id": "echte-presse",
+   "name": "Echte Presse",
+   "art": "presse",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Webseiten der Medienhäuser, eigene Recherche), keine Spieldateien.",
+   "calciom": ">=0.7",
+   "beschreibung": "Echte Zeitungen, Sender, Podcasts und Journalisten statt der erfundenen.",
+   "hinweis": "Enthält Namen echter Personen. CalcioM legt ihnen nur neutrale Texte in den Mund, Gerüchte bekommen eine erfundene Quelle. Namen und Marken gehören ihren Inhabern.",
+   "groesse": 59527,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 533,
+     "sha256": "6bf5fda09d5d3849e32a0c367789af4441926241816eae68dc050037026a809a"
+    },
+    {
+     "pfad": "medienpool.json",
+     "groesse": 58994,
+     "sha256": "63d0d90aeb4d788db740ee47941bb6f7f4672459b1471e33452a3bd7e8f72654"
+    }
+   ]
+  },
+  {
+   "id": "echte-trainer",
+   "name": "Echte Trainer",
+   "art": "trainer",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, eigene Recherche), keine Spieldateien.",
+   "calciom": ">=0.7",
+   "beschreibung": "Echte Vereins- und Nationaltrainer mit Werdegang.",
+   "hinweis": "Enthält Namen echter Personen. Namen gehören ihren Inhabern.",
+   "groesse": 262971,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 391,
+     "sha256": "eaa659ae24e03c3dfc1af8fd6c2ae0ea39f2a4af983c84ce72866cc3813c98c4"
+    },
+    {
+     "pfad": "regeln/nationaltrainer.toml",
+     "groesse": 30882,
+     "sha256": "ea596e4cb411d0b1bec32ba964bc35b49fead71f3d7174a77c6941ce41404307"
+    },
+    {
+     "pfad": "trainer_zuordnung.json",
+     "groesse": 404,
+     "sha256": "8a32c45005be940a3ae7902a88f34cea5349bcdecdc76a2c75857f1942f5ac17"
+    },
+    {
+     "pfad": "trainerbank.json",
+     "groesse": 231294,
+     "sha256": "34f110811c2854b63954d5967aef59cff7c09683f18c73c6c86ae0f8113c9adb"
+    }
+   ]
+  },
+  {
+   "id": "echte-vereinsfuehrung",
+   "name": "Echte Vereinsführungen und Stadien",
+   "art": "vereine",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
+   "calciom": ">=0.7",
+   "beschreibung": "Präsidenten, Vorstände, Sportdirektoren, Stadion- und Trainingsgeländenamen der Vereine.",
+   "hinweis": "Enthält Namen echter Personen und Orte, Stand der Wikipedia-Seiten vom 23.11.2026. Namen und Marken gehören ihren Inhabern.",
+   "groesse": 500261,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 508,
+     "sha256": "74a71878707c03c26c842b8754fbfb13a8e9b19e87ce851d617c05fbb01f7cc5"
+    },
+    {
+     "pfad": "vereinsfuehrung.toml",
+     "groesse": 499753,
+     "sha256": "dff6e848165ce6b84a360f38259bab4799ec9f8be53f58d8dd5a7fdc023c218c"
+    }
+   ]
+  },
+  {
+   "id": "echte-wettbewerbe",
+   "name": "Echte Liga- und Pokalnamen",
+   "art": "vereine",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
+   "calciom": ">=0.7",
+   "beschreibung": "Die echten Namen der Ligen, Pokale und Wettbewerbe.",
+   "hinweis": "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern.",
+   "groesse": 8375,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 418,
+     "sha256": "6cfd9f62e6ef569b8e38202771a21e69416f23cc4e8c3c5049fbcff35d022f0f"
+    },
+    {
+     "pfad": "regeln/pokalnamen.toml",
+     "groesse": 3756,
+     "sha256": "184fa4f5e4984086576cd0e3789e73cfe545773e41dea706ec19620c82f1e514"
+    },
+    {
+     "pfad": "wettbewerbsnamen.json",
+     "groesse": 4201,
+     "sha256": "c25bc43291d4cf78292596a35c585dff4f517c22e99f6e7452901c76759d5371"
+    }
+   ]
+  }
+ ]
+}

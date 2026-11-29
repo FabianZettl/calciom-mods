@@ -1,0 +1,10 @@
+[paket]
+id = "echte-trainer"
+name = "Echte Trainer"
+art = "trainer"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, eigene Recherche), keine Spieldateien."
+calciom = ">=0.7"
+beschreibung = "Echte Vereins- und Nationaltrainer mit Werdegang."
+hinweis = "Enthält Namen echter Personen. Namen gehören ihren Inhabern."

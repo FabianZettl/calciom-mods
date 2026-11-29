@@ -1,0 +1,8 @@
+name: Pakete prüfen
+on: [push, pull_request]
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I tools/katalog.py && git diff --exit-code katalog.json

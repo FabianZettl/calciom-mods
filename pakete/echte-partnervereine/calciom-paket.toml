@@ -1,0 +1,10 @@
+[paket]
+id = "echte-partnervereine"
+name = "Echte Partner- und Zweitvereine"
+art = "vereine"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, Vereinsseiten), keine Spieldateien."
+calciom = ">=0.7"
+beschreibung = "Echte Kooperationen und zweite Mannschaften der Vereine."
+hinweis = "Namen und Marken gehören ihren Inhabern."
