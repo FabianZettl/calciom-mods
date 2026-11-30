@@ -9,8 +9,9 @@ Datenpakete für [CalcioM](https://github.com/FabianZettl/calciom). CalcioM selb
 | `echte-wettbewerbe` | echte Liga-, Pokal- und Wettbewerbsnamen |
 | `echte-trainer` | echte Vereins- und Nationaltrainer |
 | `echte-partnervereine` | echte Kooperationen und zweite Mannschaften |
+| `realistischer-spielplan` | echte Paarungen und Termine 2026/27 von acht Ligen, aus openfootball (CC0), ab CalcioM 0.8.1 |
 
-**Nur Daten.** Keine Programme, keine Skripte und nie Dateien aus Football Life, PES, eFootball oder FC (Datenbanken, CPKs, Gesichter, Trikots). Namen und Marken gehören ihren Inhabern. Die Daten stammen aus öffentlichen Quellen (vor allem Wikipedia) und sind nur zum privaten Gebrauch gedacht.
+**Nur Daten.** Keine Programme, keine Skripte und nie Dateien aus Football Life, PES, eFootball oder FC (Datenbanken, CPKs, Gesichter, Trikots). Namen und Marken gehören ihren Inhabern. Die Daten stammen aus öffentlichen Quellen (vor allem Wikipedia und openfootball) und sind nur zum privaten Gebrauch gedacht.
 
 ## Format
 
