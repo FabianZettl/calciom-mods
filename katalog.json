@@ -146,18 +146,18 @@
    "id": "realistischer-spielplan",
    "name": "Realistischer Spielplan 26/27",
    "art": "spielplan",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "autor": "Fabian Zettl",
    "lizenz": "CC0. Termine aus openfootball (football.json, gemeinfrei). Nur Datum, Uhrzeit und Paarung, keine Ergebnisse und keine Spieldateien.",
-   "calciom": ">=0.8.1",
+   "calciom": ">=0.9",
    "beschreibung": "Die echten Paarungen und Termine 2026/27 von Bundesliga, Premier League, Championship, LaLiga, Serie A, Ligue 1, Eredivisie und Liga Portugal. Gilt für neue Karrieren in der ersten Saison.",
-   "hinweis": "Wirkt erst ab CalcioM 0.8.1 und nur in neuen Karrieren. Fehlt in der Quelle eine Uhrzeit, setzt CalcioM sie nach dem Muster der Liga. Termine der Europa League, Conference League und Länderspielpausen sind nicht amtlich geprüft.",
-   "groesse": 58658,
+   "hinweis": "Wirkt erst ab CalcioM 0.9 und nur in neuen Karrieren. Fehlt in der Quelle eine Uhrzeit, setzt CalcioM sie nach dem Muster der Liga. Termine der Europa League, Conference League und Länderspielpausen sind nicht amtlich geprüft.",
+   "groesse": 58654,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 750,
-     "sha256": "f679376843a2dbe5b2a287dec04d72fb089763b0597c383ad53bd07e34f23fb9"
+     "groesse": 746,
+     "sha256": "9bb1b0c1306e561e3f32e02088891ecba422bf37fd4be60d9cfa82b68b7ccc32"
     },
     {
      "pfad": "spielplan.json",
