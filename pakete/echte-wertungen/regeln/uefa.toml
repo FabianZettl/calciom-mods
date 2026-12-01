@@ -1,0 +1,2246 @@
+# UEFA-Wertungen und Europapokal-Teilnehmer der Saison 2026/27 (Paket echte-wertungen).
+# Quellen, Stand 1.12.2026: kassiesa.net/uefa (Verbands- und Vereinskoeffizienten je Saison, nach UEFA),
+# en.wikipedia.org (2026–27 UEFA Champions League / Europa League / Conference League league phase),
+# footballdatabase.com (Klub-Weltrangliste, die ersten 100, Stand 1.12.2026; unsicher: Anbieterwertung, keine amtliche Liste).
+# Die laufende Saison 2026/27 steht nicht hier: sie wird in der Karriere gespielt.
+
+# Punkte der Verbände 2022/23, 2023/24, 2024/25, 2025/26. Russland ist gesperrt, die UEFA rechnet mit einem Ersatzwert.
+[land_jahre]
+"England" = [23.0, 17.375, 29.464, 28.68]
+"Italien" = [22.357, 21.0, 21.875, 19.0]
+"Spanien" = [16.571, 16.062, 23.892, 22.093]
+"Deutschland" = [17.125, 19.357, 18.421, 21.785]
+"Frankreich" = [12.583, 16.25, 17.928, 18.321]
+"Portugal" = [12.5, 11.0, 16.25, 20.5]
+"Niederlande" = [13.5, 10.0, 15.25, 9.979]
+"Belgien" = [14.2, 14.4, 15.65, 11.4]
+"Türkei" = [11.8, 12.0, 10.3, 11.075]
+"Tschechien" = [6.75, 13.5, 10.55, 11.025]
+"Griechenland" = [2.125, 11.4, 12.687, 14.2]
+"Polen" = [7.75, 6.875, 11.75, 15.75]
+"Dänemark" = [5.9, 8.5, 7.656, 12.25]
+"Norwegen" = [5.75, 8.0, 11.812, 8.05]
+"Zypern" = [5.1, 3.75, 10.562, 12.156]
+"Schweiz" = [8.5, 5.2, 7.05, 6.2]
+"Österreich" = [4.9, 4.8, 9.65, 4.1]
+"Schottland" = [3.5, 6.4, 9.25, 5.0]
+"Schweden" = [6.25, 1.875, 11.375, 5.0]
+"Kroatien" = [3.375, 5.875, 5.875, 7.031]
+"Israel" = [6.25, 8.75, 2.875, 2.875]
+"Ungarn" = [5.875, 4.5, 6.625, 7.437]
+"Ukraine" = [5.7, 4.1, 3.6, 8.312]
+"Serbien" = [5.375, 1.4, 3.725, 5.75]
+"Rumänien" = [6.25, 3.25, 7.75, 5.75]
+"Slowenien" = [2.125, 3.875, 9.093, 6.375]
+"Aserbaidschan" = [4.0, 5.875, 2.875, 5.812]
+"Russland" = [4.333, 4.333, 4.333, 4.333]
+"Slowakei" = [6.0, 5.0, 4.625, 2.625]
+"Bulgarien" = [4.5, 4.375, 3.625, 5.187]
+"Irland" = [3.375, 1.5, 5.343, 4.25]
+"Island" = [3.0, 3.833, 4.562, 3.625]
+"Armenien" = [2.375, 2.25, 4.375, 4.187]
+"Moldau" = [3.75, 2.0, 2.125, 1.5]
+"Finnland" = [2.625, 1.75, 2.25, 3.625]
+"Kosovo" = [2.875, 3.0, 2.0, 3.781]
+"Kasachstan" = [1.125, 3.125, 3.0, 3.625]
+"Bosnien-Herzegowina" = [2.0, 2.25, 4.531, 3.312]
+"Lettland" = [2.75, 1.625, 3.875, 2.0]
+"Färöer" = [2.25, 2.75, 1.5, 1.75]
+"Malta" = [2.625, 1.5, 1.0, 2.0]
+"Liechtenstein" = [6.5, 0.5, 0.5, 1.0]
+"Estland" = [1.166, 0.125, 1.625, 1.625]
+"Albanien" = [0.875, 2.125, 1.25, 2.25]
+"Nordmazedonien" = [1.625, 1.5, 0.666, 3.343]
+"Litauen" = [2.375, 1.125, 1.375, 1.125]
+"Nordirland" = [1.25, 1.125, 1.5, 1.75]
+"Gibraltar" = [0.875, 0.166, 1.5, 3.333]
+"Andorra" = [0.666, 1.666, 1.0, 2.0]
+"Belarus" = [0.625, 1.75, 1.875, 2.125]
+"Luxemburg" = [1.125, 2.25, 1.25, 0.75]
+"Montenegro" = [1.0, 1.333, 2.5, 1.0]
+"Georgien" = [1.125, 1.25, 1.25, 1.125]
+"Wales" = [1.166, 0.625, 2.0, 0.333]
+"San Marino" = [0.833, 0.333, 0.666, 0.833]
+
+# Summe für CalcioM 0.9.0, das die Jahre noch nicht liest (vier Spielzeiten, auf fünf hochgerechnet)
+[land]
+"England" = 123.149
+"Italien" = 105.29
+"Spanien" = 98.272
+"Deutschland" = 95.86
+"Frankreich" = 81.353
+"Portugal" = 75.312
+"Niederlande" = 60.911
+"Belgien" = 69.562
+"Türkei" = 56.469
+"Tschechien" = 52.281
+"Griechenland" = 50.515
+"Polen" = 52.656
+"Dänemark" = 42.882
+"Norwegen" = 42.015
+"Zypern" = 39.46
+"Schweiz" = 33.688
+"Österreich" = 29.312
+"Schottland" = 30.188
+"Schweden" = 30.625
+"Kroatien" = 27.695
+"Israel" = 25.938
+"Ungarn" = 30.546
+"Ukraine" = 27.14
+"Serbien" = 20.312
+"Rumänien" = 28.75
+"Slowenien" = 26.835
+"Aserbaidschan" = 23.203
+"Russland" = 21.665
+"Slowakei" = 22.812
+"Bulgarien" = 22.109
+"Irland" = 18.085
+"Island" = 18.775
+"Armenien" = 16.484
+"Moldau" = 11.719
+"Finnland" = 12.812
+"Kosovo" = 14.57
+"Kasachstan" = 13.594
+"Bosnien-Herzegowina" = 15.116
+"Lettland" = 12.812
+"Färöer" = 10.312
+"Malta" = 8.906
+"Liechtenstein" = 10.625
+"Estland" = 5.676
+"Albanien" = 8.125
+"Nordmazedonien" = 8.918
+"Litauen" = 7.5
+"Nordirland" = 7.031
+"Gibraltar" = 7.343
+"Andorra" = 6.665
+"Belarus" = 7.969
+"Luxemburg" = 6.719
+"Montenegro" = 7.291
+"Georgien" = 5.938
+"Wales" = 5.155
+"San Marino" = 3.331
+
+[teilnehmer]
+saison = 2026
+cl = ["Paris Saint-Germain", "Bayern München", "Real Madrid CF", "Liverpool FC", "Inter Milan", "Manchester City", "Arsenal FC", "FC Barcelona", "Atlético Madrid", "Borussia Dortmund", "AS Roma", "Sporting CP", "Aston Villa FC", "FC Porto", "Manchester United", "Club Brugge KV", "Real Betis", "PSV Eindhoven", "Feyenoord Rotterdam", "LOSC Lille", "FK Bodø/Glimt", "SSC Napoli", "RB Leipzig", "Villarreal CF", "Fenerbahçe SK", "Shakhtar Donetsk", "Galatasaray SK", "Slavia Prague", "Slovan Bratislava", "VfB Stuttgart", "AEK Athens", "LASK Linz", "Como 1907", "RC Lens", "Viking FK", "Sabah FK"]
+el = ["Bayer 04 Leverkusen", "SL Benfica", "Juventus FC", "AC Milan", "Olympique Lyonnais", "AZ Alkmaar", "Olympiakos Piraeus", "Real Sociedad", "Olympique Marseille", "Ferencváros TC", "FC Viktoria Plzeň", "Union Saint Gilloise", "GNK Dinamo Zagreb", "FC Red Bull Salzburg", "Celtic FC", "AC Sparta Prague", "Stade Rennais FC", "RSC Anderlecht", "SK Sturm Graz", "Lech Poznan", "Crystal Palace FC", "AFC Bournemouth", "Sunderland AFC", "NK Celje", "Jagiellonia Bialystok", "Omonia Nicosia", "Celta de Vigo", "TSG 1899 Hoffenheim", "Beşiktaş JK", "Torreense", "Hapoel Be'er-Sheva", "NEC Nijmegen", "OFI Crete", "Lillestrøm SK", "Levski Sofia", "Ararat-Armenia Yerevan"]
+uecl = ["Atalanta BC", "Sporting Braga", "Ajax Amsterdam", "SC Freiburg", "AS Monaco", "FC København", "FC Midtjylland", "FK Crvena Zvezda", "KAA Gent", "Panathinaikos FC", "Pafos FC", "Brighton & Hove Albion", "FC Lugano", "Getafe CF", "Kuopion Palloseura", "FC Twente", "Lincoln Red Imps FC", "FK Borac Banja Luka", "Sint-Truiden VV", "SK Brann", "Heart of Midlothian", "Qaırat Almaty", "Trabzonspor", "U Craiova 1948 CS", "Riga FC", "HNK Hajduk Split", "FK Jablonec", "FC Nordsjælland", "Aarhus GF", "FC Thun", "CSKA 1948 Sofia", "FK Kauno Žalgiris", "Mjällby AIF", "Iberia 1999 Tbilisi", "KF Egnatia"]
+
+# Vereine: Punkte je Saison wie oben (uefa), Punkte der Klub-Weltrangliste (welt).
+
+[[klub]]
+name = "Bayern München"
+land = "Deutschland"
+id = 127
+uefa = [27.0, 28.0, 27.25, 39.25]
+welt = 2031.0
+
+[[klub]]
+name = "Arsenal FC"
+land = "England"
+id = 101
+uefa = [17.0, 22.0, 36.0, 44.0]
+welt = 2062.0
+
+[[klub]]
+name = "Real Madrid CF"
+land = "Spanien"
+id = 109
+uefa = [29.0, 34.0, 24.5, 27.0]
+welt = 1987.0
+
+[[klub]]
+name = "Paris Saint-Germain"
+land = "Frankreich"
+id = 114
+uefa = [19.0, 23.0, 33.5, 37.5]
+welt = 2064.0
+
+[[klub]]
+name = "Inter Milan"
+land = "Italien"
+id = 119
+uefa = [29.0, 20.0, 40.25, 19.75]
+welt = 1941.0
+
+[[klub]]
+name = "Manchester City"
+land = "England"
+id = 173
+uefa = [33.0, 28.0, 14.75, 22.75]
+welt = 1906.0
+
+[[klub]]
+name = "FC Barcelona"
+land = "Spanien"
+id = 108
+uefa = [9.0, 23.0, 36.25, 30.0]
+welt = 2045.0
+
+[[klub]]
+name = "Liverpool FC"
+land = "England"
+id = 103
+uefa = [19.0, 20.0, 29.5, 28.5]
+welt = 1902.0
+
+[[klub]]
+name = "Bayer 04 Leverkusen"
+land = "Deutschland"
+id = 128
+uefa = [19.0, 29.0, 23.25, 19.75]
+welt = 1785.0
+
+[[klub]]
+name = "Borussia Dortmund"
+land = "Deutschland"
+id = 126
+uefa = [18.0, 29.0, 27.75, 16.0]
+welt = 1905.0
+
+[[klub]]
+name = "Atlético Madrid"
+land = "Spanien"
+id = 172
+uefa = [8.0, 24.0, 26.5, 27.25]
+welt = 1874.0
+
+[[klub]]
+name = "Aston Villa FC"
+land = "England"
+id = 107
+uefa = [0.0, 17.0, 30.25, 35.75]
+welt = 1828.0
+
+[[klub]]
+name = "Tottenham Hotspur"
+land = "England"
+id = 179
+uefa = [18.0, 0.0, 32.25, 26.75]
+welt = 1721.0
+
+[[klub]]
+name = "ACF Fiorentina"
+land = "Italien"
+id = 124
+uefa = [20.0, 22.0, 20.0, 14.25]
+
+[[klub]]
+name = "AS Roma"
+land = "Italien"
+id = 125
+uefa = [22.0, 21.0, 14.5, 17.25]
+welt = 1893.0
+
+[[klub]]
+name = "Chelsea FC"
+land = "England"
+id = 102
+uefa = [21.0, 0.0, 30.0, 23.25]
+welt = 1706.0
+
+[[klub]]
+name = "FC Porto"
+land = "Portugal"
+id = 192
+uefa = [18.0, 19.0, 9.75, 24.0]
+welt = 1816.0
+
+[[klub]]
+name = "SL Benfica"
+land = "Portugal"
+id = 191
+uefa = [25.0, 14.0, 18.75, 12.25]
+welt = 1836.0
+
+[[klub]]
+name = "Club Brugge KV"
+land = "Belgien"
+id = 269
+uefa = [17.0, 21.0, 15.75, 14.5]
+welt = 1786.0
+
+[[klub]]
+name = "Sporting CP"
+land = "Portugal"
+id = 193
+uefa = [14.0, 12.0, 14.5, 27.5]
+welt = 1842.0
+
+[[klub]]
+name = "Atalanta BC"
+land = "Italien"
+id = 234
+uefa = [0.0, 28.0, 21.0, 19.0]
+welt = 1679.0
+
+[[klub]]
+name = "Real Betis"
+land = "Spanien"
+id = 194
+uefa = [16.0, 6.0, 19.25, 22.25]
+welt = 1791.0
+
+[[klub]]
+name = "PSV Eindhoven"
+land = "Niederlande"
+id = 118
+uefa = [11.0, 17.0, 21.25, 12.0]
+welt = 1789.0
+
+[[klub]]
+name = "AC Milan"
+land = "Italien"
+id = 121
+uefa = [24.0, 16.0, 19.0, 0.0]
+welt = 1800.0
+
+[[klub]]
+name = "Manchester United"
+land = "England"
+id = 100
+uefa = [19.0, 7.0, 32.5, 0.0]
+welt = 1726.0
+
+[[klub]]
+name = "SC Freiburg"
+land = "Deutschland"
+id = 227
+uefa = [15.0, 13.0, 0.0, 28.5]
+welt = 1767.0
+
+[[klub]]
+name = "Eintracht Frankfurt"
+land = "Deutschland"
+id = 226
+uefa = [16.0, 7.0, 23.0, 9.0]
+welt = 1642.0
+
+[[klub]]
+name = "Olympiakos Piraeus"
+land = "Griechenland"
+id = 133
+uefa = [3.0, 17.0, 18.5, 15.75]
+welt = 1722.0
+
+[[klub]]
+name = "SSC Napoli"
+land = "Italien"
+id = 327
+uefa = [25.0, 17.0, 0.0, 12.0]
+welt = 1746.0
+
+[[klub]]
+name = "Fenerbahçe SK"
+land = "Türkei"
+id = 197
+uefa = [17.0, 14.0, 11.25, 10.5]
+welt = 1717.0
+
+[[klub]]
+name = "Juventus FC"
+land = "Italien"
+id = 120
+uefa = [17.0, 0.0, 16.25, 19.0]
+welt = 1778.0
+
+[[klub]]
+name = "LOSC Lille"
+land = "Frankreich"
+id = 213
+uefa = [0.0, 17.0, 24.0, 10.75]
+welt = 1698.0
+
+[[klub]]
+name = "Shakhtar Donetsk"
+land = "Ukraine"
+id = 1232
+uefa = [11.0, 10.0, 11.0, 18.25]
+welt = 1655.0
+
+[[klub]]
+name = "SS Lazio"
+land = "Italien"
+id = 122
+uefa = [6.0, 18.0, 26.0, 0.0]
+welt = 1829.0
+
+[[klub]]
+name = "AZ Alkmaar"
+land = "Niederlande"
+id = 242
+uefa = [19.0, 4.0, 12.5, 14.38]
+
+[[klub]]
+name = "FK Bodø/Glimt"
+land = "Norwegen"
+id = 5253
+uefa = [3.0, 8.0, 21.0, 17.0]
+welt = 1754.0
+
+[[klub]]
+name = "Ferencváros TC"
+land = "Ungarn"
+id = 2375
+uefa = [12.0, 9.0, 10.0, 17.25]
+welt = 1656.0
+
+[[klub]]
+name = "Union Saint Gilloise"
+land = "Belgien"
+id = 5220
+uefa = [19.0, 8.0, 9.0, 12.0]
+welt = 1759.0
+
+[[klub]]
+name = "West Ham United"
+land = "England"
+id = 105
+uefa = [29.0, 19.0, 0.0, 0.0]
+welt = 1684.0
+
+[[klub]]
+name = "Real Sociedad"
+land = "Spanien"
+id = 196
+uefa = [16.0, 18.0, 14.0, 0.0]
+welt = 1655.0
+
+[[klub]]
+name = "FC Viktoria Plzeň"
+land = "Tschechien"
+auch = ["Viktoria Plzeň"]
+uefa = [4.0, 17.0, 13.25, 13.75]
+
+[[klub]]
+name = "Sporting Braga"
+land = "Portugal"
+id = 1974
+uefa = [7.0, 7.0, 7.0, 26.75]
+welt = 1650.0
+
+[[klub]]
+name = "Feyenoord Rotterdam"
+land = "Niederlande"
+id = 117
+uefa = [17.0, 8.0, 18.0, 4.0]
+welt = 1637.0
+
+[[klub]]
+name = "Olympique Lyonnais"
+land = "Frankreich"
+id = 181
+uefa = [0.0, 0.0, 22.75, 22.0]
+welt = 1709.0
+
+[[klub]]
+name = "RB Leipzig"
+land = "Deutschland"
+id = 5010
+uefa = [18.0, 18.0, 8.0, 0.0]
+welt = 1794.0
+
+[[klub]]
+name = "FC København"
+land = "Dänemark"
+id = 1207
+uefa = [7.0, 15.0, 7.38, 12.0]
+
+[[klub]]
+name = "FC Midtjylland"
+land = "Dänemark"
+id = 2069
+uefa = [8.0, 2.5, 9.25, 21.5]
+welt = 1643.0
+
+[[klub]]
+name = "AS Monaco"
+land = "Frankreich"
+id = 112
+uefa = [9.0, 0.0, 17.0, 15.0]
+welt = 1700.0
+
+[[klub]]
+name = "Rangers FC"
+land = "Schottland"
+id = 132
+uefa = [4.0, 14.0, 19.25, 3.0]
+
+[[klub]]
+name = "Athletic Bilbao"
+land = "Spanien"
+id = 258
+uefa = [0.0, 0.0, 26.75, 12.0]
+welt = 1647.0
+
+[[klub]]
+name = "Galatasaray SK"
+land = "Türkei"
+id = 130
+uefa = [0.0, 8.0, 12.75, 17.75]
+welt = 1784.0
+
+[[klub]]
+name = "Olympique Marseille"
+land = "Frankreich"
+id = 113
+uefa = [8.0, 18.0, 0.0, 12.0]
+welt = 1664.0
+
+[[klub]]
+name = "Celtic FC"
+land = "Schottland"
+id = 131
+uefa = [6.0, 7.0, 16.0, 9.0]
+welt = 1629.0
+
+[[klub]]
+name = "GNK Dinamo Zagreb"
+land = "Kroatien"
+id = 1203
+uefa = [7.0, 9.0, 14.0, 7.5]
+welt = 1637.0
+
+[[klub]]
+name = "Ajax Amsterdam"
+land = "Niederlande"
+id = 116
+uefa = [8.0, 5.0, 13.25, 10.0]
+welt = 1711.0
+
+[[klub]]
+name = "PAOK Thessaloniki"
+land = "Griechenland"
+id = 1212
+uefa = [1.5, 15.0, 7.75, 11.0]
+welt = 1630.0
+
+[[klub]]
+name = "Villarreal CF"
+land = "Spanien"
+id = 267
+uefa = [12.0, 16.0, 0.0, 7.0]
+welt = 1718.0
+
+[[klub]]
+name = "Slavia Prague"
+land = "Tschechien"
+id = 5189
+uefa = [6.0, 15.0, 4.0, 9.0]
+welt = 1666.0
+
+[[klub]]
+name = "FK Qarabağ"
+land = "Aserbaidschan"
+id = 4326
+uefa = [6.0, 11.0, 3.0, 13.75]
+
+[[klub]]
+name = "AC Sparta Prague"
+land = "Tschechien"
+id = 175
+uefa = [1.5, 10.0, 9.0, 12.75]
+
+[[klub]]
+name = "Djurgårdens IF"
+land = "Schweden"
+uefa = [13.0, 1.5, 17.5, 0.0]
+
+[[klub]]
+name = "FK Crvena Zvezda"
+land = "Serbien"
+id = 1223
+uefa = [4.0, 5.0, 10.0, 12.5]
+welt = 1715.0
+
+[[klub]]
+name = "Bologna FC"
+land = "Italien"
+id = 186
+uefa = [0.0, 0.0, 11.0, 19.75]
+welt = 1702.0
+
+[[klub]]
+name = "Slovan Bratislava"
+land = "Slowakei"
+id = 4344
+uefa = [12.0, 8.0, 6.0, 4.0]
+
+[[klub]]
+name = "Newcastle United"
+land = "England"
+id = 106
+uefa = [0.0, 8.0, 0.0, 21.75]
+welt = 1741.0
+
+[[klub]]
+name = "Panathinaikos FC"
+land = "Griechenland"
+id = 198
+uefa = [2.0, 3.0, 11.0, 13.25]
+welt = 1637.0
+
+[[klub]]
+name = "Legia Warszawa"
+land = "Polen"
+id = 1756
+uefa = [0.0, 9.0, 15.5, 4.0]
+
+[[klub]]
+name = "RSC Anderlecht"
+land = "Belgien"
+id = 174
+uefa = [12.0, 0.0, 13.75, 2.5]
+
+[[klub]]
+name = "KAA Gent"
+land = "Belgien"
+id = 1196
+uefa = [11.0, 10.0, 7.0, 0.0]
+
+[[klub]]
+name = "RB Salzburg"
+land = "Österreich"
+id = 1586
+auch = ["FC Red Bull Salzburg"]
+uefa = [9.0, 7.0, 8.0, 4.0]
+
+[[klub]]
+name = "VfB Stuttgart"
+land = "Deutschland"
+id = 231
+uefa = [0.0, 0.0, 13.0, 14.5]
+welt = 1742.0
+
+[[klub]]
+name = "Lech Poznan"
+land = "Polen"
+id = 2126
+uefa = [14.0, 2.0, 0.0, 11.25]
+
+[[klub]]
+name = "Sevilla FC"
+land = "Spanien"
+id = 265
+uefa = [21.0, 6.0, 0.0, 0.0]
+
+[[klub]]
+name = "Ludogorets Razgrad"
+land = "Bulgarien"
+id = 4355
+uefa = [5.0, 9.0, 4.0, 7.75]
+
+[[klub]]
+name = "SK Rapid Wien"
+land = "Österreich"
+uefa = [2.5, 2.5, 18.25, 2.5]
+
+[[klub]]
+name = "KRC Genk"
+land = "Belgien"
+id = 1195
+uefa = [0.0, 7.0, 0.0, 18.0]
+
+[[klub]]
+name = "SK Sturm Graz"
+land = "Österreich"
+id = 2081
+uefa = [6.0, 4.0, 10.0, 5.0]
+
+[[klub]]
+name = "Pafos FC"
+land = "Zypern"
+id = 9001
+uefa = [0.0, 0.0, 11.12, 13.0]
+
+[[klub]]
+name = "FCSB"
+land = "Rumänien"
+id = 1216
+uefa = [2.5, 2.0, 14.5, 5.0]
+
+[[klub]]
+name = "Maccabi Tel-Aviv"
+land = "Israel"
+uefa = [2.5, 14.0, 4.0, 3.0]
+
+[[klub]]
+name = "Nottingham Forest"
+land = "England"
+id = 389
+uefa = [0.0, 0.0, 0.0, 23.0]
+welt = 1740.0
+
+[[klub]]
+name = "NK Celje"
+land = "Slowenien"
+uefa = [0.0, 2.5, 9.5, 11.0]
+
+[[klub]]
+name = "AEK Athens"
+land = "Griechenland"
+id = 270
+uefa = [0.0, 3.0, 2.0, 17.5]
+welt = 1655.0
+
+[[klub]]
+name = "FC Basel 1893"
+land = "Schweiz"
+id = 1706
+uefa = [17.0, 1.5, 0.0, 4.0]
+
+[[klub]]
+name = "Rayo Vallecano"
+land = "Spanien"
+id = 370
+uefa = [0.0, 0.0, 0.0, 22.0]
+welt = 1658.0
+
+[[klub]]
+name = "Jagiellonia Bialystok"
+land = "Polen"
+id = 5269
+uefa = [0.0, 0.0, 14.0, 8.0]
+
+[[klub]]
+name = "Crystal Palace FC"
+land = "England"
+id = 382
+uefa = [0.0, 0.0, 0.0, 21.88]
+welt = 1628.0
+
+[[klub]]
+name = "BSC Young Boys"
+land = "Schweiz"
+id = 1950
+uefa = [2.5, 7.0, 6.0, 6.0]
+
+[[klub]]
+name = "RC Strasbourg Alsace"
+land = "Frankreich"
+id = 4213
+uefa = [0.0, 0.0, 0.0, 21.5]
+
+[[klub]]
+name = "FC Lugano"
+land = "Schweiz"
+id = 4965
+uefa = [2.0, 3.0, 14.25, 2.0]
+
+[[klub]]
+name = "Stade Rennais FC"
+land = "Frankreich"
+id = 218
+uefa = [11.0, 10.0, 0.0, 0.0]
+welt = 1656.0
+
+[[klub]]
+name = "AEK Larnaca FC"
+land = "Zypern"
+uefa = [4.0, 2.0, 1.5, 12.75]
+
+[[klub]]
+name = "OGC Nice"
+land = "Frankreich"
+id = 217
+uefa = [14.0, 0.0, 3.0, 3.0]
+
+[[klub]]
+name = "Molde FK"
+land = "Norwegen"
+id = 5242
+uefa = [5.0, 7.0, 7.75, 0.0]
+
+[[klub]]
+name = "Rakow Czestochowa"
+land = "Polen"
+id = 5288
+uefa = [2.5, 3.0, 0.0, 14.25]
+
+[[klub]]
+name = "Istanbul Başakşehir FK"
+land = "Türkei"
+id = 1995
+uefa = [12.0, 0.0, 5.0, 2.5]
+
+[[klub]]
+name = "Vitória Sport Clube"
+land = "Portugal"
+id = 1804
+uefa = [2.0, 1.5, 15.25, 0.0]
+
+[[klub]]
+name = "FC Union Berlin"
+land = "Deutschland"
+id = 4140
+uefa = [12.0, 6.0, 0.0, 0.0]
+
+[[klub]]
+name = "FSV Mainz 05"
+land = "Deutschland"
+id = 436
+uefa = [0.0, 0.0, 0.0, 17.5]
+
+[[klub]]
+name = "Omonia Nicosia"
+land = "Zypern"
+id = 2185
+uefa = [3.0, 2.0, 5.38, 6.88]
+welt = 1643.0
+
+[[klub]]
+name = "Shamrock Rovers"
+land = "Irland"
+uefa = [2.5, 1.5, 9.88, 3.0]
+
+[[klub]]
+name = "Stade Brestois"
+land = "Frankreich"
+id = 1329
+uefa = [0.0, 0.0, 16.75, 0.0]
+
+[[klub]]
+name = "NK Olimpija Ljubljana"
+land = "Slowenien"
+uefa = [1.5, 4.0, 8.38, 2.5]
+
+[[klub]]
+name = "Celta de Vigo"
+land = "Spanien"
+id = 195
+uefa = [0.0, 0.0, 0.0, 16.25]
+
+[[klub]]
+name = "HNK Rijeka"
+land = "Kroatien"
+uefa = [1.5, 2.5, 2.5, 9.62]
+
+[[klub]]
+name = "Brighton & Hove Albion"
+land = "England"
+id = 377
+uefa = [0.0, 16.0, 0.0, 0.0]
+welt = 1857.0
+
+[[klub]]
+name = "FK Partizan"
+land = "Serbien"
+id = 272
+uefa = [8.0, 2.5, 2.5, 2.0]
+
+[[klub]]
+name = "APOEL Nicosia"
+land = "Zypern"
+uefa = [2.5, 2.5, 9.75, 0.0]
+
+[[klub]]
+name = "FC CFR 1907 Cluj"
+land = "Rumänien"
+uefa = [8.0, 1.5, 2.5, 2.5]
+
+[[klub]]
+name = "Maccabi Haifa"
+land = "Israel"
+uefa = [6.0, 5.0, 1.5, 2.0]
+
+[[klub]]
+name = "FC Twente"
+land = "Niederlande"
+id = 250
+uefa = [2.5, 2.5, 8.5, 0.0]
+welt = 1660.0
+
+[[klub]]
+name = "HŠK Zrinjski Mostar"
+land = "Bosnien-Herzegowina"
+uefa = [2.5, 3.0, 2.5, 5.25]
+
+[[klub]]
+name = "Cercle Brugge"
+land = "Belgien"
+id = 2009
+uefa = [0.0, 0.0, 12.75, 0.0]
+
+[[klub]]
+name = "RC Lens"
+land = "Frankreich"
+id = 182
+uefa = [0.0, 10.0, 2.5, 0.0]
+welt = 1654.0
+
+[[klub]]
+name = "Dynamo Kyiv"
+land = "Ukraine"
+id = 134
+uefa = [3.0, 2.5, 3.0, 4.0]
+
+[[klub]]
+name = "SK Brann"
+land = "Norwegen"
+uefa = [0.0, 2.5, 2.5, 7.25]
+
+[[klub]]
+name = "FC Drita Gjilan"
+land = "Kosovo"
+uefa = [1.5, 1.5, 2.5, 6.62]
+
+[[klub]]
+name = "Víkingur Reykjavík"
+land = "Island"
+uefa = [2.0, 1.0, 6.75, 2.0]
+
+[[klub]]
+name = "FK Borac Banja Luka"
+land = "Bosnien-Herzegowina"
+uefa = [1.0, 1.5, 8.12, 1.0]
+
+[[klub]]
+name = "Beşiktaş JK"
+land = "Türkei"
+id = 273
+uefa = [0.0, 3.0, 6.0, 2.5]
+
+[[klub]]
+name = "Hapoel Be'er-Sheva"
+land = "Israel"
+uefa = [6.0, 2.0, 2.0, 1.5]
+
+[[klub]]
+name = "Heart of Midlothian"
+land = "Schottland"
+id = 1221
+uefa = [4.0, 2.5, 5.0, 0.0]
+
+[[klub]]
+name = "Kuopion Palloseura"
+land = "Finnland"
+uefa = [2.0, 1.5, 1.5, 6.5]
+
+[[klub]]
+name = "Samsunspor"
+land = "Türkei"
+id = 5361
+uefa = [0.0, 0.0, 0.0, 11.12]
+
+[[klub]]
+name = "Lincoln Red Imps FC"
+land = "Gibraltar"
+uefa = [1.5, 2.0, 2.5, 5.0]
+
+[[klub]]
+name = "Servette FC"
+land = "Schweiz"
+uefa = [0.0, 6.0, 2.5, 2.5]
+
+[[klub]]
+name = "FC RFS"
+land = "Lettland"
+id = 2092
+uefa = [2.5, 1.5, 4.0, 2.5]
+
+[[klub]]
+name = "FK Astana"
+land = "Kasachstan"
+uefa = [1.5, 3.0, 4.0, 2.0]
+
+[[klub]]
+name = "Breiðablik"
+land = "Island"
+uefa = [2.0, 2.5, 1.5, 4.0]
+
+[[klub]]
+name = "FC Ballkani"
+land = "Kosovo"
+uefa = [3.0, 3.0, 2.0, 2.0]
+
+[[klub]]
+name = "FC Lausanne-Sport"
+land = "Schweiz"
+uefa = [0.0, 0.0, 0.0, 10.0]
+
+[[klub]]
+name = "HJK Helsinki"
+land = "Finnland"
+id = 1733
+uefa = [3.0, 2.5, 3.0, 1.5]
+
+[[klub]]
+name = "Malmö FF"
+land = "Schweden"
+id = 1702
+auch = ["AFC Malmö"]
+uefa = [3.0, 0.0, 4.0, 3.0]
+
+[[klub]]
+name = "Pyunik Yerevan"
+land = "Armenien"
+uefa = [4.0, 2.0, 2.5, 1.5]
+
+[[klub]]
+name = "Sivasspor"
+land = "Türkei"
+uefa = [10.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Toulouse FC"
+land = "Frankreich"
+id = 221
+uefa = [0.0, 10.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Noah Yerevan"
+land = "Armenien"
+uefa = [0.0, 0.0, 3.0, 6.75]
+
+[[klub]]
+name = "Klaksvíkar Ítróttarfelag"
+land = "Färöer"
+uefa = [2.0, 3.0, 2.5, 2.0]
+
+[[klub]]
+name = "Zalgiris Vilnius"
+land = "Litauen"
+id = 199
+uefa = [4.0, 2.5, 1.5, 1.5]
+
+[[klub]]
+name = "KF Shkëndija Tetovo"
+land = "Nordmazedonien"
+uefa = [2.0, 1.0, 1.0, 5.38]
+
+[[klub]]
+name = "U Craiova 1948 CS"
+land = "Rumänien"
+uefa = [2.5, 0.0, 1.5, 5.0]
+
+[[klub]]
+name = "BK Häcken"
+land = "Schweden"
+uefa = [0.0, 3.0, 2.5, 3.0]
+
+[[klub]]
+name = "FC Spartak Trnava"
+land = "Slowakei"
+uefa = [2.0, 2.5, 2.0, 2.0]
+
+[[klub]]
+name = "HNK Hajduk Split"
+land = "Kroatien"
+id = 2525
+uefa = [2.5, 2.0, 2.0, 2.0]
+
+[[klub]]
+name = "IF Elfsborg"
+land = "Schweden"
+id = 5325
+uefa = [1.5, 0.0, 7.0, 0.0]
+
+[[klub]]
+name = "NK Maribor"
+land = "Slowenien"
+uefa = [2.5, 2.0, 2.5, 1.5]
+
+[[klub]]
+name = "Qaırat Almaty"
+land = "Kasachstan"
+uefa = [1.5, 0.0, 0.0, 7.0]
+
+[[klub]]
+name = "Royal Antwerp FC"
+land = "Belgien"
+id = 5191
+uefa = [2.5, 6.0, 0.0, 0.0]
+
+[[klub]]
+name = "Trabzonspor"
+land = "Türkei"
+id = 1945
+uefa = [6.0, 0.0, 2.5, 0.0]
+
+[[klub]]
+name = "Ħamrun Spartans FC"
+land = "Malta"
+uefa = [2.5, 2.0, 1.5, 2.5]
+
+[[klub]]
+name = "FK TSC Bačka Topola"
+land = "Serbien"
+uefa = [0.0, 3.0, 5.12, 0.0]
+
+[[klub]]
+name = "1. FC Heidenheim 1846"
+land = "Deutschland"
+uefa = [0.0, 0.0, 8.12, 0.0]
+
+[[klub]]
+name = "FC Nantes"
+land = "Frankreich"
+id = 216
+uefa = [8.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK Austria Wien"
+land = "Österreich"
+uefa = [2.5, 2.0, 1.5, 2.0]
+
+[[klub]]
+name = "Girona FC"
+land = "Spanien"
+id = 2187
+uefa = [0.0, 0.0, 8.0, 0.0]
+
+[[klub]]
+name = "Riga FC"
+land = "Lettland"
+uefa = [2.0, 2.0, 1.5, 2.5]
+
+[[klub]]
+name = "Silkeborg IF"
+land = "Dänemark"
+id = 5225
+uefa = [4.0, 0.0, 2.0, 2.0]
+
+[[klub]]
+name = "Aberdeen FC"
+land = "Schottland"
+id = 1219
+uefa = [0.0, 5.0, 0.0, 2.5]
+
+[[klub]]
+name = "Linfield"
+land = "Nordirland"
+uefa = [2.5, 1.5, 1.0, 2.5]
+
+[[klub]]
+name = "St. Patrick's Athletic"
+land = "Irland"
+uefa = [2.0, 1.0, 2.5, 2.0]
+
+[[klub]]
+name = "The New Saints"
+land = "Wales"
+uefa = [1.5, 1.5, 2.5, 1.5]
+welt = 1688.0
+
+[[klub]]
+name = "TSG 1899 Hoffenheim"
+land = "Deutschland"
+id = 4126
+uefa = [0.0, 0.0, 7.0, 0.0]
+welt = 1657.0
+
+[[klub]]
+name = "Ararat-Armenia Yerevan"
+land = "Armenien"
+uefa = [1.5, 1.5, 2.0, 2.0]
+
+[[klub]]
+name = "FC Nordsjælland"
+land = "Dänemark"
+id = 1208
+uefa = [0.0, 7.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Vaduz"
+land = "Liechtenstein"
+uefa = [2.5, 1.0, 1.5, 2.0]
+
+[[klub]]
+name = "FC Zorya Luhansk"
+land = "Ukraine"
+uefa = [2.0, 5.0, 0.0, 0.0]
+
+[[klub]]
+name = "Larne"
+land = "Nordirland"
+uefa = [1.0, 1.5, 2.5, 2.0]
+
+[[klub]]
+name = "Levski Sofia"
+land = "Bulgarien"
+uefa = [2.0, 2.5, 0.0, 2.5]
+
+[[klub]]
+name = "SK Sigma Olomouc"
+land = "Tschechien"
+auch = ["Sigma Olomouc"]
+uefa = [0.0, 0.0, 0.0, 6.62]
+
+[[klub]]
+name = "Aris Limassol FC"
+land = "Zypern"
+auch = ["Aris Limassol"]
+uefa = [1.5, 3.0, 0.0, 2.0]
+
+[[klub]]
+name = "Brøndby IF"
+land = "Dänemark"
+id = 1832
+uefa = [2.0, 0.0, 2.0, 2.5]
+
+[[klub]]
+name = "F91 Dudelange"
+land = "Luxemburg"
+uefa = [2.5, 1.5, 1.5, 1.0]
+
+[[klub]]
+name = "FC Differdange 03"
+land = "Luxemburg"
+uefa = [1.0, 1.5, 1.5, 2.5]
+
+[[klub]]
+name = "FC Dinamo Minsk"
+land = "Belarus"
+uefa = [1.5, 1.0, 2.5, 1.5]
+
+[[klub]]
+name = "Go Ahead Eagles"
+land = "Niederlande"
+id = 346
+uefa = [0.0, 0.0, 1.5, 5.0]
+
+[[klub]]
+name = "Paide Linnameeskond"
+land = "Estland"
+uefa = [2.0, 1.0, 2.0, 1.5]
+
+[[klub]]
+name = "FCI Levadia Tallinn"
+land = "Estland"
+uefa = [1.5, 1.0, 1.5, 2.0]
+welt = 1675.0
+
+[[klub]]
+name = "FC Flora Tallinn"
+land = "Estland"
+uefa = [1.0, 2.0, 2.0, 1.0]
+welt = 1629.0
+
+[[klub]]
+name = "FC Köln"
+land = "Deutschland"
+id = 4137
+uefa = [6.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Neman Grodno"
+land = "Belarus"
+uefa = [0.0, 2.0, 1.5, 2.5]
+
+[[klub]]
+name = "FK Budućnost Podgorica"
+land = "Montenegro"
+uefa = [1.5, 1.5, 1.5, 1.5]
+
+[[klub]]
+name = "FK Partizani"
+land = "Albanien"
+uefa = [1.0, 2.5, 1.5, 1.0]
+
+[[klub]]
+name = "LASK Linz"
+land = "Österreich"
+id = 2078
+uefa = [0.0, 3.0, 3.0, 0.0]
+
+[[klub]]
+name = "Sabah FK"
+land = "Aserbaidschan"
+id = 9011
+uefa = [0.0, 2.0, 2.0, 2.0]
+
+[[klub]]
+name = "Víkingur Gøta"
+land = "Färöer"
+uefa = [1.5, 1.0, 1.5, 2.0]
+
+[[klub]]
+name = "Aris Thessaloniki"
+land = "Griechenland"
+id = 1948
+uefa = [2.0, 2.0, 0.0, 1.5]
+
+[[klub]]
+name = "NK Osijek"
+land = "Kroatien"
+uefa = [1.5, 2.0, 2.0, 0.0]
+
+[[klub]]
+name = "Puskás Akadémia"
+land = "Ungarn"
+uefa = [1.5, 0.0, 2.5, 1.5]
+
+[[klub]]
+name = "Zira Futbol Klubu"
+land = "Aserbaidschan"
+uefa = [1.5, 0.0, 2.5, 1.5]
+
+[[klub]]
+name = "Apollon Limassol FC"
+land = "Zypern"
+auch = ["Apollon Limassol"]
+uefa = [5.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Zürich"
+land = "Schweiz"
+uefa = [3.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "FK Panevėžys"
+land = "Litauen"
+uefa = [1.0, 1.5, 2.5, 0.0]
+
+[[klub]]
+name = "Hibernian FC"
+land = "Schottland"
+id = 1222
+uefa = [0.0, 2.5, 0.0, 2.5]
+
+[[klub]]
+name = "Iberia 1999 Tbilisi"
+land = "Georgien"
+uefa = [1.5, 0.0, 2.0, 1.5]
+
+[[klub]]
+name = "Wolfsberger AC"
+land = "Österreich"
+uefa = [2.5, 0.0, 0.0, 2.5]
+
+[[klub]]
+name = "Dila Gori"
+land = "Georgien"
+uefa = [1.0, 2.0, 0.0, 1.5]
+
+[[klub]]
+name = "FC Baník Ostrava"
+land = "Tschechien"
+auch = ["Baník Ostrava"]
+uefa = [0.0, 0.0, 2.0, 2.5]
+
+[[klub]]
+name = "FC DAC 1904 Dunajská Streda"
+land = "Slowakei"
+auch = ["DAC Dunajská Streda"]
+uefa = [2.0, 1.0, 1.5, 0.0]
+
+[[klub]]
+name = "FC Stockholm"
+land = "Schweden"
+uefa = [2.5, 0.0, 0.0, 2.0]
+
+[[klub]]
+name = "FK Auda"
+land = "Lettland"
+uefa = [0.0, 1.5, 2.0, 1.0]
+
+[[klub]]
+name = "FK Dečić Tuzi"
+land = "Montenegro"
+uefa = [1.0, 0.0, 2.0, 1.5]
+
+[[klub]]
+name = "FK Kauno Žalgiris"
+land = "Litauen"
+uefa = [1.0, 1.5, 0.0, 2.0]
+
+[[klub]]
+name = "FK Sutjeska Nikšić"
+land = "Montenegro"
+uefa = [1.5, 1.5, 0.0, 1.5]
+
+[[klub]]
+name = "FK Čukarički Beograd"
+land = "Serbien"
+uefa = [2.0, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "KF Egnatia"
+land = "Albanien"
+uefa = [0.0, 1.0, 1.5, 2.0]
+
+[[klub]]
+name = "Magpies FCB"
+land = "Gibraltar"
+uefa = [1.0, 1.0, 1.5, 1.0]
+
+[[klub]]
+name = "Ordabasy Shymkent"
+land = "Kasachstan"
+uefa = [0.0, 1.5, 2.0, 1.0]
+
+[[klub]]
+name = "Paksi Futball Club"
+land = "Ungarn"
+uefa = [0.0, 0.0, 2.5, 2.0]
+
+[[klub]]
+name = "Rosenborg BK"
+land = "Norwegen"
+uefa = [0.0, 2.0, 0.0, 2.5]
+
+[[klub]]
+name = "Sepsi OSK"
+land = "Rumänien"
+uefa = [2.0, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "Torpedo Kutaisi"
+land = "Georgien"
+uefa = [0.0, 1.5, 1.5, 1.5]
+
+[[klub]]
+name = "Videoton FC Fehérvár"
+land = "Ungarn"
+uefa = [2.5, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Viking FK"
+land = "Norwegen"
+id = 5249
+uefa = [2.5, 0.0, 0.0, 2.0]
+
+[[klub]]
+name = "1. FC Slovácko"
+land = "Tschechien"
+auch = ["Slovácko"]
+uefa = [4.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Crusaders"
+land = "Nordirland"
+uefa = [1.5, 1.5, 1.0, 0.0]
+
+[[klub]]
+name = "Derry City"
+land = "Irland"
+uefa = [1.0, 2.0, 1.0, 0.0]
+
+[[klub]]
+name = "Dinamo Batumi"
+land = "Georgien"
+uefa = [1.5, 1.0, 1.5, 0.0]
+
+[[klub]]
+name = "Dundee United"
+land = "Schottland"
+id = 1220
+uefa = [2.0, 0.0, 0.0, 2.0]
+
+[[klub]]
+name = "FC BATE Borisov"
+land = "Belarus"
+auch = ["BATE-2 Borisov"]
+uefa = [1.5, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "FC Polissya Zhytomyr"
+land = "Ukraine"
+uefa = [0.0, 0.0, 1.5, 2.5]
+
+[[klub]]
+name = "FC St. Gallen"
+land = "Schweiz"
+uefa = [0.0, 0.0, 4.0, 0.0]
+
+[[klub]]
+name = "FC Struga Trim-Lum"
+land = "Nordmazedonien"
+uefa = [0.0, 2.5, 1.5, 0.0]
+
+[[klub]]
+name = "FC Torpedo-BelAZ Zhodino"
+land = "Belarus"
+uefa = [0.0, 1.5, 1.0, 1.5]
+
+[[klub]]
+name = "FK Mladá Boleslav"
+land = "Tschechien"
+auch = ["Mladá Boleslav"]
+uefa = [0.0, 0.0, 4.0, 0.0]
+
+[[klub]]
+name = "FK Sarajevo"
+land = "Bosnien-Herzegowina"
+uefa = [0.0, 1.0, 1.5, 1.5]
+
+[[klub]]
+name = "Floriana FC"
+land = "Malta"
+uefa = [1.0, 0.0, 1.5, 1.5]
+
+[[klub]]
+name = "Gżira United FC"
+land = "Malta"
+uefa = [2.0, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "MFK Ružomberok"
+land = "Slowakei"
+uefa = [1.5, 0.0, 2.5, 0.0]
+
+[[klub]]
+name = "Shelbourne F.C."
+land = "Irland"
+uefa = [0.0, 0.0, 1.5, 2.5]
+
+[[klub]]
+name = "St Joseph's FC"
+land = "Gibraltar"
+uefa = [1.5, 0.0, 1.0, 1.5]
+
+[[klub]]
+name = "Urartu Yerevan"
+land = "Armenien"
+uefa = [0.0, 1.5, 1.5, 1.0]
+
+[[klub]]
+name = "Beitar Jerusalem"
+land = "Israel"
+uefa = [0.0, 1.5, 0.0, 2.0]
+
+[[klub]]
+name = "Botev Plovdiv"
+land = "Bulgarien"
+uefa = [1.5, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "CSKA 1948 Sofia"
+land = "Bulgarien"
+auch = ["CSKA Sofia"]
+uefa = [0.0, 1.5, 2.0, 0.0]
+
+[[klub]]
+name = "Cliftonville"
+land = "Nordirland"
+uefa = [1.0, 0.0, 1.5, 1.0]
+
+[[klub]]
+name = "Dinamo Tbilisi"
+land = "Georgien"
+uefa = [1.0, 1.5, 1.0, 0.0]
+
+[[klub]]
+name = "FK Vojvodina Novi Sad"
+land = "Serbien"
+uefa = [0.0, 1.5, 2.0, 0.0]
+
+[[klub]]
+name = "Hammarby IF"
+land = "Schweden"
+uefa = [0.0, 1.5, 0.0, 2.0]
+
+[[klub]]
+name = "Hibernians FC"
+land = "Malta"
+uefa = [2.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "Ilves"
+land = "Finnland"
+uefa = [0.0, 0.0, 2.0, 1.5]
+
+[[klub]]
+name = "KA Akureyri"
+land = "Island"
+uefa = [0.0, 2.0, 0.0, 1.5]
+
+[[klub]]
+name = "Pogoń Szczecin"
+land = "Polen"
+uefa = [1.5, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "Cherno More Varna"
+land = "Bulgarien"
+uefa = [0.0, 0.0, 1.5, 1.5]
+
+[[klub]]
+name = "FC Koper"
+land = "Slowenien"
+uefa = [1.5, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FC Progrès Niederkorn"
+land = "Luxemburg"
+uefa = [0.0, 1.5, 1.5, 0.0]
+
+[[klub]]
+name = "FC Utrecht"
+land = "Niederlande"
+id = 251
+uefa = [0.0, 0.0, 0.0, 3.0]
+
+[[klub]]
+name = "MŠK Žilina"
+land = "Slowakei"
+uefa = [0.0, 1.5, 0.0, 1.5]
+
+[[klub]]
+name = "Radnički 1923"
+land = "Serbien"
+uefa = [0.0, 0.0, 1.5, 1.5]
+
+[[klub]]
+name = "Valur"
+land = "Island"
+uefa = [0.0, 0.0, 1.5, 1.5]
+
+[[klub]]
+name = "Adana Demirspor A.Ş."
+land = "Türkei"
+uefa = [0.0, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "Alashkert FC"
+land = "Armenien"
+uefa = [1.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Arda 1924 Kardzhali"
+land = "Bulgarien"
+uefa = [0.0, 0.0, 0.0, 2.5]
+
+[[klub]]
+name = "CA Osasuna"
+land = "Spanien"
+id = 263
+uefa = [0.0, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "CD Santa Clara"
+land = "Portugal"
+id = 2391
+uefa = [0.0, 0.0, 0.0, 2.5]
+
+[[klub]]
+name = "ETO FC Győr"
+land = "Ungarn"
+uefa = [0.0, 0.0, 0.0, 2.5]
+
+[[klub]]
+name = "FC Kryvbas Kryvyi Rih"
+land = "Ukraine"
+uefa = [0.0, 0.0, 2.5, 0.0]
+
+[[klub]]
+name = "FC UNA Strassen"
+land = "Luxemburg"
+uefa = [0.0, 0.0, 1.0, 1.5]
+
+[[klub]]
+name = "FCV Farul Constanţa"
+land = "Rumänien"
+uefa = [0.0, 2.5, 0.0, 0.0]
+
+[[klub]]
+name = "FK Liepāja"
+land = "Lettland"
+uefa = [1.5, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "FK Velež Mostar"
+land = "Bosnien-Herzegowina"
+uefa = [1.5, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "FK Željezničar Sarajevo"
+land = "Bosnien-Herzegowina"
+uefa = [0.0, 1.5, 0.0, 1.0]
+
+[[klub]]
+name = "Fredrikstad FK"
+land = "Norwegen"
+uefa = [0.0, 0.0, 0.0, 2.5]
+
+[[klub]]
+name = "Gil Vicente FC"
+land = "Portugal"
+id = 2387
+uefa = [2.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Haverfordwest County"
+land = "Wales"
+uefa = [0.0, 1.5, 0.0, 1.0]
+
+[[klub]]
+name = "KF Llapi Podujevë"
+land = "Kosovo"
+uefa = [1.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "Kilmarnock FC"
+land = "Schottland"
+id = 1985
+uefa = [0.0, 0.0, 2.5, 0.0]
+
+[[klub]]
+name = "Racing FC Luxembourg"
+land = "Luxemburg"
+uefa = [1.5, 0.0, 0.0, 1.0]
+
+[[klub]]
+name = "SJK"
+land = "Finnland"
+uefa = [1.5, 0.0, 0.0, 1.0]
+
+[[klub]]
+name = "Viborg FF"
+land = "Dänemark"
+id = 5237
+uefa = [2.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Wisła Kraków"
+land = "Polen"
+uefa = [0.0, 0.0, 2.5, 0.0]
+
+[[klub]]
+name = "Bala Town"
+land = "Wales"
+uefa = [1.0, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "Birkirkara FC"
+land = "Malta"
+uefa = [0.0, 1.0, 0.0, 1.0]
+
+[[klub]]
+name = "Connah's Quay Nomads"
+land = "Wales"
+uefa = [0.0, 1.0, 1.0, 0.0]
+
+[[klub]]
+name = "Corvinul Hunedoara"
+land = "Rumänien"
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Debrecen"
+land = "Ungarn"
+uefa = [0.0, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "Europa FC"
+land = "Gibraltar"
+uefa = [1.0, 1.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Arouca"
+land = "Portugal"
+id = 2380
+uefa = [0.0, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Hegelmann"
+land = "Litauen"
+uefa = [0.0, 1.0, 0.0, 1.0]
+
+[[klub]]
+name = "FC Luzern"
+land = "Schweiz"
+uefa = [0.0, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Malisheva"
+land = "Kosovo"
+uefa = [0.0, 0.0, 1.0, 1.0]
+
+[[klub]]
+name = "FC Swift Hesperange"
+land = "Luxemburg"
+uefa = [0.0, 2.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK Mornar Bar"
+land = "Montenegro"
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Kisvárda FC"
+land = "Ungarn"
+uefa = [2.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Konyaspor"
+land = "Türkei"
+id = 5204
+uefa = [2.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Lillestrøm SK"
+land = "Norwegen"
+uefa = [2.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Maccabi Petach-Tikva"
+land = "Israel"
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Penybont"
+land = "Wales"
+uefa = [0.0, 1.0, 0.0, 1.0]
+
+[[klub]]
+name = "SC Gjilani"
+land = "Kosovo"
+uefa = [1.0, 1.0, 0.0, 0.0]
+
+[[klub]]
+name = "Sligo Rovers"
+land = "Irland"
+uefa = [2.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "St. Mirren FC"
+land = "Schottland"
+id = 1987
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Tromsø IL"
+land = "Norwegen"
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "Śląsk Wrocław"
+land = "Polen"
+uefa = [0.0, 0.0, 2.0, 0.0]
+
+[[klub]]
+name = "AS FC Universitatea Cluj"
+land = "Rumänien"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "Aarhus GF"
+land = "Dänemark"
+id = 2067
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Balzan FC"
+land = "Malta"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Bohemians Praha 1905"
+land = "Tschechien"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Caernarfon Town"
+land = "Wales"
+uefa = [0.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "Dundalk F.C."
+land = "Irland"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Dungannon Swifts"
+land = "Nordirland"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FC Gomel"
+land = "Belarus"
+auch = ["FC Gomel-2"]
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FC Košice"
+land = "Slowakei"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FC Oleksandriia"
+land = "Ukraine"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FC Prishtina"
+land = "Kosovo"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FK Banga"
+land = "Litauen"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FK Novi Pazar"
+land = "Serbien"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "FK Radnički Niš"
+land = "Serbien"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK Sūduva"
+land = "Litauen"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK TransINVEST"
+land = "Litauen"
+uefa = [0.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "FK Vardar Skopje"
+land = "Nordmazedonien"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "KF Dukagjini Klinë"
+land = "Kosovo"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Kalmar FF"
+land = "Schweden"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Kecskeméti TE"
+land = "Ungarn"
+uefa = [0.0, 1.5, 0.0, 0.0]
+
+[[klub]]
+name = "Lechia Gdańsk"
+land = "Polen"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Maccabi Netanya"
+land = "Israel"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Motherwell FC"
+land = "Schottland"
+id = 1986
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "NK Bravo Ljubljana"
+land = "Slowenien"
+uefa = [0.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "NK Varaždin"
+land = "Kroatien"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "Newtown"
+land = "Wales"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Nõmme Kalju FC"
+land = "Estland"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "NŠ Mura Murska Sobota"
+land = "Slowenien"
+uefa = [1.5, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "RSC Charleroi"
+land = "Belgien"
+id = 2010
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "Sliema Wanderers FC"
+land = "Malta"
+uefa = [0.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "Spaeri Tbilisi"
+land = "Georgien"
+uefa = [0.0, 0.0, 0.0, 1.5]
+
+[[klub]]
+name = "Stjarnan"
+land = "Island"
+uefa = [0.0, 0.0, 1.5, 0.0]
+
+[[klub]]
+name = "Ararat Yerevan"
+land = "Armenien"
+uefa = [1.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "BFC Daugavpils"
+land = "Lettland"
+uefa = [0.0, 0.0, 0.0, 1.0]
+
+[[klub]]
+name = "CS Fola Esch-Alzette"
+land = "Luxemburg"
+uefa = [1.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FA Šiauliai"
+land = "Litauen"
+uefa = [0.0, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "FC Inter Turku"
+land = "Finnland"
+uefa = [1.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK Arsenal Tivat"
+land = "Montenegro"
+uefa = [0.0, 1.0, 0.0, 0.0]
+
+[[klub]]
+name = "FK Sileks Kratovo"
+land = "Nordmazedonien"
+uefa = [0.0, 0.0, 0.0, 1.0]
+
+[[klub]]
+name = "Glentoran"
+land = "Nordirland"
+uefa = [0.0, 1.0, 0.0, 0.0]
+
+[[klub]]
+name = "JK Narva Trans"
+land = "Estland"
+uefa = [0.0, 1.0, 0.0, 0.0]
+
+[[klub]]
+name = "KR Reykjavík"
+land = "Island"
+uefa = [1.0, 0.0, 0.0, 0.0]
+
+[[klub]]
+name = "Marsaxlokk FC"
+land = "Malta"
+uefa = [0.0, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "Tikveš"
+land = "Nordmazedonien"
+uefa = [0.0, 0.0, 1.0, 0.0]
+
+[[klub]]
+name = "Como 1907"
+land = "Italien"
+id = 4219
+welt = 1890.0
+
+[[klub]]
+name = "CR Flamengo"
+land = "Brasilien"
+id = 1248
+welt = 1885.0
+
+[[klub]]
+name = "AFC Bournemouth"
+land = "England"
+id = 4071
+welt = 1871.0
+
+[[klub]]
+name = "Brentford FC"
+land = "England"
+id = 4180
+welt = 1828.0
+
+[[klub]]
+name = "Leeds United"
+land = "England"
+id = 104
+welt = 1786.0
+
+[[klub]]
+name = "SE Palmeiras"
+land = "Brasilien"
+id = 137
+welt = 1765.0
+
+[[klub]]
+name = "Cruzeiro EC"
+land = "Brasilien"
+id = 274
+welt = 1757.0
+
+[[klub]]
+name = "CA Boca Juniors"
+land = "Argentinien"
+id = 139
+welt = 1746.0
+
+[[klub]]
+name = "Al Hilal SFC"
+land = "Saudi-Arabien"
+id = 1489
+welt = 1738.0
+
+[[klub]]
+name = "Everton FC"
+land = "England"
+id = 177
+welt = 1715.0
+
+[[klub]]
+name = "Fulham FC"
+land = "England"
+id = 178
+welt = 1714.0
+
+[[klub]]
+name = "Independiente del Valle"
+land = "Ecuador"
+welt = 1701.0
+
+[[klub]]
+name = "Mamelodi Sundowns FC"
+land = "Südafrika"
+welt = 1697.0
+
+[[klub]]
+name = "Fluminense FC"
+land = "Brasilien"
+id = 1249
+welt = 1691.0
+
+[[klub]]
+name = "Pyramids FC"
+land = "Ägypten"
+welt = 1691.0
+
+[[klub]]
+name = "CA Rosario Central"
+land = "Argentinien"
+id = 1242
+welt = 1689.0
+
+[[klub]]
+name = "Zenit St. Petersburg"
+land = "Russland"
+id = 1218
+welt = 1685.0
+
+[[klub]]
+name = "Al Nassr FC"
+land = "Saudi-Arabien"
+id = 2577
+welt = 1668.0
+
+[[klub]]
+name = "Cruz Azul"
+land = "Mexiko"
+id = 1265
+welt = 1664.0
+
+[[klub]]
+name = "Deportivo Alavés"
+land = "Spanien"
+id = 4145
+welt = 1644.0
+
+[[klub]]
+name = "Paris FC"
+land = "Frankreich"
+id = 4211
+welt = 1644.0
+
+[[klub]]
+name = "El Ahly Cairo"
+land = "Ägypten"
+id = 9029
+welt = 1641.0
+
+[[klub]]
+name = "CA River Plate"
+land = "Argentinien"
+id = 138
+welt = 1638.0
+
+[[klub]]
+name = "Valencia CF"
+land = "Spanien"
+id = 110
+welt = 1638.0
+
+[[klub]]
+name = "SV Werder Bremen"
+land = "Deutschland"
+id = 185
+welt = 1634.0
+
+[[klub]]
+name = "Atlético Nacional"
+land = "Kolumbien"
+id = 2193
+welt = 1633.0
+
+[[klub]]
+name = "Sunderland AFC"
+land = "England"
+id = 396
+welt = 1633.0
+
+[[klub]]
+name = "FC Augsburg"
+land = "Deutschland"
+id = 4124
+welt = 1631.0
+
+[[klub]]
+name = "LDU Quito"
+land = "Ecuador"
+id = 1907
+welt = 1629.0
+
+[[klub]]
+name = "FC Red Bull Salzburg"
+land = "Österreich"
+
+[[klub]]
+name = "FC Thun"
+land = "Schweiz"
+
+[[klub]]
+name = "FK Jablonec"
+land = "Tschechien"
+auch = ["Jablonec"]
+
+[[klub]]
+name = "Getafe CF"
+land = "Spanien"
+id = 362
+
+[[klub]]
+name = "Mjällby AIF"
+land = "Schweden"
+
+[[klub]]
+name = "NEC Nijmegen"
+land = "Niederlande"
+id = 247
+
+[[klub]]
+name = "OFI Crete"
+land = "Griechenland"
+id = 2025
+
+[[klub]]
+name = "Sint-Truiden VV"
+land = "Belgien"
+id = 5194
+
+[[klub]]
+name = "Torreense"
+land = "Portugal"
