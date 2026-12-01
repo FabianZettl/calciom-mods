@@ -175,28 +175,28 @@
    "id": "echte-wettbewerbe",
    "name": "Echte Liga- und Pokalnamen",
    "art": "vereine",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
    "calciom": ">=0.7",
-   "beschreibung": "Die echten Namen der Ligen, Pokale und Wettbewerbe.",
+   "beschreibung": "Die echten Namen der Ligen, Pokale und Wettbewerbe 2026/27 mit Sponsor.",
    "hinweis": "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern.",
-   "groesse": 8527,
+   "groesse": 10467,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 418,
-     "sha256": "48234250d0bbcce61e17cffac772ce1c80f5336c17cbeb23c43d561a87c8b990"
+     "groesse": 438,
+     "sha256": "9c57a69a8cc1c836e5ecc7b88c670ecaf7c6e65ca6e231b9eb1774c9842f6e0b"
     },
     {
      "pfad": "regeln/pokalnamen.toml",
-     "groesse": 3770,
-     "sha256": "4580ad8e46f82292589dcf24227f59af4dacd614ba4b6c68afcb4f088e033ba7"
+     "groesse": 4766,
+     "sha256": "ad471048b5960bfa8eb4c82bde2ef171b02e9f22432d69c14b482c7d206a28fd"
     },
     {
      "pfad": "wettbewerbsnamen.json",
-     "groesse": 4339,
-     "sha256": "b3b41cd604d5cd665fdcd5932e7a5c9cc22e56ab19ea75335fc9f30139897d27"
+     "groesse": 5263,
+     "sha256": "20abd9bc7863366a1d713a6fbd5e4724ebba592deef21ff8b2fe929ac607d7d1"
     }
    ]
   },
