@@ -6,23 +6,23 @@
    "id": "echte-partnervereine",
    "name": "Echte Partner- und Zweitvereine",
    "art": "vereine",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, Vereinsseiten), keine Spieldateien.",
    "calciom": ">=0.7",
    "beschreibung": "Echte Kooperationen und zweite Mannschaften der Vereine.",
    "hinweis": "Namen und Marken gehören ihren Inhabern.",
-   "groesse": 1629,
+   "groesse": 3518,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 399,
-     "sha256": "07459c39fe4cde49b692e4a2df4c3ccf18162128c7534c632cfe74f208fba191"
+     "sha256": "49d4795dcef8fca65868ae5c705244039aeb20a2b6db37d5441ffe96ed6d6696"
     },
     {
      "pfad": "kooperationen.json",
-     "groesse": 620,
-     "sha256": "36f5cf2fe1ae0640f0d05bc13f8a2dbd3732ce917565389299365c8a4910d67d"
+     "groesse": 2509,
+     "sha256": "ea291ad4c8d0a907a10a1b80d6ccefe3667a7d33c893089ac619ddf6e870c333"
     },
     {
      "pfad": "zweite_mannschaften.json",
@@ -114,21 +114,50 @@
    ]
   },
   {
+   "id": "echte-vereinsgeschichte",
+   "name": "Echte Vereinsgeschichte, Derbys und Laufbahnen",
+   "art": "vereine",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen, keine Spieldateien.",
+   "calciom": ">=1.0",
+   "beschreibung": "Gründung, Titel, Legenden, Rekorde und Derbys von 145 Vereinen und Laufbahnen von 305 Spielern. War bis 0.9 Teil des Programms.",
+   "hinweis": "Wirkt ab CalcioM 1.0. Enthält Namen echter Personen. Namen und Marken gehören ihren Inhabern.",
+   "groesse": 169540,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 516,
+     "sha256": "1ba13131a61be0ff7368ca5523b4c610aa39a53a7a4b86aa26e608051a145e77"
+    },
+    {
+     "pfad": "realdaten/spieler.json",
+     "groesse": 124573,
+     "sha256": "bdfa538fcd37e4268b7fdb4f81493b81cc99304914199427e83c1a4f492013b0"
+    },
+    {
+     "pfad": "realdaten/vereine.json",
+     "groesse": 44451,
+     "sha256": "1b205bcaba810ed749c3dc7f0e15ae1bdd6913a3331cf15b0e2138adb0ef91c9"
+    }
+   ]
+  },
+  {
    "id": "echte-wertungen",
    "name": "Echte Ranglisten und Gruppen 26/27",
    "art": "ranglisten",
    "version": "1.0.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (kassiesa.net nach UEFA, Wikipedia, FIFA, footballdatabase.com), keine Spieldateien.",
-   "calciom": ">=0.9.1",
+   "calciom": ">=1.0",
    "beschreibung": "UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub-Weltrangliste, FIFA-Weltrangliste, die echten Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27.",
-   "hinweis": "Voll wirksam ab CalcioM 0.9.1. Gruppen, Teilnehmer und FIFA-Punkte gelten für neue Karrieren, die UEFA-Wertungen auch für laufende. Die Klub-Weltrangliste (Stand 1.12.2026) ist die eines Anbieters, keine amtliche. Namen gehören ihren Inhabern.",
-   "groesse": 44716,
+   "hinweis": "Voll wirksam ab CalcioM 1.0. Gruppen, Teilnehmer und FIFA-Punkte gelten für neue Karrieren, die UEFA-Wertungen auch für laufende. Die Klub-Weltrangliste (Stand 1.12.2026) ist die eines Anbieters, keine amtliche. Namen gehören ihren Inhabern.",
+   "groesse": 44712,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 754,
-     "sha256": "b3fce8d5db7fb079ecd3b40add1a0bef9261e9e3801baa013b3b4da34b95c2bf"
+     "groesse": 750,
+     "sha256": "0a6d05ac471caec758edc8fda2c6984d9b440d9880f0bd2154a11ae36f999d8a"
     },
     {
      "pfad": "regeln/nationalwettbewerbe.toml",
@@ -146,28 +175,28 @@
    "id": "echte-wettbewerbe",
    "name": "Echte Liga- und Pokalnamen",
    "art": "vereine",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
    "calciom": ">=0.7",
    "beschreibung": "Die echten Namen der Ligen, Pokale und Wettbewerbe.",
    "hinweis": "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern.",
-   "groesse": 8375,
+   "groesse": 8527,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 418,
-     "sha256": "6cfd9f62e6ef569b8e38202771a21e69416f23cc4e8c3c5049fbcff35d022f0f"
+     "sha256": "48234250d0bbcce61e17cffac772ce1c80f5336c17cbeb23c43d561a87c8b990"
     },
     {
      "pfad": "regeln/pokalnamen.toml",
-     "groesse": 3756,
-     "sha256": "184fa4f5e4984086576cd0e3789e73cfe545773e41dea706ec19620c82f1e514"
+     "groesse": 3770,
+     "sha256": "4580ad8e46f82292589dcf24227f59af4dacd614ba4b6c68afcb4f088e033ba7"
     },
     {
      "pfad": "wettbewerbsnamen.json",
-     "groesse": 4201,
-     "sha256": "c25bc43291d4cf78292596a35c585dff4f517c22e99f6e7452901c76759d5371"
+     "groesse": 4339,
+     "sha256": "b3b41cd604d5cd665fdcd5932e7a5c9cc22e56ab19ea75335fc9f30139897d27"
     }
    ]
   },

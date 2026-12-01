@@ -93,7 +93,7 @@ gala_tag = 88       # Ende Oktober: Gala mit Ballon d'Or, Kopa, Jaschin und Gerd
 # Nationale Supercups: Meister gegen Pokalsieger (Fabian 23.11.), nach dem Namen des Landespokals.
 # Korrektur 24.11.: Schottland hat keinen Supercup; der belgische Supercup wird seit 2024 nicht mehr gespielt (änderbar).
 [supercup]
-"DFB-Pokal" = "DFL-Supercup"
+"DFB-Pokal" = "Franz Beckenbauer Supercup"
 "FA Cup" = "FA Community Shield"
 "Copa del Rey" = "Supercopa de España"
 "Coupe de France" = "Trophée des Champions"

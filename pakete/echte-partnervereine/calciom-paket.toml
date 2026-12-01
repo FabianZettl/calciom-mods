@@ -2,7 +2,7 @@
 id = "echte-partnervereine"
 name = "Echte Partner- und Zweitvereine"
 art = "vereine"
-version = "1.0.0"
+version = "1.1.0"
 autor = "Fabian Zettl"
 lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, Vereinsseiten), keine Spieldateien."
 calciom = ">=0.7"

@@ -1,10 +1,31 @@
 {
- "_hinweis": "Farmteams zum Start: Hauptverein → Partner über die Team-ID aus Team.bin (die Namen stehen nur zur Lesbarkeit dabei). Ein Paar gilt nur, wenn beide Vereine in der Welt spielen.",
+ "_hinweis": "Farmteams zum Start: Hauptverein → Partner. Zahl = Team-ID aus Team.bin (unter 60000, in jeder Welt gleich), sonst [Name, Land] (ab CalcioM 1.0). Ein Paar gilt nur, wenn beide Vereine in der Welt spielen. Quelle: en.wikipedia.org Multi-club ownership, Stand 1.12.2026; bei gemeinsamen Eignern ist die Richtung die Annahme, dass der größere Verein ausleiht.",
  "paare": [
-  {"haupt": 127, "partner": 74250, "namen": "Bayern München → SpVgg Unterhaching"},
-  {"haupt": 102, "partner": 4213, "namen": "Chelsea → RC Straßburg"},
+  {"haupt": 173, "partner": 2187, "namen": "Manchester City → Girona"},
+  {"haupt": 173, "partner": 420, "namen": "→ Troyes"},
+  {"haupt": 173, "partner": 5422, "namen": "→ Lommel"},
+  {"haupt": 173, "partner": 238, "namen": "→ Palermo"},
+  {"haupt": 173, "partner": 2453, "namen": "→ Bahia"},
+  {"haupt": 173, "partner": 5061, "namen": "→ New York City"},
+  {"haupt": 173, "partner": ["Montevideo City Torque", "Uruguay"], "namen": "→ Montevideo City Torque"},
+  {"haupt": 127, "partner": ["SpVgg Unterhaching", "Deutschland"], "namen": "Bayern München → SpVgg Unterhaching"},
+  {"haupt": 102, "partner": 4213, "namen": "Chelsea → Straßburg"},
   {"haupt": 5010, "partner": 1586, "namen": "RB Leipzig → Red Bull Salzburg"},
-  {"haupt": 1586, "partner": 5010, "namen": "Red Bull Salzburg → RB Leipzig"},
-  {"haupt": 1586, "partner": 73710, "namen": "Red Bull Salzburg → FC Liefering"}
+  {"haupt": 5010, "partner": ["FC Red Bull Salzburg", "Österreich"], "namen": "RB Leipzig → Red Bull Salzburg (andere Welt)"},
+  {"haupt": 1586, "partner": 5010, "namen": "Salzburg → Leipzig"},
+  {"haupt": 1586, "partner": ["FC Liefering", "Österreich"], "namen": "Salzburg → Liefering"},
+  {"haupt": 5010, "partner": 2459, "namen": "RB Leipzig → Red Bull Bragantino"},
+  {"haupt": 5010, "partner": ["RB Omiya Ardija", "Japan"], "namen": "RB Leipzig → RB Omiya Ardija"},
+  {"haupt": 100, "partner": ["FC Lausanne-Sport", "Schweiz"], "namen": "Manchester United → Lausanne-Sport (INEOS)"},
+  {"haupt": 133, "partner": 1979, "namen": "Olympiakos → Rio Ave"},
+  {"haupt": 389, "partner": 1979, "namen": "Nottingham Forest → Rio Ave"},
+  {"haupt": 4071, "partner": 414, "namen": "Bournemouth → Lorient"},
+  {"haupt": 4071, "partner": 2388, "namen": "Bournemouth → Moreirense"},
+  {"haupt": 377, "partner": 5220, "namen": "Brighton → Union Saint-Gilloise"},
+  {"haupt": 377, "partner": 1221, "namen": "Brighton → Hearts"},
+  {"haupt": 107, "partner": 1804, "namen": "Aston Villa → Vitória Guimarães"},
+  {"haupt": 114, "partner": 1974, "namen": "Paris Saint-Germain → Sporting Braga"},
+  {"haupt": 4126, "partner": 4082, "namen": "Hoffenheim → Académico Viseu"},
+  {"haupt": 382, "partner": 1832, "namen": "Crystal Palace → Brøndby"}
  ]
 }

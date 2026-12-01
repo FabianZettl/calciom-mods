@@ -10,7 +10,7 @@ Datenpakete für [CalcioM](https://github.com/FabianZettl/calciom). CalcioM selb
 | `echte-trainer` | echte Vereins- und Nationaltrainer |
 | `echte-partnervereine` | echte Kooperationen und zweite Mannschaften |
 | `realistischer-spielplan` | echte Paarungen und Termine 2026/27 von acht Ligen, aus openfootball (CC0), ab CalcioM 0.9 |
-| `echte-wertungen` | UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub- und FIFA-Weltrangliste, Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27, voll wirksam ab CalcioM 0.9.1 |
+| `echte-wertungen` | UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub- und FIFA-Weltrangliste, Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27, voll wirksam ab CalcioM 1.0 |
 
 **Nur Daten.** Keine Programme, keine Skripte und nie Dateien aus Football Life, PES, eFootball oder FC (Datenbanken, CPKs, Gesichter, Trikots). Namen und Marken gehören ihren Inhabern. Die Daten stammen aus öffentlichen Quellen (vor allem Wikipedia, openfootball, kassiesa.net und FIFA) und sind nur zum privaten Gebrauch gedacht.
 

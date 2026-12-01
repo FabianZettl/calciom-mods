@@ -1,0 +1,10 @@
+[paket]
+id = "echte-vereinsgeschichte"
+name = "Echte Vereinsgeschichte, Derbys und Laufbahnen"
+art = "vereine"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen, keine Spieldateien."
+calciom = ">=1.0"
+beschreibung = "Gründung, Titel, Legenden, Rekorde und Derbys von 145 Vereinen und Laufbahnen von 305 Spielern. War bis 0.9 Teil des Programms."
+hinweis = "Wirkt ab CalcioM 1.0. Enthält Namen echter Personen. Namen und Marken gehören ihren Inhabern."
