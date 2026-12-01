@@ -4588,33 +4588,6 @@
 ]
 },
 {
-"name": "Albert Sánchez",
-"nat": "Spanien",
-"club": "USL Dunkerque",
-"land": "Frankreich",
-"league": "Ligue 2",
-"tier": 2,
-"since": "vor 2026",
-"interim": false,
-"style": "Wenig dokumentiert.",
-"persona": "Wenig dokumentiert.",
-"tags": [
-"Wenig bekannt"
-],
-"fame": 1,
-"sure": true,
-"status": "geprueft",
-"profil": {
-"idee": null,
-"pressing": null,
-"linie": null,
-"kette": null
-},
-"tags_id": [
-"wenig_bekannt"
-]
-},
-{
 "name": "Olivier Frapolli",
 "nat": "Frankreich",
 "club": "Grenoble Foot 38",
@@ -12130,37 +12103,6 @@
 "erfahren",
 "defensivorientiert",
 "ruhig"
-]
-},
-{
-"name": "Emre Belözoğlu",
-"nat": "Türkei",
-"club": "Kasımpaşa",
-"land": "Türkei",
-"league": "Süper Lig",
-"tier": 1,
-"since": "2025",
-"interim": false,
-"style": "Ballbesitz- und passorientiertes Spiel mit technischen Spielern; Ansatz noch in der Entwicklung.",
-"persona": "Ehemaliger Fenerbahçe-Star, impulsiv an der Seitenlinie und kritisch gegenüber Schiedsrichtern, sehr präsent in den Medien.",
-"tags": [
-"Emotional",
-"Ballbesitz",
-"Kontrovers"
-],
-"fame": 4,
-"sure": false,
-"status": "ungeprueft",
-"profil": {
-"idee": "ballbesitz",
-"pressing": null,
-"linie": null,
-"kette": null
-},
-"tags_id": [
-"emotional",
-"ballbesitz",
-"kontrovers"
 ]
 },
 {

@@ -65,7 +65,7 @@
    "calciom": ">=0.7",
    "beschreibung": "Echte Vereins- und Nationaltrainer mit Werdegang.",
    "hinweis": "Enthält Namen echter Personen. Namen gehören ihren Inhabern.",
-   "groesse": 279789,
+   "groesse": 278717,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
@@ -84,8 +84,8 @@
     },
     {
      "pfad": "trainerbank.json",
-     "groesse": 248563,
-     "sha256": "f16ad4f51f24c15d08260309f9913de586ea06c746672325995c2e942f14c116"
+     "groesse": 247491,
+     "sha256": "8dbd1c8ff950efefc0d30d96b3d7760de38ac9afc6e819922e533fbb080140a5"
     }
    ]
   },
