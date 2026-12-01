@@ -3,7 +3,7 @@
 # Rule: only names found on a fetched page; sicher=false = old, conflicting or only partly readable. Nothing invented.
 
 [meta]
-stand = "2026-11-23"
+stand = "2026-12-01"
 schema_version = 1
 
 
@@ -974,10 +974,10 @@ stand = "2026-11-23"
 [[clubs."Crystal Palace".people]]
 role = "head_coach"
 title = "Manager"
-name = "Pierre Sage"
+name = "Thomas Frank"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Crystal Palace".people]]
 role = "sporting_director"
@@ -3842,10 +3842,10 @@ stand = "2026-05-11"
 [[clubs."Espanyol".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Manolo González"
+name = "Eder Sarabia"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/RCD_Espanyol"
-stand = "2025-08-17"
+stand = "2026-12-01"
 
 [[clubs."Espanyol".people]]
 role = "assistant_coach"
@@ -4306,10 +4306,10 @@ stand = "2026-11-23"
 [[clubs."Osasuna".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Luis Miguel Ramis"
+name = "Jagoba Arrasate"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/CA_Osasuna"
-stand = "2026-06-14"
+stand = "2026-12-01"
 
 [[clubs."Osasuna".people]]
 role = "assistant_coach"
@@ -5665,10 +5665,10 @@ stand = "2026-11-23"
 [[clubs."Bologna".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Domenico Tedesco"
+name = "Raffaele Palladino"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Bologna_FC_1909"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Bologna".people]]
 role = "assistant_coach"
@@ -7810,10 +7810,10 @@ stand = "2026-11-23"
 [[clubs."Sassuolo".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Alberto Aquilani"
-sicher = false
+name = "Roberto D'Aversa"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Sassuolo".people]]
 role = "assistant_coach"
@@ -8176,10 +8176,10 @@ stand = "2025-08-27"
 [[clubs."Udinese".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Kosta Runjaić"
+name = "Paolo Zanetti"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Udinese_Calcio"
-stand = "2025-08-27"
+stand = "2026-12-01"
 
 [[clubs."Udinese".people]]
 role = "assistant_coach"
@@ -8444,10 +8444,10 @@ wikipedia = "https://en.wikipedia.org/wiki/Venezia_FC"
 [[clubs."Venezia".people]]
 role = "chairman"
 title = "Chairman"
-name = "Duncan L. Niederauer"
-sicher = false
+name = "Francesca Bodie"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/Venezia_FC"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Venezia".people]]
 role = "owner"
@@ -8460,10 +8460,10 @@ stand = "2026-11-23"
 [[clubs."Venezia".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Giovanni Stroppa"
-sicher = false
+name = "Davide Nicola"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/Venezia_FC"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [clubs."Venezia".stadium]
 name = "Stadio Pier Luigi Penzo"
@@ -9137,10 +9137,10 @@ stand = "2026-11-24"
 [[clubs."Borussia Mönchengladbach".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Eugen Polański"
+name = "Alexander Blessin"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [clubs."Borussia Mönchengladbach".stadium]
 name = "Borussia-Park"
@@ -9213,10 +9213,10 @@ stand = "2026-11-23"
 [[clubs."Eintracht Frankfurt".people]]
 role = "head_coach"
 title = "Cheftrainer"
-name = "Dino Toppmöller"
-sicher = false
-quelle = "https://de.wikipedia.org/wiki/Eintracht_Frankfurt"
-stand = "2026-11-23"
+name = "Adi Hütter"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+stand = "2026-12-01"
 hinweis = "older de page; Lens page lists him as current head coach"
 
 [[clubs."Eintracht Frankfurt".people]]
@@ -10678,10 +10678,10 @@ stand = "2026-11-23"
 [[clubs."Union Berlin".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Mauro Lustrinelli"
+name = "Jess Thorup"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Union Berlin".people]]
 role = "ceo"
@@ -11649,10 +11649,10 @@ stand = "2026-11-23"
 [[clubs."Le Havre".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Didier Digard"
+name = "Valérien Ismaël"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Le_Havre_AC"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Le Havre".people]]
 role = "assistant_coach"
@@ -11860,10 +11860,10 @@ stand = "2026-11-23"
 [[clubs."Lens".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Dino Toppmöller"
-sicher = false
+name = "Didier Digard"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/RC_Lens"
-stand = "2026-11-23"
+stand = "2026-12-01"
 hinweis = "Eintracht Frankfurt de page (older) also lists him; verify"
 
 [[clubs."Lens".people]]
@@ -12291,10 +12291,10 @@ stand = "2026-11-23"
 [[clubs."Lyon".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Paulo Fonseca"
+name = "Carlos Vicens"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Lyon".people]]
 role = "sporting_director"
@@ -12483,10 +12483,10 @@ stand = "2026-11-23"
 [[clubs."Monaco".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Sébastien Pocognoli"
-sicher = false
+name = "Filipe Luís"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/AS_Monaco_FC"
-stand = "2025-10-11"
+stand = "2026-12-01"
 
 [clubs."Monaco".stadium]
 name = "Stade Louis II"
@@ -13034,10 +13034,10 @@ stand = "2026-11-23"
 [[clubs."Strasbourg".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Hugo Oliveira"
+name = "Vítor Matos"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace"
-stand = "2026-11-23"
+stand = "2026-12-01"
 
 [[clubs."Strasbourg".people]]
 role = "assistant_coach"
@@ -15137,10 +15137,10 @@ stand = "2026-11-24"
 [[clubs."Hannover 96".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Christian Titz"
+name = "Sandro Wagner"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Hannover_96"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [[clubs."Hannover 96".people]]
 role = "assistant_coach"
@@ -15507,10 +15507,10 @@ stand = "2026-11-24"
 [[clubs."Holstein Kiel".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Tim Walter"
+name = "Michél Kniat"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Holstein_Kiel"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [[clubs."Holstein Kiel".people]]
 role = "assistant_coach"
@@ -17143,10 +17143,10 @@ stand = "2026-11-24"
 [[clubs."SC Braga".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Carlos Vicens"
+name = "Franclim Carvalho"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/S.C._Braga"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [[clubs."SC Braga".people]]
 role = "assistant_coach"
@@ -17264,10 +17264,10 @@ stand = "2026-11-24"
 [[clubs."Sporting CP".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Rui Borges"
+name = "Paulo Fonseca"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Sporting_CP"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [clubs."Sporting CP".stadium]
 name = "Estádio José Alvalade"
@@ -17957,10 +17957,10 @@ stand = "2026-11-24"
 [[clubs."Fenerbahçe".people]]
 role = "head_coach"
 title = "Head coach"
-name = "İsmail Kartal"
-sicher = false
+name = "Emre Belözoğlu"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)"
-stand = "2026-11-24"
+stand = "2026-12-01"
 hinweis = "conflict with Domenico Tedesco (appointed 29 Aug 2025 per body); verify"
 
 [[clubs."Fenerbahçe".people]]
@@ -18215,10 +18215,10 @@ stand = "2026-11-24"
 [[clubs."Trabzonspor".people]]
 role = "head_coach"
 title = "Head coach"
-name = "Hüseyin Çimşir"
-sicher = false
+name = "Thomas Reis"
+sicher = true
 quelle = "https://en.wikipedia.org/wiki/Trabzonspor"
-stand = "2026-11-24"
+stand = "2026-12-01"
 hinweis = "infobox: interim; summary names Fatih Tekke; verify"
 
 [[clubs."Trabzonspor".people]]
@@ -18519,10 +18519,10 @@ stand = "2026-11-24"
 [[clubs."Olympiacos".people]]
 role = "head_coach"
 title = "Head coach"
-name = "José Luis Mendilibar"
+name = "Imanol Alguacil"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Olympiacos_F.C."
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [clubs."Olympiacos".stadium]
 name = "Georgios Karaiskakis Stadium"
@@ -19063,10 +19063,10 @@ wikipedia = "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Foot-Ball_Porto_Alegrense
 [[clubs."Grêmio".people]]
 role = "president"
 title = "presidente (President)"
-name = "Alberto Guerra"
-sicher = false
+name = "Odorico Roman"
+sicher = true
 quelle = "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Foot-Ball_Porto_Alegrense"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [clubs."Grêmio".stadium]
 name = "Arena do Grêmio"
@@ -20247,10 +20247,10 @@ stand = "2026-11-24"
 [[clubs."Dinamo Zagreb".people]]
 role = "head_coach"
 title = "Manager"
-name = "Mario Kovačević"
+name = "Jerko Leko"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb"
-stand = "2026-11-24"
+stand = "2026-12-01"
 
 [[clubs."Dinamo Zagreb".people]]
 role = "assistant_coach"
@@ -20451,3 +20451,4561 @@ city = "Belgrade"
 sicher = true
 quelle = "https://en.wikipedia.org/wiki/Red_Star_Belgrade"
 
+# ===== ergänzt am 1.12.2026 aus en.wikipedia.org (Infoboxen) =====
+
+[clubs."Bristol City"]
+name_local = "Bristol City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+
+[[clubs."Bristol City".people]]
+role = "owner"
+title = "Owner"
+name = "Steve Lansdown"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Bristol City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jon Lansdown"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Bristol City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Michael Skubala"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Bristol City".stadium]
+name = "Ashton Gate"
+
+[clubs."Charlton Athletic"]
+name_local = "Charlton Athletic F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+
+[[clubs."Charlton Athletic".people]]
+role = "owner"
+title = "Owner"
+name = "Global Football Partners"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+stand = "2026-12-01"
+
+[[clubs."Charlton Athletic".people]]
+role = "chairman"
+title = "Chairman"
+name = "Gavin Carter"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+stand = "2026-12-01"
+
+[[clubs."Charlton Athletic".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nathan Jones"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+stand = "2026-12-01"
+
+[clubs."Charlton Athletic".stadium]
+name = "The Valley"
+
+[clubs."Excelsior Rotterdam"]
+name_local = "Excelsior Rotterdam"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/Excelsior_Rotterdam"
+
+[[clubs."Excelsior Rotterdam".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bob de Lange"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Excelsior_Rotterdam"
+stand = "2026-12-01"
+
+[[clubs."Excelsior Rotterdam".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Ruben den Uil"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Excelsior_Rotterdam"
+stand = "2026-12-01"
+
+[clubs."Excelsior Rotterdam".stadium]
+name = "Stadion Woudestein"
+
+[clubs."Sparta Rotterdam"]
+name_local = "Sparta Rotterdam"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+
+[[clubs."Sparta Rotterdam".people]]
+role = "chairman"
+title = "Chairman"
+name = "Leo Ruijs"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+stand = "2026-12-01"
+
+[[clubs."Sparta Rotterdam".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Rogier Meijer"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+stand = "2026-12-01"
+
+[clubs."Sparta Rotterdam".stadium]
+name = "Sparta Stadion"
+
+[clubs."ADO Den Haag"]
+name_local = "ADO Den Haag"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/ADO_Den_Haag"
+
+[[clubs."ADO Den Haag".people]]
+role = "owner"
+title = "Owner"
+name = "Global Football Holdings"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/ADO_Den_Haag"
+stand = "2026-12-01"
+
+[[clubs."ADO Den Haag".people]]
+role = "chairman"
+title = "Chairman"
+name = "Natascha van Grinsven-Admiraal"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/ADO_Den_Haag"
+stand = "2026-12-01"
+
+[[clubs."ADO Den Haag".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Maurice Steijn"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/ADO_Den_Haag"
+stand = "2026-12-01"
+
+[clubs."ADO Den Haag".stadium]
+name = "Werktalent Stadion"
+
+[clubs."Hibernian FC"]
+name_local = "Hibernian F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Hibernian_F.C."
+
+[[clubs."Hibernian FC".people]]
+role = "owner"
+title = "Owner"
+name = "Bydand Sports"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hibernian_F.C."
+stand = "2026-12-01"
+
+[[clubs."Hibernian FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ian Gordon"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hibernian_F.C."
+stand = "2026-12-01"
+
+[[clubs."Hibernian FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Marink Reedijk"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hibernian_F.C."
+stand = "2026-12-01"
+
+[clubs."Hibernian FC".stadium]
+name = "Easter Road"
+
+[clubs."Birmingham City"]
+name_local = "Birmingham City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+
+[[clubs."Birmingham City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Tom Wagner"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Birmingham City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Chris Davies"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Birmingham City".stadium]
+name = "St Andrew's"
+
+[clubs."Motherwell FC"]
+name_local = "Motherwell F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Motherwell_F.C."
+
+[[clubs."Motherwell FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Kyrk Macmillan"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Motherwell_F.C."
+stand = "2026-12-01"
+
+[[clubs."Motherwell FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alfred Johansson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Motherwell_F.C."
+stand = "2026-12-01"
+
+[clubs."Motherwell FC".stadium]
+name = "Fir Park"
+
+[clubs."Aberdeen FC"]
+name_local = "Aberdeen F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+
+[[clubs."Aberdeen FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Dave Cormack"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+stand = "2026-12-01"
+
+[[clubs."Aberdeen FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mario Frick"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+stand = "2026-12-01"
+
+[clubs."Aberdeen FC".stadium]
+name = "Pittodrie Stadium"
+
+[clubs."Blackburn Rovers"]
+name_local = "Blackburn Rovers F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+
+[[clubs."Blackburn Rovers".people]]
+role = "owner"
+title = "Owner"
+name = "Venkys London Ltd."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Blackburn Rovers".people]]
+role = "chairman"
+title = "Chairman"
+name = "Steve Curwood"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+stand = "2026-12-01"
+
+[clubs."Blackburn Rovers".stadium]
+name = "Ewood Park"
+
+[clubs."Bolton Wanderers"]
+name_local = "Bolton Wanderers F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+
+[[clubs."Bolton Wanderers".people]]
+role = "owner"
+title = "Owner"
+name = "Football Ventures Ltd"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Bolton Wanderers".people]]
+role = "chairman"
+title = "Chairman"
+name = "Sharon Brittan"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Bolton Wanderers".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Steven Schumacher"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[clubs."Bolton Wanderers".stadium]
+name = "Toughsheet Community Stadium"
+
+[clubs."Middlesbrough FC"]
+name_local = "Middlesbrough F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+
+[[clubs."Middlesbrough FC".people]]
+role = "owner"
+title = "Owner"
+name = "Steve Gibson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+stand = "2026-12-01"
+
+[[clubs."Middlesbrough FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Steve Gibson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+stand = "2026-12-01"
+
+[[clubs."Middlesbrough FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Kim Hellberg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+stand = "2026-12-01"
+
+[clubs."Middlesbrough FC".stadium]
+name = "Riverside Stadium"
+
+[clubs."Heart of Midlothian"]
+name_local = "Heart of Midlothian F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+
+[[clubs."Heart of Midlothian".people]]
+role = "chairman"
+title = "Chairman"
+name = "Calum Paterson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+stand = "2026-12-01"
+
+[[clubs."Heart of Midlothian".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Wouter Vrancken"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+stand = "2026-12-01"
+
+[clubs."Heart of Midlothian".stadium]
+name = "Tynecastle Park"
+
+[clubs."Dundee FC"]
+name_local = "Dundee F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Dundee_F.C."
+
+[[clubs."Dundee FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Tim Keyes"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dundee_F.C."
+stand = "2026-12-01"
+
+[[clubs."Dundee FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Steven Pressley"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dundee_F.C."
+stand = "2026-12-01"
+
+[clubs."Dundee FC".stadium]
+name = "Dens Park"
+
+[clubs."Dundee United"]
+name_local = "Dundee United F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Dundee_United_F.C."
+
+[[clubs."Dundee United".people]]
+role = "chairman"
+title = "Chairman"
+name = "Mark Ogren"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dundee_United_F.C."
+stand = "2026-12-01"
+
+[[clubs."Dundee United".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jim Goodwin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dundee_United_F.C."
+stand = "2026-12-01"
+
+[clubs."Dundee United".stadium]
+name = "Tannadice Park"
+
+[clubs."Burnley FC"]
+name_local = "Burnley F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Burnley_F.C."
+
+[[clubs."Burnley FC".people]]
+role = "owner"
+title = "Owner"
+name = "ALK Capital LLC"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Burnley_F.C."
+stand = "2026-12-01"
+
+[[clubs."Burnley FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Alan Pace"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Burnley_F.C."
+stand = "2026-12-01"
+
+[[clubs."Burnley FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fabio Celestini"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Burnley_F.C."
+stand = "2026-12-01"
+
+[clubs."Burnley FC".stadium]
+name = "Turf Moor"
+
+[clubs."St. Johnstone FC"]
+name_local = "St Johnstone F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+
+[[clubs."St. Johnstone FC".people]]
+role = "owner"
+title = "Owner"
+name = "Adam Webb"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+stand = "2026-12-01"
+
+[[clubs."St. Johnstone FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Francis Smith"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+stand = "2026-12-01"
+
+[[clubs."St. Johnstone FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Simo Valakari"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+stand = "2026-12-01"
+
+[clubs."St. Johnstone FC".stadium]
+name = "McDiarmid Park"
+
+[clubs."Kilmarnock FC"]
+name_local = "Kilmarnock F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+
+[[clubs."Kilmarnock FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Billy Bowie"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+stand = "2026-12-01"
+
+[[clubs."Kilmarnock FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Neil McCann"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+stand = "2026-12-01"
+
+[clubs."Kilmarnock FC".stadium]
+name = "Rugby Park"
+
+[clubs."SC Cambuur"]
+name_local = "SC Cambuur"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/SC_Cambuur"
+
+[[clubs."SC Cambuur".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Johan Plat"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SC_Cambuur"
+stand = "2026-12-01"
+
+[clubs."SC Cambuur".stadium]
+name = "Kooi Stadion"
+
+[clubs."Lincoln City"]
+name_local = "Lincoln City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+
+[[clubs."Lincoln City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ron Fowler"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Lincoln City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Shaun Pearson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Lincoln City".stadium]
+name = "ProAmpac Stadium"
+
+[clubs."Falkirk FC"]
+name_local = "Falkirk F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/Falkirk_F.C."
+
+[[clubs."Falkirk FC".people]]
+role = "owner"
+title = "Owner"
+name = "Falkirk Supporters Society"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Falkirk_F.C."
+stand = "2026-12-01"
+
+[[clubs."Falkirk FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jamie Swinney"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Falkirk_F.C."
+stand = "2026-12-01"
+
+[[clubs."Falkirk FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "John McGlynn"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Falkirk_F.C."
+stand = "2026-12-01"
+
+[clubs."Falkirk FC".stadium]
+name = "Falkirk Stadium"
+
+[clubs."SC Heerenveen"]
+name_local = "SC Heerenveen"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/SC_Heerenveen"
+
+[[clubs."SC Heerenveen".people]]
+role = "chairman"
+title = "Chairman"
+name = "Dennis Gijsman"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SC_Heerenveen"
+stand = "2026-12-01"
+
+[[clubs."SC Heerenveen".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Robin Veldman"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SC_Heerenveen"
+stand = "2026-12-01"
+
+[clubs."SC Heerenveen".stadium]
+name = "Abe Lenstra Stadion"
+
+[clubs."St. Mirren FC"]
+name_local = "St Mirren F.C."
+league = "Scottish Premiership"
+country = "Schottland"
+wikipedia = "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+
+[[clubs."St. Mirren FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "John Needham"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+stand = "2026-12-01"
+
+[[clubs."St. Mirren FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Craig McLeish"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+stand = "2026-12-01"
+
+[clubs."St. Mirren FC".stadium]
+name = "St Mirren Park"
+
+[clubs."NEC Nijmegen"]
+name_local = "NEC Nijmegen"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+
+[[clubs."NEC Nijmegen".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ron van Oijen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+stand = "2026-12-01"
+
+[[clubs."NEC Nijmegen".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Dick Schreuder"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+stand = "2026-12-01"
+
+[clubs."NEC Nijmegen".stadium]
+name = "Goffertstadion"
+
+[clubs."FC Utrecht"]
+name_local = "FC Utrecht"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Utrecht"
+
+[[clubs."FC Utrecht".people]]
+role = "owner"
+title = "Owner"
+name = "Frans van Seumeren Holding B.V."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Utrecht"
+stand = "2026-12-01"
+
+[[clubs."FC Utrecht".people]]
+role = "chairman"
+title = "Chairman"
+name = "Steef Klop"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Utrecht"
+stand = "2026-12-01"
+
+[[clubs."FC Utrecht".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mark Otten"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Utrecht"
+stand = "2026-12-01"
+
+[clubs."FC Utrecht".stadium]
+name = "Stadion Galgenwaard"
+
+[clubs."Willem II Tilburg"]
+name_local = "Willem II Tilburg"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/Willem_II_Tilburg"
+
+[[clubs."Willem II Tilburg".people]]
+role = "chairman"
+title = "Chairman"
+name = "Meindert van Duijvenbode"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Willem_II_Tilburg"
+stand = "2026-12-01"
+
+[[clubs."Willem II Tilburg".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jurgen Streppel"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Willem_II_Tilburg"
+stand = "2026-12-01"
+
+[clubs."Willem II Tilburg".stadium]
+name = "Koning Willem II Stadion"
+
+[clubs."PEC Zwolle"]
+name_local = "PEC Zwolle"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/PEC_Zwolle"
+
+[[clubs."PEC Zwolle".people]]
+role = "chairman"
+title = "Chairman"
+name = "Frans van der Kolk"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/PEC_Zwolle"
+stand = "2026-12-01"
+
+[[clubs."PEC Zwolle".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alex Pastoor"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/PEC_Zwolle"
+stand = "2026-12-01"
+
+[clubs."PEC Zwolle".stadium]
+name = "MAC³PARK Stadion"
+
+[clubs."SC Telstar"]
+name_local = "SC Telstar"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/SC_Telstar"
+
+[[clubs."SC Telstar".people]]
+role = "chairman"
+title = "Chairman"
+name = "Lex de Jager"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SC_Telstar"
+stand = "2026-12-01"
+
+[[clubs."SC Telstar".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Henk Brugge"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SC_Telstar"
+stand = "2026-12-01"
+
+[clubs."SC Telstar".stadium]
+name = "BUKO Stadion"
+
+[clubs."FC Groningen"]
+name_local = "FC Groningen"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Groningen"
+
+[[clubs."FC Groningen".people]]
+role = "owner"
+title = "Owner"
+name = "FC Groningen Beheer B.V."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Groningen"
+stand = "2026-12-01"
+
+[[clubs."FC Groningen".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jakob Klompien"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Groningen"
+stand = "2026-12-01"
+
+[[clubs."FC Groningen".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Dick Lukkien"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Groningen"
+stand = "2026-12-01"
+
+[clubs."FC Groningen".stadium]
+name = "Euroborg"
+
+[clubs."Fortuna Sittard"]
+name_local = "Fortuna Sittard"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+
+[[clubs."Fortuna Sittard".people]]
+role = "owner"
+title = "Owner"
+name = "Principion Holding"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+stand = "2026-12-01"
+
+[[clubs."Fortuna Sittard".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jos van de Mortel"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+stand = "2026-12-01"
+
+[[clubs."Fortuna Sittard".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Danny Buijs"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+stand = "2026-12-01"
+
+[clubs."Fortuna Sittard".stadium]
+name = "Fortuna Sittard Stadion"
+
+[clubs."Go Ahead Eagles"]
+name_local = "Go Ahead Eagles"
+league = "Eredivisie"
+country = "Niederlande"
+wikipedia = "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+
+[[clubs."Go Ahead Eagles".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jan Willem van Dop"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+stand = "2026-12-01"
+
+[[clubs."Go Ahead Eagles".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Joseph Oosting"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+stand = "2026-12-01"
+
+[clubs."Go Ahead Eagles".stadium]
+name = "De Adelaarshorst"
+
+[clubs."Derby County"]
+name_local = "Derby County F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Derby_County_F.C."
+
+[[clubs."Derby County".people]]
+role = "owner"
+title = "Owner"
+name = "David Clowes"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Derby_County_F.C."
+stand = "2026-12-01"
+
+[[clubs."Derby County".people]]
+role = "chairman"
+title = "Chairman"
+name = "David Clowes"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Derby_County_F.C."
+stand = "2026-12-01"
+
+[[clubs."Derby County".people]]
+role = "head_coach"
+title = "Head coach"
+name = "John Eustace"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Derby_County_F.C."
+stand = "2026-12-01"
+
+[clubs."Derby County".stadium]
+name = "Pride Park Stadium"
+
+[clubs."Cardiff City"]
+name_local = "Cardiff City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+
+[[clubs."Cardiff City".people]]
+role = "owner"
+title = "Owner"
+name = "Vincent Tan"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Cardiff City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Mehmet Dalman"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Cardiff City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Brian Barry-Murphy"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Cardiff City".stadium]
+name = "Cardiff City Stadium"
+
+[clubs."West Bromwich Albion"]
+name_local = "West Bromwich Albion F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+
+[[clubs."West Bromwich Albion".people]]
+role = "owner"
+title = "Owner"
+name = "Bilkul Football WBA"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+stand = "2026-12-01"
+
+[[clubs."West Bromwich Albion".people]]
+role = "chairman"
+title = "Chairman"
+name = "Shilen Patel"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+stand = "2026-12-01"
+
+[[clubs."West Bromwich Albion".people]]
+role = "head_coach"
+title = "Head coach"
+name = "James Morrison"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+stand = "2026-12-01"
+
+[clubs."West Bromwich Albion".stadium]
+name = "The Hawthorns"
+
+[clubs."West Ham United"]
+name_local = "West Ham United F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+
+[[clubs."West Ham United".people]]
+role = "owner"
+title = "Owner"
+name = "Daniel Křetínský"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+stand = "2026-12-01"
+
+[[clubs."West Ham United".people]]
+role = "chairman"
+title = "Chairman"
+name = "Vanessa Gold"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+stand = "2026-12-01"
+
+[[clubs."West Ham United".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Scott Parker"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+stand = "2026-12-01"
+
+[clubs."West Ham United".stadium]
+name = "London Stadium"
+
+[clubs."Albacete Balompié"]
+name_local = "Albacete Balompié"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Albacete_Balompié"
+
+[[clubs."Albacete Balompié".people]]
+role = "owner"
+title = "Owner"
+name = "Skyline International"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Albacete_Balompié"
+stand = "2026-12-01"
+
+[[clubs."Albacete Balompié".people]]
+role = "chairman"
+title = "Chairman"
+name = "Georges Kabchi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Albacete_Balompié"
+stand = "2026-12-01"
+
+[[clubs."Albacete Balompié".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Joseba Etxeberria"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Albacete_Balompié"
+stand = "2026-12-01"
+
+[clubs."Albacete Balompié".stadium]
+name = "Estadio Carlos Belmonte"
+
+[clubs."Southampton FC"]
+name_local = "Southampton F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Southampton_F.C."
+
+[[clubs."Southampton FC".people]]
+role = "owner"
+title = "Owner"
+name = "Sport Republic"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Southampton_F.C."
+stand = "2026-12-01"
+
+[[clubs."Southampton FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Dragan Šolak"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Southampton_F.C."
+stand = "2026-12-01"
+
+[[clubs."Southampton FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Tonda Eckert"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Southampton_F.C."
+stand = "2026-12-01"
+
+[clubs."Southampton FC".stadium]
+name = "St Mary's Stadium"
+
+[clubs."Queens Park Rangers"]
+name_local = "Queens Park Rangers F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+
+[[clubs."Queens Park Rangers".people]]
+role = "chairman"
+title = "Chairman"
+name = "Lee Hoos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Queens Park Rangers".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Julien Stéphan"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+stand = "2026-12-01"
+
+[clubs."Queens Park Rangers".stadium]
+name = "Loftus Road Stadium"
+
+[clubs."Watford FC"]
+name_local = "Watford F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Watford_F.C."
+
+[[clubs."Watford FC".people]]
+role = "owner"
+title = "Owner"
+name = "Gino Pozzo"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Watford_F.C."
+stand = "2026-12-01"
+
+[[clubs."Watford FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Scott Duxbury"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Watford_F.C."
+stand = "2026-12-01"
+
+[[clubs."Watford FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Edward Iordănescu"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Watford_F.C."
+stand = "2026-12-01"
+
+[clubs."Watford FC".stadium]
+name = "Vicarage Road"
+
+[clubs."Stoke City"]
+name_local = "Stoke City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+
+[[clubs."Stoke City".people]]
+role = "owner"
+title = "Owner"
+name = "Stoke City Holdings Limited"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Stoke City".people]]
+role = "chairman"
+title = "Chairman"
+name = "John Coates"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Stoke City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mark Robins"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Stoke City".stadium]
+name = "bet365 Stadium"
+
+[clubs."Wolverhampton Wanderers"]
+name_local = "Wolverhampton Wanderers F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+
+[[clubs."Wolverhampton Wanderers".people]]
+role = "owner"
+title = "Owner"
+name = "Fosun International"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Wolverhampton Wanderers".people]]
+role = "chairman"
+title = "Chairman"
+name = "Nathan Shi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[[clubs."Wolverhampton Wanderers".people]]
+role = "head_coach"
+title = "Head coach"
+name = "César Peixoto"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+stand = "2026-12-01"
+
+[clubs."Wolverhampton Wanderers".stadium]
+name = "Molineux Stadium"
+
+[clubs."Norwich City"]
+name_local = "Norwich City F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+
+[[clubs."Norwich City".people]]
+role = "owner"
+title = "Owner"
+name = "Norfolk FB Holdings LLC"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Norwich City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Mark Attanasio"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+stand = "2026-12-01"
+
+[[clubs."Norwich City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Philippe Clement"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+stand = "2026-12-01"
+
+[clubs."Norwich City".stadium]
+name = "Carrow Road"
+
+[clubs."Sheffield United"]
+name_local = "Sheffield United F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+
+[[clubs."Sheffield United".people]]
+role = "owner"
+title = "Owner"
+name = "COH Sports"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+stand = "2026-12-01"
+
+[[clubs."Sheffield United".people]]
+role = "chairman"
+title = "Chairman"
+name = "Steven Rosen and Helmy Eltoukhy"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+stand = "2026-12-01"
+
+[[clubs."Sheffield United".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Chris Wilder"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+stand = "2026-12-01"
+
+[clubs."Sheffield United".stadium]
+name = "Bramall Lane"
+
+[clubs."Wrexham AFC"]
+name_local = "Wrexham A.F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Wrexham_A.F.C."
+
+[[clubs."Wrexham AFC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Rob McElhenney"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Wrexham_A.F.C."
+stand = "2026-12-01"
+
+[[clubs."Wrexham AFC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Phil Parkinson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Wrexham_A.F.C."
+stand = "2026-12-01"
+
+[clubs."Wrexham AFC".stadium]
+name = "Racecourse Ground"
+
+[clubs."Preston North End"]
+name_local = "Preston North End F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+
+[[clubs."Preston North End".people]]
+role = "owner"
+title = "Owner"
+name = "Wordon Limited"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+stand = "2026-12-01"
+
+[[clubs."Preston North End".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ian Penrose"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+stand = "2026-12-01"
+
+[[clubs."Preston North End".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Graham Alexander"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+stand = "2026-12-01"
+
+[clubs."Preston North End".stadium]
+name = "Deepdale"
+
+[clubs."Millwall FC"]
+name_local = "Millwall F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Millwall_F.C."
+
+[[clubs."Millwall FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "James Berylson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Millwall_F.C."
+stand = "2026-12-01"
+
+[[clubs."Millwall FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alex Neil"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Millwall_F.C."
+stand = "2026-12-01"
+
+[clubs."Millwall FC".stadium]
+name = "The Den"
+
+[clubs."Swansea City"]
+name_local = "Swansea City A.F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+
+[[clubs."Swansea City".people]]
+role = "chairman"
+title = "Chairman"
+name = "Tom Gorringe"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+stand = "2026-12-01"
+
+[[clubs."Swansea City".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Ashley Williams"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+stand = "2026-12-01"
+
+[clubs."Swansea City".stadium]
+name = "Swansea.com Stadium"
+
+[clubs."Portsmouth FC"]
+name_local = "Portsmouth F.C."
+league = "EFL Championship"
+country = "England"
+wikipedia = "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+
+[[clubs."Portsmouth FC".people]]
+role = "owner"
+title = "Owner"
+name = "Michael Eisner"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+stand = "2026-12-01"
+
+[[clubs."Portsmouth FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Andrew Cullen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+stand = "2026-12-01"
+
+[[clubs."Portsmouth FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "John Mousinho"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+stand = "2026-12-01"
+
+[clubs."Portsmouth FC".stadium]
+name = "Fratton Park"
+
+[clubs."Gençlerbirliği SK"]
+name_local = "Gençlerbirliği S.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Gençlerbirliği_S.K."
+
+[[clubs."Gençlerbirliği SK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Arda Çakmak"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Gençlerbirliği_S.K."
+stand = "2026-12-01"
+
+[[clubs."Gençlerbirliği SK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Bernd Storck"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Gençlerbirliği_S.K."
+stand = "2026-12-01"
+
+[clubs."Gençlerbirliği SK".stadium]
+name = "Eryaman Stadium"
+
+[clubs."Cádiz CF"]
+name_local = "Cádiz CF"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Cádiz_CF"
+
+[[clubs."Cádiz CF".people]]
+role = "owner"
+title = "Owner"
+name = "Locos por el Balón SL"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cádiz_CF"
+stand = "2026-12-01"
+
+[[clubs."Cádiz CF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Christian Septien"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cádiz_CF"
+stand = "2026-12-01"
+
+[[clubs."Cádiz CF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Albert Celades"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cádiz_CF"
+stand = "2026-12-01"
+
+[clubs."Cádiz CF".stadium]
+name = "JP Financial Estadio"
+
+[clubs."Caykur Rizespor"]
+name_local = "Çaykur Rizespor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Çaykur_Rizespor"
+
+[[clubs."Caykur Rizespor".people]]
+role = "owner"
+title = "Owner"
+name = "Çaykur"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Çaykur_Rizespor"
+stand = "2026-12-01"
+
+[[clubs."Caykur Rizespor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Recep Uçar"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Çaykur_Rizespor"
+stand = "2026-12-01"
+
+[clubs."Caykur Rizespor".stadium]
+name = "Rize City Stadium"
+
+[clubs."Konyaspor"]
+name_local = "Konyaspor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Konyaspor"
+
+[[clubs."Konyaspor".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ömer Atiker"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Konyaspor"
+stand = "2026-12-01"
+
+[[clubs."Konyaspor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "İlhan Palut"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Konyaspor"
+stand = "2026-12-01"
+
+[clubs."Konyaspor".stadium]
+name = "Konya Municipality Stadium"
+
+[clubs."Samsunspor"]
+name_local = "Samsunspor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Samsunspor"
+
+[[clubs."Samsunspor".people]]
+role = "owner"
+title = "Owner"
+name = "Yüksel Yıldırım"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Samsunspor"
+stand = "2026-12-01"
+
+[[clubs."Samsunspor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nenad Bjelica"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Samsunspor"
+stand = "2026-12-01"
+
+[clubs."Samsunspor".stadium]
+name = "19 Mayıs Stadium"
+
+[clubs."Kocaelispor"]
+name_local = "Kocaelispor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Kocaelispor"
+
+[[clubs."Kocaelispor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Selçuk İnan"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kocaelispor"
+stand = "2026-12-01"
+
+[clubs."Kocaelispor".stadium]
+name = "Kocaeli Stadium"
+
+[clubs."Göztepe SK"]
+name_local = "Göztepe S.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Göztepe_S.K."
+
+[[clubs."Göztepe SK".people]]
+role = "owner"
+title = "Owner"
+name = "Sport Republic"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Göztepe_S.K."
+stand = "2026-12-01"
+
+[[clubs."Göztepe SK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Rasmus Ankersen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Göztepe_S.K."
+stand = "2026-12-01"
+
+[[clubs."Göztepe SK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Stanimir Stoilov"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Göztepe_S.K."
+stand = "2026-12-01"
+
+[clubs."Göztepe SK".stadium]
+name = "Gürsel Aksel Stadium"
+
+[clubs."Eyüpspor"]
+name_local = "Eyüpspor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Eyüpspor"
+
+[[clubs."Eyüpspor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mustafa Dalcı"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Eyüpspor"
+stand = "2026-12-01"
+
+[clubs."Eyüpspor".stadium]
+name = "Esenyurt Necmi Kadıoğlu Stadium"
+
+[clubs."Burgos CF"]
+name_local = "Burgos CF"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Burgos_CF"
+
+[[clubs."Burgos CF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Marcelo Figoli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Burgos_CF"
+stand = "2026-12-01"
+
+[[clubs."Burgos CF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Sergio Francisco"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Burgos_CF"
+stand = "2026-12-01"
+
+[clubs."Burgos CF".stadium]
+name = "Estadio Municipal El Plantío"
+
+[clubs."RC Celta Fortuna"]
+name_local = "RC Celta Fortuna"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/RC_Celta_Fortuna"
+
+[[clubs."RC Celta Fortuna".people]]
+role = "chairman"
+title = "Chairman"
+name = "Marián Mouriño"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/RC_Celta_Fortuna"
+stand = "2026-12-01"
+
+[[clubs."RC Celta Fortuna".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fredi Álvarez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/RC_Celta_Fortuna"
+stand = "2026-12-01"
+
+[clubs."RC Celta Fortuna".stadium]
+name = "Balaídos"
+
+[clubs."Gaziantep FK"]
+name_local = "Gaziantep F.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+
+[[clubs."Gaziantep FK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Volkan Demirel"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+stand = "2026-12-01"
+
+[clubs."Gaziantep FK".stadium]
+name = "Gaziantep Stadium"
+
+[clubs."Istanbul Başakşehir FK"]
+name_local = "İstanbul Başakşehir F.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/İstanbul_Başakşehir_F.K."
+
+[[clubs."Istanbul Başakşehir FK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Göksel Gümüşdağ"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/İstanbul_Başakşehir_F.K."
+stand = "2026-12-01"
+
+[[clubs."Istanbul Başakşehir FK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nuri Şahin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/İstanbul_Başakşehir_F.K."
+stand = "2026-12-01"
+
+[clubs."Istanbul Başakşehir FK".stadium]
+name = "Başakşehir Fatih Terim Stadium"
+
+[clubs."Kasimpaşa SK"]
+name_local = "Kasımpaşa S.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Kasımpaşa_S.K."
+
+[[clubs."Kasimpaşa SK".people]]
+role = "owner"
+title = "Owner"
+name = "Kazancı Holding"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kasımpaşa_S.K."
+stand = "2026-12-01"
+
+[[clubs."Kasimpaşa SK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Davut Dişli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kasımpaşa_S.K."
+stand = "2026-12-01"
+
+[[clubs."Kasimpaşa SK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alfred Schreuder"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kasımpaşa_S.K."
+stand = "2026-12-01"
+
+[clubs."Kasimpaşa SK".stadium]
+name = "Recep Tayyip Erdoğan Stadium"
+
+[clubs."Alanyaspor"]
+name_local = "Alanyaspor"
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Alanyaspor"
+
+[[clubs."Alanyaspor".people]]
+role = "chairman"
+title = "Chairman"
+name = "Hasan Çavuşoğlu"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Alanyaspor"
+stand = "2026-12-01"
+
+[[clubs."Alanyaspor".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Uğur Uçar"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Alanyaspor"
+stand = "2026-12-01"
+
+[clubs."Alanyaspor".stadium]
+name = "Alanya Oba Stadium"
+
+[clubs."FC Andorra"]
+name_local = "FC Andorra"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Andorra"
+
+[[clubs."FC Andorra".people]]
+role = "owner"
+title = "Owner"
+name = "Gerard Piqué"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Andorra"
+stand = "2026-12-01"
+
+[[clubs."FC Andorra".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ferran Vilaseca"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Andorra"
+stand = "2026-12-01"
+
+[[clubs."FC Andorra".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Carles Manso"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Andorra"
+stand = "2026-12-01"
+
+[clubs."FC Andorra".stadium]
+name = "Estadi de la FAF"
+
+[clubs."Amed SK"]
+name_local = "Amed S.F.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Amed_S.F.K."
+
+[[clubs."Amed SK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Nahit Eren"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Amed_S.F.K."
+stand = "2026-12-01"
+
+[[clubs."Amed SK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Besnik Hasi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Amed_S.F.K."
+stand = "2026-12-01"
+
+[clubs."Amed SK".stadium]
+name = "Diyarbakır Stadium"
+
+[clubs."UD Almería"]
+name_local = "UD Almería"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/UD_Almería"
+
+[[clubs."UD Almería".people]]
+role = "owner"
+title = "Owner"
+name = "SMC Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UD_Almería"
+stand = "2026-12-01"
+
+[[clubs."UD Almería".people]]
+role = "chairman"
+title = "Chairman"
+name = "Mohammed Al-Khereiji"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UD_Almería"
+stand = "2026-12-01"
+
+[[clubs."UD Almería".people]]
+role = "head_coach"
+title = "Head coach"
+name = "García Pimienta"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UD_Almería"
+stand = "2026-12-01"
+
+[clubs."UD Almería".stadium]
+name = "UD Almería Stadium"
+
+[clubs."CD Castellón"]
+name_local = "CD Castellón"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/CD_Castellón"
+
+[[clubs."CD Castellón".people]]
+role = "owner"
+title = "Owner"
+name = "Bob Voulgaris"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Castellón"
+stand = "2026-12-01"
+
+[[clubs."CD Castellón".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bob Voulgaris"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Castellón"
+stand = "2026-12-01"
+
+[[clubs."CD Castellón".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Pablo Hernández"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Castellón"
+stand = "2026-12-01"
+
+[clubs."CD Castellón".stadium]
+name = "Estadio SkyFi Castalia"
+
+[clubs."Erzurumspor FK"]
+name_local = "Erzurumspor F.K."
+league = "Süper Lig"
+country = "Türkei"
+wikipedia = "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+
+[[clubs."Erzurumspor FK".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ahmet Dal"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+stand = "2026-12-01"
+
+[[clubs."Erzurumspor FK".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Serkan Özbalta"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+stand = "2026-12-01"
+
+[clubs."Erzurumspor FK".stadium]
+name = "Kazım Karabekir Stadium"
+
+[clubs."AD Ceuta FC"]
+name_local = "AD Ceuta FC"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/AD_Ceuta_FC"
+
+[[clubs."AD Ceuta FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Luhay Hamido"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AD_Ceuta_FC"
+stand = "2026-12-01"
+
+[[clubs."AD Ceuta FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Sergio Lobera"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AD_Ceuta_FC"
+stand = "2026-12-01"
+
+[clubs."AD Ceuta FC".stadium]
+name = "Estadio Alfonso Murube"
+
+[clubs."Hellas Verona"]
+name_local = "Hellas Verona FC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Hellas_Verona_FC"
+
+[[clubs."Hellas Verona".people]]
+role = "owner"
+title = "Owner"
+name = "Presidio Investors"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hellas_Verona_FC"
+stand = "2026-12-01"
+
+[[clubs."Hellas Verona".people]]
+role = "chairman"
+title = "Chairman"
+name = "Italo Zanzi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hellas_Verona_FC"
+stand = "2026-12-01"
+
+[[clubs."Hellas Verona".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Marco Baroni"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Hellas_Verona_FC"
+stand = "2026-12-01"
+
+[clubs."Hellas Verona".stadium]
+name = "Stadio Marcantonio Bentegodi"
+
+[clubs."Sporting Gijón"]
+name_local = "Sporting de Gijón"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Sporting_de_Gijón"
+
+[[clubs."Sporting Gijón".people]]
+role = "owner"
+title = "Owner"
+name = "Orlegi Sports"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sporting_de_Gijón"
+stand = "2026-12-01"
+
+[[clubs."Sporting Gijón".people]]
+role = "chairman"
+title = "Chairman"
+name = "Alejandro Irarragorri"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sporting_de_Gijón"
+stand = "2026-12-01"
+
+[[clubs."Sporting Gijón".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nicolás Larcamón"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sporting_de_Gijón"
+stand = "2026-12-01"
+
+[clubs."Sporting Gijón".stadium]
+name = "Estadio Municipal El Molinón"
+
+[clubs."Real Oviedo"]
+name_local = "Real Oviedo"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Real_Oviedo"
+
+[[clubs."Real Oviedo".people]]
+role = "owner"
+title = "Owner"
+name = "Grupo Pachuca"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Oviedo"
+stand = "2026-12-01"
+
+[[clubs."Real Oviedo".people]]
+role = "chairman"
+title = "Chairman"
+name = "Martín Peláez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Oviedo"
+stand = "2026-12-01"
+
+[[clubs."Real Oviedo".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Raúl González"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Oviedo"
+stand = "2026-12-01"
+
+[clubs."Real Oviedo".stadium]
+name = "Estadio Carlos Tartiere"
+
+[clubs."Real Valladolid"]
+name_local = "Real Valladolid"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Real_Valladolid"
+
+[[clubs."Real Valladolid".people]]
+role = "owner"
+title = "Owner"
+name = "Grupo Ignite"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Valladolid"
+stand = "2026-12-01"
+
+[[clubs."Real Valladolid".people]]
+role = "chairman"
+title = "Chairman"
+name = "Gabriel Solares"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Valladolid"
+stand = "2026-12-01"
+
+[[clubs."Real Valladolid".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fran Escribá"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Real_Valladolid"
+stand = "2026-12-01"
+
+[clubs."Real Valladolid".stadium]
+name = "José Zorrilla Stadium"
+
+[clubs."RCD Mallorca"]
+name_local = "RCD Mallorca"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/RCD_Mallorca"
+
+[[clubs."RCD Mallorca".people]]
+role = "owner"
+title = "Owner"
+name = "Andy Kohlberg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/RCD_Mallorca"
+stand = "2026-12-01"
+
+[[clubs."RCD Mallorca".people]]
+role = "chairman"
+title = "Chairman"
+name = "Andy Kohlberg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/RCD_Mallorca"
+stand = "2026-12-01"
+
+[[clubs."RCD Mallorca".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Luis García"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/RCD_Mallorca"
+stand = "2026-12-01"
+
+[clubs."RCD Mallorca".stadium]
+name = "Estadi Mallorca Son Moix"
+
+[clubs."Palermo FC"]
+name_local = "Palermo FC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Palermo_FC"
+
+[[clubs."Palermo FC".people]]
+role = "owner"
+title = "Owner"
+name = "City Football Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Palermo_FC"
+stand = "2026-12-01"
+
+[[clubs."Palermo FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Dario Mirri"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Palermo_FC"
+stand = "2026-12-01"
+
+[[clubs."Palermo FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Filippo Inzaghi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Palermo_FC"
+stand = "2026-12-01"
+
+[clubs."Palermo FC".stadium]
+name = "Stadio Renzo Barbera"
+
+[clubs."UC Sampdoria"]
+name_local = "UC Sampdoria"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/UC_Sampdoria"
+
+[[clubs."UC Sampdoria".people]]
+role = "owner"
+title = "Owner"
+name = "Blucerchiati S.p.A."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UC_Sampdoria"
+stand = "2026-12-01"
+
+[[clubs."UC Sampdoria".people]]
+role = "chairman"
+title = "Chairman"
+name = "Francesco De Gennaro"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UC_Sampdoria"
+stand = "2026-12-01"
+
+[[clubs."UC Sampdoria".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Luca D'Angelo"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UC_Sampdoria"
+stand = "2026-12-01"
+
+[clubs."UC Sampdoria".stadium]
+name = "Stadio Comunale Luigi Ferraris"
+
+[clubs."AEK Athens"]
+name_local = "AEK Athens F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+
+[[clubs."AEK Athens".people]]
+role = "owner"
+title = "Owner"
+name = "Marios Iliopoulos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+stand = "2026-12-01"
+
+[[clubs."AEK Athens".people]]
+role = "chairman"
+title = "Chairman"
+name = "Evangelos Aslanidis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+stand = "2026-12-01"
+
+[[clubs."AEK Athens".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Marko Nikolić"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+stand = "2026-12-01"
+
+[clubs."AEK Athens".stadium]
+name = "Agia Sophia Stadium"
+
+[clubs."US Catanzaro"]
+name_local = "US Catanzaro 1929"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/US_Catanzaro_1929"
+
+[[clubs."US Catanzaro".people]]
+role = "owner"
+title = "Owner"
+name = "AZ S.p.A."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Catanzaro_1929"
+stand = "2026-12-01"
+
+[[clubs."US Catanzaro".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Michele Mignani"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Catanzaro_1929"
+stand = "2026-12-01"
+
+[clubs."US Catanzaro".stadium]
+name = "Stadio Nicola Ceravolo"
+
+[clubs."LR Vicenza"]
+name_local = "LR Vicenza"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/LR_Vicenza"
+
+[[clubs."LR Vicenza".people]]
+role = "owner"
+title = "Owner"
+name = "OTB Group S.p.A."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/LR_Vicenza"
+stand = "2026-12-01"
+
+[[clubs."LR Vicenza".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fabio Gallo"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/LR_Vicenza"
+stand = "2026-12-01"
+
+[clubs."LR Vicenza".stadium]
+name = "Stadio Romeo Menti"
+
+[clubs."FC Empoli"]
+name_local = "Empoli FC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Empoli_FC"
+
+[[clubs."FC Empoli".people]]
+role = "owner"
+title = "Owner"
+name = "Fabrizio Corsi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Empoli_FC"
+stand = "2026-12-01"
+
+[[clubs."FC Empoli".people]]
+role = "chairman"
+title = "Chairman"
+name = "Fabrizio Corsi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Empoli_FC"
+stand = "2026-12-01"
+
+[[clubs."FC Empoli".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Matteo Andreoletti"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Empoli_FC"
+stand = "2026-12-01"
+
+[clubs."FC Empoli".stadium]
+name = "Stadio Carlo Castellani"
+
+[clubs."Modena FC"]
+name_local = "Modena FC 2018"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Modena_FC_2018"
+
+[[clubs."Modena FC".people]]
+role = "owner"
+title = "Owner"
+name = "Rivetex"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Modena_FC_2018"
+stand = "2026-12-01"
+
+[[clubs."Modena FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Carlo Rivetti"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Modena_FC_2018"
+stand = "2026-12-01"
+
+[[clubs."Modena FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Daniele Galloppa"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Modena_FC_2018"
+stand = "2026-12-01"
+
+[clubs."Modena FC".stadium]
+name = "Stadio Alberto Braglia"
+
+[clubs."Ascoli Calcio"]
+name_local = "Ascoli Calcio 1898 FC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
+
+[[clubs."Ascoli Calcio".people]]
+role = "owner"
+title = "Owner"
+name = "Passeri family"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
+stand = "2026-12-01"
+
+[[clubs."Ascoli Calcio".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bernardino Passeri"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
+stand = "2026-12-01"
+
+[[clubs."Ascoli Calcio".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Francesco Tomei"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
+stand = "2026-12-01"
+
+[clubs."Ascoli Calcio".stadium]
+name = "Stadio Cino e Lillo Del Duca"
+
+[clubs."SS Arezzo"]
+name_local = "SS Arezzo"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/SS_Arezzo"
+
+[[clubs."SS Arezzo".people]]
+role = "owner"
+title = "Owner"
+name = "Gelmax S.r.l."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SS_Arezzo"
+stand = "2026-12-01"
+
+[[clubs."SS Arezzo".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Cristian Bucchi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SS_Arezzo"
+stand = "2026-12-01"
+
+[clubs."SS Arezzo".stadium]
+name = "Stadio Città di Arezzo"
+
+[clubs."US Cremonese"]
+name_local = "US Cremonese"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/US_Cremonese"
+
+[[clubs."US Cremonese".people]]
+role = "owner"
+title = "Owner"
+name = "Giovanni Arvedi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Cremonese"
+stand = "2026-12-01"
+
+[[clubs."US Cremonese".people]]
+role = "chairman"
+title = "Chairman"
+name = "Maurizio Calcinoni"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Cremonese"
+stand = "2026-12-01"
+
+[[clubs."US Cremonese".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fabio Pecchia"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Cremonese"
+stand = "2026-12-01"
+
+[clubs."US Cremonese".stadium]
+name = "Stadio Giovanni Zini"
+
+[clubs."CD Tenerife"]
+name_local = "CD Tenerife"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/CD_Tenerife"
+
+[[clubs."CD Tenerife".people]]
+role = "chairman"
+title = "Chairman"
+name = "Felipe Miñambres"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Tenerife"
+stand = "2026-12-01"
+
+[[clubs."CD Tenerife".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Álvaro Cervera"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Tenerife"
+stand = "2026-12-01"
+
+[clubs."CD Tenerife".stadium]
+name = "Estadio Heliodoro Rodríguez López"
+
+[clubs."Mantova 1911"]
+name_local = "Mantova 1911"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Mantova_1911"
+
+[[clubs."Mantova 1911".people]]
+role = "owner"
+title = "Owner"
+name = "FP73 S.r.l."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Mantova_1911"
+stand = "2026-12-01"
+
+[[clubs."Mantova 1911".people]]
+role = "chairman"
+title = "Chairman"
+name = "Filippo Piccoli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Mantova_1911"
+stand = "2026-12-01"
+
+[[clubs."Mantova 1911".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Francesco Modesto"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Mantova_1911"
+stand = "2026-12-01"
+
+[clubs."Mantova 1911".stadium]
+name = "Stadio Danilo Martelli"
+
+[clubs."US Avellino"]
+name_local = "US Avellino 1912"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/US_Avellino_1912"
+
+[[clubs."US Avellino".people]]
+role = "owner"
+title = "Owner"
+name = "Gruppo D'Agostino"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Avellino_1912"
+stand = "2026-12-01"
+
+[[clubs."US Avellino".people]]
+role = "chairman"
+title = "Chairman"
+name = "Angelo Antonio D'Agostino"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Avellino_1912"
+stand = "2026-12-01"
+
+[[clubs."US Avellino".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alessandro Nesta"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Avellino_1912"
+stand = "2026-12-01"
+
+[clubs."US Avellino".stadium]
+name = "Stadio Partenio-Adriano Lombardi"
+
+[clubs."SD Eibar"]
+name_local = "SD Eibar"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/SD_Eibar"
+
+[[clubs."SD Eibar".people]]
+role = "chairman"
+title = "Chairman"
+name = "Amaia Gorostiza"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SD_Eibar"
+stand = "2026-12-01"
+
+[[clubs."SD Eibar".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jokin Aranbarri"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SD_Eibar"
+stand = "2026-12-01"
+
+[clubs."SD Eibar".stadium]
+name = "Estadio Municipal de Ipurúa"
+
+[clubs."CD Leganés"]
+name_local = "CD Leganés"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/CD_Leganés"
+
+[[clubs."CD Leganés".people]]
+role = "owner"
+title = "Owner"
+name = "885 Capital"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Leganés"
+stand = "2026-12-01"
+
+[[clubs."CD Leganés".people]]
+role = "chairman"
+title = "Chairman"
+name = "Eduardo Cosín"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Leganés"
+stand = "2026-12-01"
+
+[[clubs."CD Leganés".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Luis Carrión"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Leganés"
+stand = "2026-12-01"
+
+[clubs."CD Leganés".stadium]
+name = "Estadio Ontime Butarque"
+
+[clubs."UD Las Palmas"]
+name_local = "UD Las Palmas"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/UD_Las_Palmas"
+
+[[clubs."UD Las Palmas".people]]
+role = "chairman"
+title = "Chairman"
+name = "Miguel Ángel Ramírez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UD_Las_Palmas"
+stand = "2026-12-01"
+
+[[clubs."UD Las Palmas".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Albert Sánchez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/UD_Las_Palmas"
+stand = "2026-12-01"
+
+[clubs."UD Las Palmas".stadium]
+name = "Estadio Gran Canaria"
+
+[clubs."Pisa Sporting Club"]
+name_local = "Pisa SC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Pisa_SC"
+
+[[clubs."Pisa Sporting Club".people]]
+role = "owner"
+title = "Owner"
+name = "Alexander Knaster"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pisa_SC"
+stand = "2026-12-01"
+
+[[clubs."Pisa Sporting Club".people]]
+role = "chairman"
+title = "Chairman"
+name = "Damien Comolli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pisa_SC"
+stand = "2026-12-01"
+
+[[clubs."Pisa Sporting Club".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Paolo Bianco"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pisa_SC"
+stand = "2026-12-01"
+
+[clubs."Pisa Sporting Club".stadium]
+name = "Cetilar® Arena"
+
+[clubs."FC Südtirol"]
+name_local = "FC Südtirol"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Südtirol"
+
+[[clubs."FC Südtirol".people]]
+role = "chairman"
+title = "Chairman"
+name = "Gerhard Comper"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Südtirol"
+stand = "2026-12-01"
+
+[[clubs."FC Südtirol".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Davide Possanzini"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Südtirol"
+stand = "2026-12-01"
+
+[clubs."FC Südtirol".stadium]
+name = "Stadio Druso"
+
+[clubs."Benevento Calcio"]
+name_local = "Benevento Calcio"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Benevento_Calcio"
+
+[[clubs."Benevento Calcio".people]]
+role = "owner"
+title = "Owner"
+name = "IVPC Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Benevento_Calcio"
+stand = "2026-12-01"
+
+[[clubs."Benevento Calcio".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Antonio Floro Flores"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Benevento_Calcio"
+stand = "2026-12-01"
+
+[clubs."Benevento Calcio".stadium]
+name = "Stadio Ciro Vigorito"
+
+[clubs."Carrarese Calcio"]
+name_local = "Carrarese Calcio 1908"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Carrarese_Calcio_1908"
+
+[[clubs."Carrarese Calcio".people]]
+role = "chairman"
+title = "Chairman"
+name = "Manrico Gemignani"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Carrarese_Calcio_1908"
+stand = "2026-12-01"
+
+[[clubs."Carrarese Calcio".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Guido Pagliuca"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Carrarese_Calcio_1908"
+stand = "2026-12-01"
+
+[clubs."Carrarese Calcio".stadium]
+name = "Stadio dei Marmi"
+
+[clubs."CE Sabadell FC"]
+name_local = "CE Sabadell FC"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+
+[[clubs."CE Sabadell FC".people]]
+role = "owner"
+title = "Owner"
+name = "Adam Rothstein"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+stand = "2026-12-01"
+
+[[clubs."CE Sabadell FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Pau Morilla-Giner"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+stand = "2026-12-01"
+
+[[clubs."CE Sabadell FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Ferran Costa"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+stand = "2026-12-01"
+
+[clubs."CE Sabadell FC".stadium]
+name = "Nova Creu Alta"
+
+[clubs."Iraklis Thessaloniki"]
+name_local = "Iraklis F.C. (Thessaloniki)"
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Iraklis_F.C._(Thessaloniki)"
+
+[[clubs."Iraklis Thessaloniki".people]]
+role = "owner"
+title = "Owner"
+name = "Panagiotis Monemvasiotis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Iraklis_F.C._(Thessaloniki)"
+stand = "2026-12-01"
+
+[[clubs."Iraklis Thessaloniki".people]]
+role = "chairman"
+title = "Chairman"
+name = "Panagiotis Monemvasiotis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Iraklis_F.C._(Thessaloniki)"
+stand = "2026-12-01"
+
+[clubs."Iraklis Thessaloniki".stadium]
+name = "Kaftanzoglio Stadium"
+
+[clubs."Córdoba CF"]
+name_local = "Córdoba CF"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Córdoba_CF"
+
+[[clubs."Córdoba CF".people]]
+role = "owner"
+title = "Owner"
+name = "Infinity Capital"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Córdoba_CF"
+stand = "2026-12-01"
+
+[[clubs."Córdoba CF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Abdulla Al-Zain"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Córdoba_CF"
+stand = "2026-12-01"
+
+[[clubs."Córdoba CF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Iván Ania"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Córdoba_CF"
+stand = "2026-12-01"
+
+[clubs."Córdoba CF".stadium]
+name = "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba"
+
+[clubs."Girona FC"]
+name_local = "Girona FC"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Girona_FC"
+
+[[clubs."Girona FC".people]]
+role = "owner"
+title = "Owner"
+name = "City Football Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Girona_FC"
+stand = "2026-12-01"
+
+[[clubs."Girona FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Delfí Geli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Girona_FC"
+stand = "2026-12-01"
+
+[[clubs."Girona FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Quique Álvarez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Girona_FC"
+stand = "2026-12-01"
+
+[clubs."Girona FC".stadium]
+name = "Estadi Montilivi"
+
+[clubs."Atromitos Athens"]
+name_local = "Atromitos F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Atromitos_F.C."
+
+[[clubs."Atromitos Athens".people]]
+role = "owner"
+title = "Owner"
+name = "ETEKA"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Atromitos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Atromitos Athens".people]]
+role = "chairman"
+title = "Chairman"
+name = "Vasilios Betsis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Atromitos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Atromitos Athens".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Dušan Kerkez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Atromitos_F.C."
+stand = "2026-12-01"
+
+[clubs."Atromitos Athens".stadium]
+name = "Peristeri Stadium"
+
+[clubs."CD Eldense"]
+name_local = "CD Eldense"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/CD_Eldense"
+
+[[clubs."CD Eldense".people]]
+role = "owner"
+title = "Owner"
+name = "Lionel Messi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Eldense"
+stand = "2026-12-01"
+
+[[clubs."CD Eldense".people]]
+role = "chairman"
+title = "Chairman"
+name = "Pablo García Montañés"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Eldense"
+stand = "2026-12-01"
+
+[[clubs."CD Eldense".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Javi Calleja"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/CD_Eldense"
+stand = "2026-12-01"
+
+[clubs."CD Eldense".stadium]
+name = "Estadio Municipal Nuevo Pepico Amat"
+
+[clubs."Granada CF"]
+name_local = "Granada CF"
+league = "Segunda División"
+country = "Spanien"
+wikipedia = "https://en.wikipedia.org/wiki/Granada_CF"
+
+[[clubs."Granada CF".people]]
+role = "owner"
+title = "Owner"
+name = "Wuhan DDMC Football Club Management Co."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Granada_CF"
+stand = "2026-12-01"
+
+[[clubs."Granada CF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Sophia Yang"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Granada_CF"
+stand = "2026-12-01"
+
+[clubs."Granada CF".stadium]
+name = "Estadio Nuevo Los Cármenes"
+
+[clubs."Asteras Tripolis"]
+name_local = "Asteras Tripolis F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C."
+
+[[clubs."Asteras Tripolis".people]]
+role = "owner"
+title = "Owner"
+name = "Dimitrios Bakos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C."
+stand = "2026-12-01"
+
+[[clubs."Asteras Tripolis".people]]
+role = "chairman"
+title = "Chairman"
+name = "Georgios Borovilos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C."
+stand = "2026-12-01"
+
+[[clubs."Asteras Tripolis".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Gonçalo Feio"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C."
+stand = "2026-12-01"
+
+[clubs."Asteras Tripolis".stadium]
+name = "Theodoros Kolokotronis Stadium"
+
+[clubs."Virtus Entella"]
+name_local = "Virtus Entella"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Virtus_Entella"
+
+[[clubs."Virtus Entella".people]]
+role = "owner"
+title = "Owner"
+name = "Duferco Industrial S.A."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Virtus_Entella"
+stand = "2026-12-01"
+
+[[clubs."Virtus Entella".people]]
+role = "chairman"
+title = "Chairman"
+name = "Antonio Gozzi"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Virtus_Entella"
+stand = "2026-12-01"
+
+[[clubs."Virtus Entella".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Andrea Chiappella"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Virtus_Entella"
+stand = "2026-12-01"
+
+[clubs."Virtus Entella".stadium]
+name = "Stadio Enrico Sannazzari"
+
+[clubs."Aris Thessaloniki"]
+name_local = "Aris Thessaloniki F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+
+[[clubs."Aris Thessaloniki".people]]
+role = "owner"
+title = "Owner"
+name = "Amani Swiss"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+stand = "2026-12-01"
+
+[[clubs."Aris Thessaloniki".people]]
+role = "chairman"
+title = "Chairman"
+name = "Irini Karipidou"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+stand = "2026-12-01"
+
+[[clubs."Aris Thessaloniki".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Michalis Grigoriou"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+stand = "2026-12-01"
+
+[clubs."Aris Thessaloniki".stadium]
+name = "Kleanthis Vikelidis Stadium"
+
+[clubs."SS Juve Stabia"]
+name_local = "SS Juve Stabia"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/SS_Juve_Stabia"
+
+[[clubs."SS Juve Stabia".people]]
+role = "owner"
+title = "Owner"
+name = "Domus Srl"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SS_Juve_Stabia"
+stand = "2026-12-01"
+
+[[clubs."SS Juve Stabia".people]]
+role = "chairman"
+title = "Chairman"
+name = "Alfredo Guerri"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SS_Juve_Stabia"
+stand = "2026-12-01"
+
+[[clubs."SS Juve Stabia".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Pietro De Giorgio"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/SS_Juve_Stabia"
+stand = "2026-12-01"
+
+[clubs."SS Juve Stabia".stadium]
+name = "Stadio Romeo Menti"
+
+[clubs."Cesena FC"]
+name_local = "Cesena FC"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Cesena_FC"
+
+[[clubs."Cesena FC".people]]
+role = "owner"
+title = "Owner"
+name = "JRL Investment Partners LLC"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cesena_FC"
+stand = "2026-12-01"
+
+[[clubs."Cesena FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jonathan Aiello"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Cesena_FC"
+stand = "2026-12-01"
+
+[clubs."Cesena FC".stadium]
+name = "Orogel Stadium"
+
+[clubs."AE Kifisia"]
+name_local = "A.E. Kifisia F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/A.E._Kifisia_F.C."
+
+[[clubs."AE Kifisia".people]]
+role = "chairman"
+title = "Chairman"
+name = "Christos Pritsas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/A.E._Kifisia_F.C."
+stand = "2026-12-01"
+
+[[clubs."AE Kifisia".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Sebastián Leto"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/A.E._Kifisia_F.C."
+stand = "2026-12-01"
+
+[clubs."AE Kifisia".stadium]
+name = "Leoforos Alexandras Stadium"
+
+[clubs."Calcio Padova"]
+name_local = "Calcio Padova"
+league = "Serie B"
+country = "Italien"
+wikipedia = "https://en.wikipedia.org/wiki/Calcio_Padova"
+
+[[clubs."Calcio Padova".people]]
+role = "owner"
+title = "Owner"
+name = "Acciaierie Venete S.p.A."
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Calcio_Padova"
+stand = "2026-12-01"
+
+[[clubs."Calcio Padova".people]]
+role = "chairman"
+title = "Chairman"
+name = "Francesco Peghin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Calcio_Padova"
+stand = "2026-12-01"
+
+[[clubs."Calcio Padova".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Antonio Calabro"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Calcio_Padova"
+stand = "2026-12-01"
+
+[clubs."Calcio Padova".stadium]
+name = "Stadio Comunale Euganeo"
+
+[clubs."PAOK Thessaloniki"]
+name_local = "PAOK FC"
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/PAOK_FC"
+
+[[clubs."PAOK Thessaloniki".people]]
+role = "owner"
+title = "Owner"
+name = "Dimera Group Limited Ltd"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/PAOK_FC"
+stand = "2026-12-01"
+
+[[clubs."PAOK Thessaloniki".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ivan Savvidis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/PAOK_FC"
+stand = "2026-12-01"
+
+[[clubs."PAOK Thessaloniki".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alessio Lisci"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/PAOK_FC"
+stand = "2026-12-01"
+
+[clubs."PAOK Thessaloniki".stadium]
+name = "Toumba Stadium"
+
+[clubs."CS Marítimo"]
+name_local = "C.S. Marítimo"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/C.S._Marítimo"
+
+[[clubs."CS Marítimo".people]]
+role = "chairman"
+title = "Chairman"
+name = "Carlos André Gomes"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.S._Marítimo"
+stand = "2026-12-01"
+
+[[clubs."CS Marítimo".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mitchell van der Gaag"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.S._Marítimo"
+stand = "2026-12-01"
+
+[clubs."CS Marítimo".stadium]
+name = "Estádio do Marítimo"
+
+[clubs."CD Nacional"]
+name_local = "C.D. Nacional"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/C.D._Nacional"
+
+[[clubs."CD Nacional".people]]
+role = "chairman"
+title = "Chairman"
+name = "Rui Alves"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.D._Nacional"
+stand = "2026-12-01"
+
+[[clubs."CD Nacional".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Alexandre Santos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.D._Nacional"
+stand = "2026-12-01"
+
+[clubs."CD Nacional".stadium]
+name = "Estádio da Madeira"
+
+[clubs."Panathinaikos FC"]
+name_local = "Panathinaikos F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+
+[[clubs."Panathinaikos FC".people]]
+role = "owner"
+title = "Owner"
+name = "Giannis Alafouzos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Panathinaikos FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Giannis Alafouzos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Panathinaikos FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jacob Neestrup"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+stand = "2026-12-01"
+
+[clubs."Panathinaikos FC".stadium]
+name = "Athens Olympic Stadium"
+
+[clubs."FC Nantes"]
+name_local = "FC Nantes"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Nantes"
+
+[[clubs."FC Nantes".people]]
+role = "owner"
+title = "Owner"
+name = "Waldemar Kita"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nantes"
+stand = "2026-12-01"
+
+[[clubs."FC Nantes".people]]
+role = "chairman"
+title = "Chairman"
+name = "Waldemar Kita"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nantes"
+stand = "2026-12-01"
+
+[[clubs."FC Nantes".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Grégory Poirier"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nantes"
+stand = "2026-12-01"
+
+[clubs."FC Nantes".stadium]
+name = "Stade de la Beaujoire"
+
+[clubs."FC Metz"]
+name_local = "FC Metz"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Metz"
+
+[[clubs."FC Metz".people]]
+role = "owner"
+title = "Owner"
+name = "Bernard Serin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Metz"
+stand = "2026-12-01"
+
+[[clubs."FC Metz".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bernard Serin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Metz"
+stand = "2026-12-01"
+
+[[clubs."FC Metz".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Grégory Proment"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Metz"
+stand = "2026-12-01"
+
+[clubs."FC Metz".stadium]
+name = "Stade Saint-Symphorien"
+
+[clubs."GD Estoril Praia"]
+name_local = "G.D. Estoril Praia"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+
+[[clubs."GD Estoril Praia".people]]
+role = "owner"
+title = "Owner"
+name = "Global Football Holdings"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+stand = "2026-12-01"
+
+[[clubs."GD Estoril Praia".people]]
+role = "chairman"
+title = "Chairman"
+name = "Rui Costa"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+stand = "2026-12-01"
+
+[[clubs."GD Estoril Praia".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Leandro Pires"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+stand = "2026-12-01"
+
+[clubs."GD Estoril Praia".stadium]
+name = "Estádio António Coimbra da Mota"
+
+[clubs."Gil Vicente FC"]
+name_local = "Gil Vicente F.C."
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+
+[[clubs."Gil Vicente FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Rui Silva"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+stand = "2026-12-01"
+
+[[clubs."Gil Vicente FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Luís Pinto"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+stand = "2026-12-01"
+
+[clubs."Gil Vicente FC".stadium]
+name = "Estádio Cidade de Barcelos"
+
+[clubs."Moreirense FC"]
+name_local = "Moreirense F.C."
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/Moreirense_F.C."
+
+[[clubs."Moreirense FC".people]]
+role = "owner"
+title = "Owner"
+name = "Black Knight Football Club"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Moreirense_F.C."
+stand = "2026-12-01"
+
+[[clubs."Moreirense FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Vítor Magalhães"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Moreirense_F.C."
+stand = "2026-12-01"
+
+[[clubs."Moreirense FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Vasco Botelho da Costa"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Moreirense_F.C."
+stand = "2026-12-01"
+
+[clubs."Moreirense FC".stadium]
+name = "Parque de Jogos Comendador Joaquim de Almeida Freitas"
+
+[clubs."Rio Ave FC"]
+name_local = "Rio Ave F.C."
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+
+[[clubs."Rio Ave FC".people]]
+role = "owner"
+title = "Owner"
+name = "Evangelos Marinakis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+stand = "2026-12-01"
+
+[[clubs."Rio Ave FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Alexandrina Cruz"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+stand = "2026-12-01"
+
+[[clubs."Rio Ave FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Vasco Seabra"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+stand = "2026-12-01"
+
+[clubs."Rio Ave FC".stadium]
+name = "Estádio do Rio Ave FC"
+
+[clubs."AS Nancy Lorraine"]
+name_local = "AS Nancy Lorraine"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine"
+
+[[clubs."AS Nancy Lorraine".people]]
+role = "owner"
+title = "Owner"
+name = "Chien Lee"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine"
+stand = "2026-12-01"
+
+[[clubs."AS Nancy Lorraine".people]]
+role = "chairman"
+title = "Chairman"
+name = "Nicolas Holveck"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine"
+stand = "2026-12-01"
+
+[[clubs."AS Nancy Lorraine".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Oswald Tanchot"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine"
+stand = "2026-12-01"
+
+[clubs."AS Nancy Lorraine".stadium]
+name = "Stade Marcel Picot"
+
+[clubs."Montpellier HSC"]
+name_local = "Montpellier HSC"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Montpellier_HSC"
+
+[[clubs."Montpellier HSC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Laurent Nicollin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Montpellier_HSC"
+stand = "2026-12-01"
+
+[[clubs."Montpellier HSC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Zoumana Camara"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Montpellier_HSC"
+stand = "2026-12-01"
+
+[clubs."Montpellier HSC".stadium]
+name = "Stade de la Mosson"
+
+[clubs."EA Guingamp"]
+name_local = "En Avant Guingamp"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/En_Avant_Guingamp"
+
+[[clubs."EA Guingamp".people]]
+role = "chairman"
+title = "Chairman"
+name = "Frédéric Legrand"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/En_Avant_Guingamp"
+stand = "2026-12-01"
+
+[[clubs."EA Guingamp".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Sylvain Ripoll"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/En_Avant_Guingamp"
+stand = "2026-12-01"
+
+[clubs."EA Guingamp".stadium]
+name = "Stade de Roudourou"
+
+[clubs."OFI Crete"]
+name_local = "OFI Crete F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+
+[[clubs."OFI Crete".people]]
+role = "chairman"
+title = "Chairman"
+name = "Michael Bousis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+stand = "2026-12-01"
+
+[[clubs."OFI Crete".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Christos Kontis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+stand = "2026-12-01"
+
+[clubs."OFI Crete".stadium]
+name = "Pankritio Stadium"
+
+[clubs."Estrela da Amadora"]
+name_local = "C.F. Estrela da Amadora"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+
+[[clubs."Estrela da Amadora".people]]
+role = "chairman"
+title = "Chairman"
+name = "Johannes Mösmang"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+stand = "2026-12-01"
+
+[clubs."Estrela da Amadora".stadium]
+name = "Estádio José Gomes"
+
+[clubs."Grenoble Foot 38"]
+name_local = "Grenoble Foot 38"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+
+[[clubs."Grenoble Foot 38".people]]
+role = "owner"
+title = "Owner"
+name = "Stéphane Rosnoblet"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+stand = "2026-12-01"
+
+[[clubs."Grenoble Foot 38".people]]
+role = "chairman"
+title = "Chairman"
+name = "Stéphane Rosnoblet"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+stand = "2026-12-01"
+
+[[clubs."Grenoble Foot 38".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Olivier Frapolli"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+stand = "2026-12-01"
+
+[clubs."Grenoble Foot 38".stadium]
+name = "Stade des Alpes"
+
+[clubs."Clermont Foot 63"]
+name_local = "Clermont Foot"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Clermont_Foot"
+
+[[clubs."Clermont Foot 63".people]]
+role = "owner"
+title = "Owner"
+name = "Ahmet Schaefer"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Clermont_Foot"
+stand = "2026-12-01"
+
+[[clubs."Clermont Foot 63".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ahmet Schaefer"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Clermont_Foot"
+stand = "2026-12-01"
+
+[[clubs."Clermont Foot 63".people]]
+role = "head_coach"
+title = "Head coach"
+name = "David Guion"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Clermont_Foot"
+stand = "2026-12-01"
+
+[clubs."Clermont Foot 63".stadium]
+name = "Stade Gabriel-Montpied"
+
+[clubs."Dijon FCO"]
+name_local = "Dijon FCO"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Dijon_FCO"
+
+[[clubs."Dijon FCO".people]]
+role = "chairman"
+title = "Chairman"
+name = "Pierre-Henri Deballon"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dijon_FCO"
+stand = "2026-12-01"
+
+[[clubs."Dijon FCO".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Baptiste Ridira"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Dijon_FCO"
+stand = "2026-12-01"
+
+[clubs."Dijon FCO".stadium]
+name = "Stade Gaston Gérard"
+
+[clubs."APO Levadiakos"]
+name_local = "Levadiakos F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+
+[[clubs."APO Levadiakos".people]]
+role = "owner"
+title = "Owner"
+name = "Andreas Kolokythas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+stand = "2026-12-01"
+
+[[clubs."APO Levadiakos".people]]
+role = "chairman"
+title = "Chairman"
+name = "Dimitrios Pantiskos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+stand = "2026-12-01"
+
+[[clubs."APO Levadiakos".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Elias Charalambous"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+stand = "2026-12-01"
+
+[clubs."APO Levadiakos".stadium]
+name = "Levadia Municipal Stadium"
+
+[clubs."Red Star FC"]
+name_local = "Red Star FC"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Red_Star_FC"
+
+[[clubs."Red Star FC".people]]
+role = "owner"
+title = "Owner"
+name = "A-CAP"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Red_Star_FC"
+stand = "2026-12-01"
+
+[[clubs."Red Star FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Patrice Haddad"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Red_Star_FC"
+stand = "2026-12-01"
+
+[[clubs."Red Star FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Damien Perrinelle"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Red_Star_FC"
+stand = "2026-12-01"
+
+[clubs."Red Star FC".stadium]
+name = "Stade Bauer"
+
+[clubs."Kalamata FC"]
+name_local = "Kalamata F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Kalamata_F.C."
+
+[[clubs."Kalamata FC".people]]
+role = "owner"
+title = "Owner"
+name = "George Prassas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kalamata_F.C."
+stand = "2026-12-01"
+
+[[clubs."Kalamata FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "George Prassas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kalamata_F.C."
+stand = "2026-12-01"
+
+[[clubs."Kalamata FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Panagiotis Christofileas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Kalamata_F.C."
+stand = "2026-12-01"
+
+[clubs."Kalamata FC".stadium]
+name = "Kalamata Municipal Stadium"
+
+[clubs."Stade Lavallois"]
+name_local = "Stade Lavallois"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Stade_Lavallois"
+
+[[clubs."Stade Lavallois".people]]
+role = "chairman"
+title = "Chairman"
+name = "Laurent Lairy"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stade_Lavallois"
+stand = "2026-12-01"
+
+[[clubs."Stade Lavallois".people]]
+role = "head_coach"
+title = "Head coach"
+name = "David Vignes"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stade_Lavallois"
+stand = "2026-12-01"
+
+[clubs."Stade Lavallois".stadium]
+name = "Stade Francis Le Basser"
+
+[clubs."Pau FC"]
+name_local = "Pau FC"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Pau_FC"
+
+[[clubs."Pau FC".people]]
+role = "owner"
+title = "Owner"
+name = "Bernard Laporte-Fray"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pau_FC"
+stand = "2026-12-01"
+
+[[clubs."Pau FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bernard Laporte-Fray"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pau_FC"
+stand = "2026-12-01"
+
+[[clubs."Pau FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Thierry Debès"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Pau_FC"
+stand = "2026-12-01"
+
+[clubs."Pau FC".stadium]
+name = "Nouste Camp"
+
+[clubs."US Boulogne"]
+name_local = "US Boulogne"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/US_Boulogne"
+
+[[clubs."US Boulogne".people]]
+role = "chairman"
+title = "Chairman"
+name = "Vincent Boutillier"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Boulogne"
+stand = "2026-12-01"
+
+[[clubs."US Boulogne".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Fabien Dagneaux"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/US_Boulogne"
+stand = "2026-12-01"
+
+[clubs."US Boulogne".stadium]
+name = "Stade de la Libération"
+
+[clubs."USL Dunkerque"]
+name_local = "USL Dunkerque"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/USL_Dunkerque"
+
+[[clubs."USL Dunkerque".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jasper Yildirim"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/USL_Dunkerque"
+stand = "2026-12-01"
+
+[[clubs."USL Dunkerque".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Albert Sánchez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/USL_Dunkerque"
+stand = "2026-12-01"
+
+[clubs."USL Dunkerque".stadium]
+name = "Stade Marcel-Tribut"
+
+[clubs."CD Santa Clara"]
+name_local = "C.D. Santa Clara"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+
+[[clubs."CD Santa Clara".people]]
+role = "chairman"
+title = "Chairman"
+name = "Bruno Vicintin"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+stand = "2026-12-01"
+
+[clubs."CD Santa Clara".stadium]
+name = "Estádio de São Miguel"
+
+[clubs."Académico Viseu"]
+name_local = "Académico de Viseu F.C."
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/Académico_de_Viseu_F.C."
+
+[[clubs."Académico Viseu".people]]
+role = "owner"
+title = "Owner"
+name = "Dietmar Hopp"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Académico_de_Viseu_F.C."
+stand = "2026-12-01"
+
+[[clubs."Académico Viseu".people]]
+role = "chairman"
+title = "Chairman"
+name = "Mariano Maroto Lopez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Académico_de_Viseu_F.C."
+stand = "2026-12-01"
+
+[[clubs."Académico Viseu".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Bruno Pinheiro"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Académico_de_Viseu_F.C."
+stand = "2026-12-01"
+
+[clubs."Académico Viseu".stadium]
+name = "Estádio do Fontelo"
+
+[clubs."Casa Pia AC"]
+name_local = "Casa Pia A.C."
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+
+[[clubs."Casa Pia AC".people]]
+role = "owner"
+title = "Owner"
+name = "Robert Platek"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+stand = "2026-12-01"
+
+[[clubs."Casa Pia AC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Victor Franco"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+stand = "2026-12-01"
+
+[[clubs."Casa Pia AC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Filipe Coelho"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+stand = "2026-12-01"
+
+[clubs."Casa Pia AC".stadium]
+name = "Estádio Pina Manique"
+
+[clubs."FC Alverca"]
+name_local = "F.C. Alverca"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/F.C._Alverca"
+
+[[clubs."FC Alverca".people]]
+role = "owner"
+title = "Owner"
+name = "Vinícius Júnior"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Alverca"
+stand = "2026-12-01"
+
+[[clubs."FC Alverca".people]]
+role = "chairman"
+title = "Chairman"
+name = "Fernando Orge"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Alverca"
+stand = "2026-12-01"
+
+[[clubs."FC Alverca".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Sérgio Ferreira"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Alverca"
+stand = "2026-12-01"
+
+[clubs."FC Alverca".stadium]
+name = "Complexo Desportivo FC Alverca"
+
+[clubs."FC Famalicão"]
+name_local = "F.C. Famalicão"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/F.C._Famalicão"
+
+[[clubs."FC Famalicão".people]]
+role = "owner"
+title = "Owner"
+name = "Quantum Pacific Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Famalicão"
+stand = "2026-12-01"
+
+[[clubs."FC Famalicão".people]]
+role = "chairman"
+title = "Chairman"
+name = "Miguel Ribeiro"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Famalicão"
+stand = "2026-12-01"
+
+[clubs."FC Famalicão".stadium]
+name = "Estádio Municipal 22 de Junho"
+
+[clubs."Panetolikos FC"]
+name_local = "Panetolikos F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+
+[[clubs."Panetolikos FC".people]]
+role = "owner"
+title = "Owner"
+name = "Fotis Kostoulas"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Panetolikos FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Gerasimos Belevonis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Panetolikos FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Giorgos Petrakis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+stand = "2026-12-01"
+
+[clubs."Panetolikos FC".stadium]
+name = "Panetolikos Stadium"
+
+[clubs."FC Annecy"]
+name_local = "FC Annecy"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Annecy"
+
+[[clubs."FC Annecy".people]]
+role = "owner"
+title = "Owner"
+name = "Phillipe Rey-Gorrez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Annecy"
+stand = "2026-12-01"
+
+[[clubs."FC Annecy".people]]
+role = "chairman"
+title = "Chairman"
+name = "Sébastien Faraglia"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Annecy"
+stand = "2026-12-01"
+
+[[clubs."FC Annecy".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Laurent Guyot"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Annecy"
+stand = "2026-12-01"
+
+[clubs."FC Annecy".stadium]
+name = "Parc des Sports"
+
+[clubs."FC Arouca"]
+name_local = "F.C. Arouca"
+league = "Primeira Liga"
+country = "Portugal"
+wikipedia = "https://en.wikipedia.org/wiki/F.C._Arouca"
+
+[[clubs."FC Arouca".people]]
+role = "chairman"
+title = "Chairman"
+name = "Carlos Pinho"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Arouca"
+stand = "2026-12-01"
+
+[[clubs."FC Arouca".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Vítor Severino"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Arouca"
+stand = "2026-12-01"
+
+[clubs."FC Arouca".stadium]
+name = "Estádio Municipal de Arouca"
+
+[clubs."Volos NPS"]
+name_local = "Volos F.C."
+league = "Super League Greece"
+country = "Griechenland"
+wikipedia = "https://en.wikipedia.org/wiki/Volos_F.C."
+
+[[clubs."Volos NPS".people]]
+role = "chairman"
+title = "Chairman"
+name = "Georgios Spiridopoulos"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Volos_F.C."
+stand = "2026-12-01"
+
+[[clubs."Volos NPS".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Juan Carlos Garrido"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Volos_F.C."
+stand = "2026-12-01"
+
+[clubs."Volos NPS".stadium]
+name = "Panthessaliko Stadium"
+
+[clubs."FC København"]
+name_local = "F.C. Copenhagen"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/F.C._Copenhagen"
+
+[[clubs."FC København".people]]
+role = "owner"
+title = "Owner"
+name = "Parken Sport & Entertainment A"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Copenhagen"
+stand = "2026-12-01"
+
+[[clubs."FC København".people]]
+role = "chairman"
+title = "Chairman"
+name = "Henrik Møgelmose"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Copenhagen"
+stand = "2026-12-01"
+
+[[clubs."FC København".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Bo Svensson"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/F.C._Copenhagen"
+stand = "2026-12-01"
+
+[clubs."FC København".stadium]
+name = "Parken Stadium"
+
+[clubs."Brøndby IF"]
+name_local = "Brøndby IF"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Brøndby_IF"
+
+[[clubs."Brøndby IF".people]]
+role = "owner"
+title = "Owner"
+name = "Global Football Holdings"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Brøndby_IF"
+stand = "2026-12-01"
+
+[[clubs."Brøndby IF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jan Bech Andersen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Brøndby_IF"
+stand = "2026-12-01"
+
+[[clubs."Brøndby IF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Thomas Nørgaard"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Brøndby_IF"
+stand = "2026-12-01"
+
+[clubs."Brøndby IF".stadium]
+name = "Brøndby Stadium"
+
+[clubs."FC Sochaux-Montbéliard"]
+name_local = "FC Sochaux"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Sochaux"
+
+[[clubs."FC Sochaux-Montbéliard".people]]
+role = "owner"
+title = "Owner"
+name = "FCSM 2028"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Sochaux"
+stand = "2026-12-01"
+
+[[clubs."FC Sochaux-Montbéliard".people]]
+role = "chairman"
+title = "Chairman"
+name = "Clément Calvez"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Sochaux"
+stand = "2026-12-01"
+
+[[clubs."FC Sochaux-Montbéliard".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Vincent Hognon"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Sochaux"
+stand = "2026-12-01"
+
+[clubs."FC Sochaux-Montbéliard".stadium]
+name = "Stade Auguste Bonal"
+
+[clubs."Lyngby Boldklub"]
+name_local = "Lyngby BK"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Lyngby_BK"
+
+[[clubs."Lyngby Boldklub".people]]
+role = "chairman"
+title = "Chairman"
+name = "Tommy Petersen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Lyngby_BK"
+stand = "2026-12-01"
+
+[clubs."Lyngby Boldklub".stadium]
+name = "Lyngby Stadion"
+
+[clubs."AS Saint-Étienne"]
+name_local = "AS Saint-Étienne"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+
+[[clubs."AS Saint-Étienne".people]]
+role = "owner"
+title = "Owner"
+name = "Kilmer Sports Ventures"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+stand = "2026-12-01"
+
+[[clubs."AS Saint-Étienne".people]]
+role = "chairman"
+title = "Chairman"
+name = "Ivan Gazidis"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+stand = "2026-12-01"
+
+[[clubs."AS Saint-Étienne".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Ian Cathro"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+stand = "2026-12-01"
+
+[clubs."AS Saint-Étienne".stadium]
+name = "Stade Geoffroy-Guichard"
+
+[clubs."Odense Boldklub"]
+name_local = "Odense Boldklub"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Odense_Boldklub"
+
+[[clubs."Odense Boldklub".people]]
+role = "owner"
+title = "Owner"
+name = "Odense Sport & Event"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Odense_Boldklub"
+stand = "2026-12-01"
+
+[[clubs."Odense Boldklub".people]]
+role = "chairman"
+title = "Chairman"
+name = "Niels Thorborg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Odense_Boldklub"
+stand = "2026-12-01"
+
+[[clubs."Odense Boldklub".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Thomas Thomasberg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Odense_Boldklub"
+stand = "2026-12-01"
+
+[clubs."Odense Boldklub".stadium]
+name = "Nature Energy Park"
+
+[clubs."Aarhus GF"]
+name_local = "Aarhus Gymnastikforening"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+
+[[clubs."Aarhus GF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jacob Nielsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+stand = "2026-12-01"
+
+[[clubs."Aarhus GF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jakob Poulsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+stand = "2026-12-01"
+
+[clubs."Aarhus GF".stadium]
+name = "Ceres Park Vejlby"
+
+[clubs."FC Midtjylland"]
+name_local = "FC Midtjylland"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Midtjylland"
+
+[[clubs."FC Midtjylland".people]]
+role = "owner"
+title = "Owner"
+name = "Anders Holch Povlsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Midtjylland"
+stand = "2026-12-01"
+
+[[clubs."FC Midtjylland".people]]
+role = "chairman"
+title = "Chairman"
+name = "Claus Steinlein"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Midtjylland"
+stand = "2026-12-01"
+
+[[clubs."FC Midtjylland".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Mike Tullberg"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Midtjylland"
+stand = "2026-12-01"
+
+[clubs."FC Midtjylland".stadium]
+name = "MCH Arena"
+
+[clubs."FC Nordsjælland"]
+name_local = "FC Nordsjælland"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/FC_Nordsjælland"
+
+[[clubs."FC Nordsjælland".people]]
+role = "owner"
+title = "Owner"
+name = "Pathways Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nordsjælland"
+stand = "2026-12-01"
+
+[[clubs."FC Nordsjælland".people]]
+role = "chairman"
+title = "Chairman"
+name = "Tom Vernon"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nordsjælland"
+stand = "2026-12-01"
+
+[[clubs."FC Nordsjælland".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Jens Fønsskov Olsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/FC_Nordsjælland"
+stand = "2026-12-01"
+
+[clubs."FC Nordsjælland".stadium]
+name = "Right to Dream Park"
+
+[clubs."Viborg FF"]
+name_local = "Viborg FF"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Viborg_FF"
+
+[[clubs."Viborg FF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Kim Nielsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Viborg_FF"
+stand = "2026-12-01"
+
+[[clubs."Viborg FF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nickolai Lund"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Viborg_FF"
+stand = "2026-12-01"
+
+[clubs."Viborg FF".stadium]
+name = "Energi Viborg Arena"
+
+[clubs."Stade de Reims"]
+name_local = "Stade de Reims"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Stade_de_Reims"
+
+[[clubs."Stade de Reims".people]]
+role = "owner"
+title = "Owner"
+name = "Jean-Pierre Caillot"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stade_de_Reims"
+stand = "2026-12-01"
+
+[[clubs."Stade de Reims".people]]
+role = "chairman"
+title = "Chairman"
+name = "Jean-Pierre Caillot"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stade_de_Reims"
+stand = "2026-12-01"
+
+[[clubs."Stade de Reims".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Nicolas Usaï"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Stade_de_Reims"
+stand = "2026-12-01"
+
+[clubs."Stade de Reims".stadium]
+name = "Stade Auguste-Delaune"
+
+[clubs."AC Horsens"]
+name_local = "AC Horsens"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/AC_Horsens"
+
+[[clubs."AC Horsens".people]]
+role = "chairman"
+title = "Chairman"
+name = "William Harrison Binnie"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AC_Horsens"
+stand = "2026-12-01"
+
+[[clubs."AC Horsens".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Niki Zimling"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/AC_Horsens"
+stand = "2026-12-01"
+
+[clubs."AC Horsens".stadium]
+name = "Hybel Arena Horsens"
+
+[clubs."Silkeborg IF"]
+name_local = "Silkeborg IF"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Silkeborg_IF"
+
+[[clubs."Silkeborg IF".people]]
+role = "owner"
+title = "Owner"
+name = "Trivela Group"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Silkeborg_IF"
+stand = "2026-12-01"
+
+[[clubs."Silkeborg IF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Kent Madsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Silkeborg_IF"
+stand = "2026-12-01"
+
+[[clubs."Silkeborg IF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Morten Dahm Kjærgaard"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Silkeborg_IF"
+stand = "2026-12-01"
+
+[clubs."Silkeborg IF".stadium]
+name = "JYSK Park"
+
+[clubs."Sønderjyske Fodbold"]
+name_local = "Sønderjyske Fodbold"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Sønderjyske_Fodbold"
+
+[[clubs."Sønderjyske Fodbold".people]]
+role = "owner"
+title = "Owner"
+name = "Davidsen Family & MKH Fodbold A"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sønderjyske_Fodbold"
+stand = "2026-12-01"
+
+[[clubs."Sønderjyske Fodbold".people]]
+role = "chairman"
+title = "Chairman"
+name = "Søren Davidsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sønderjyske_Fodbold"
+stand = "2026-12-01"
+
+[[clubs."Sønderjyske Fodbold".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Simon Poulsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Sønderjyske_Fodbold"
+stand = "2026-12-01"
+
+[clubs."Sønderjyske Fodbold".stadium]
+name = "Sydbank Park"
+
+[clubs."Randers FC"]
+name_local = "Randers FC"
+league = "Danish Superliga"
+country = "Dänemark"
+wikipedia = "https://en.wikipedia.org/wiki/Randers_FC"
+
+[[clubs."Randers FC".people]]
+role = "chairman"
+title = "Chairman"
+name = "Per Hastrup"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Randers_FC"
+stand = "2026-12-01"
+
+[[clubs."Randers FC".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Rasmus Bertelsen"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Randers_FC"
+stand = "2026-12-01"
+
+[clubs."Randers FC".stadium]
+name = "Cepheus Park Randers"
+
+[clubs."Rodez AF"]
+name_local = "Rodez AF"
+league = "Ligue 2"
+country = "Frankreich"
+wikipedia = "https://en.wikipedia.org/wiki/Rodez_AF"
+
+[[clubs."Rodez AF".people]]
+role = "chairman"
+title = "Chairman"
+name = "Pierre-Olivier Murat"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Rodez_AF"
+stand = "2026-12-01"
+
+[[clubs."Rodez AF".people]]
+role = "head_coach"
+title = "Head coach"
+name = "Didier Santini"
+sicher = true
+quelle = "https://en.wikipedia.org/wiki/Rodez_AF"
+stand = "2026-12-01"
+
+[clubs."Rodez AF".stadium]
+name = "Stade Paul-Lignon"

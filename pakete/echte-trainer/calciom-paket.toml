@@ -2,7 +2,7 @@
 id = "echte-trainer"
 name = "Echte Trainer"
 art = "trainer"
-version = "1.0.0"
+version = "1.1.0"
 autor = "Fabian Zettl"
 lizenz = "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, eigene Recherche), keine Spieldateien."
 calciom = ">=0.7"

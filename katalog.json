@@ -59,23 +59,23 @@
    "id": "echte-trainer",
    "name": "Echte Trainer",
    "art": "trainer",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, eigene Recherche), keine Spieldateien.",
    "calciom": ">=0.7",
    "beschreibung": "Echte Vereins- und Nationaltrainer mit Werdegang.",
    "hinweis": "Enthält Namen echter Personen. Namen gehören ihren Inhabern.",
-   "groesse": 262971,
+   "groesse": 279789,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 391,
-     "sha256": "eaa659ae24e03c3dfc1af8fd6c2ae0ea39f2a4af983c84ce72866cc3813c98c4"
+     "sha256": "d3f43ab88895957b3e0f5f0bfdf89c722244f1b5838b58e930510863245e5f4c"
     },
     {
      "pfad": "regeln/nationaltrainer.toml",
-     "groesse": 30882,
-     "sha256": "ea596e4cb411d0b1bec32ba964bc35b49fead71f3d7174a77c6941ce41404307"
+     "groesse": 30431,
+     "sha256": "4532c08d6d9c220024dedea7aaf586454eb450af6040000059ad10b136b9c13b"
     },
     {
      "pfad": "trainer_zuordnung.json",
@@ -84,8 +84,8 @@
     },
     {
      "pfad": "trainerbank.json",
-     "groesse": 231294,
-     "sha256": "34f110811c2854b63954d5967aef59cff7c09683f18c73c6c86ae0f8113c9adb"
+     "groesse": 248563,
+     "sha256": "f16ad4f51f24c15d08260309f9913de586ea06c746672325995c2e942f14c116"
     }
    ]
   },
@@ -93,23 +93,23 @@
    "id": "echte-vereinsfuehrung",
    "name": "Echte Vereinsführungen und Stadien",
    "art": "vereine",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
    "calciom": ">=0.7",
    "beschreibung": "Präsidenten, Vorstände, Sportdirektoren, Stadion- und Trainingsgeländenamen der Vereine.",
-   "hinweis": "Enthält Namen echter Personen und Orte, Stand der Wikipedia-Seiten vom 23.11.2026. Namen und Marken gehören ihren Inhabern.",
-   "groesse": 500261,
+   "hinweis": "Enthält Namen echter Personen und Orte, Stand der Wikipedia-Seiten vom 1.12.2026 (ältere Einträge 23.11.2026). Namen und Marken gehören ihren Inhabern.",
+   "groesse": 609112,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 508,
-     "sha256": "74a71878707c03c26c842b8754fbfb13a8e9b19e87ce851d617c05fbb01f7cc5"
+     "groesse": 538,
+     "sha256": "07db1a951dda80b15bbbf8ecf3c3909709f5b44c45744ae072a03e20fb7aa4fd"
     },
     {
      "pfad": "vereinsfuehrung.toml",
-     "groesse": 499753,
-     "sha256": "dff6e848165ce6b84a360f38259bab4799ec9f8be53f58d8dd5a7fdc023c218c"
+     "groesse": 608574,
+     "sha256": "3057485d6f82b768c0ce75262461058b224bb7977c4a74204f19409d2712396d"
     }
    ]
   },
