@@ -1,0 +1,51 @@
+CalcioM Kit Studio – sources and licences of the logos in this pack.
+Names and trademarks belong to their owners; the logos are only used to recognise and show kit brands and sponsors.
+
+Brand logos from the original Kit Studio by dcMario83 (were built into kit_studio.html):
+  macron.png  (Macron)
+  nike.png  (Nike)
+  adidas.png  (Adidas)
+  puma.png  (Puma)
+  joma.png  (Joma)
+  castore.png  (Castore)
+  kappa.png  (Kappa)
+  kappa-2.png  (Kappa#2)
+  hummel.png  (Hummel)
+  hummel-2.png  (Hummel#2)
+
+From Wikimedia Commons (PNG rendered at 512 px by Commons):
+  emirates.png  (Emirates, sponsor) – https://commons.wikimedia.org/wiki/File:Emirates_logo.svg – Public domain
+  etihad-airways.png  (Etihad Airways, sponsor) – https://commons.wikimedia.org/wiki/File:Etihad-airways-logo.svg – Public domain
+  qatar-airways.png  (Qatar Airways, sponsor) – https://commons.wikimedia.org/wiki/File:Qatar_Airways_logo.svg – Public domain
+  turkish-airlines.png  (Turkish Airlines, sponsor) – https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019.svg – Public domain
+  standard-chartered.png  (Standard Chartered, sponsor) – https://commons.wikimedia.org/wiki/File:Standard_Chartered_Logo_(2021,_Logo_only).svg – Public domain
+  deutsche-telekom.png  (Deutsche Telekom, sponsor) – https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_2022.svg – Public domain
+  spotify.png  (Spotify, sponsor) – https://commons.wikimedia.org/wiki/File:Spotify_New_Full_Logo_RGB_Green.png – CC0
+  jeep.png  (Jeep, sponsor) – https://commons.wikimedia.org/wiki/File:Jeep_logo.svg – Public domain
+  volkswagen.png  (Volkswagen, sponsor) – https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg – Public domain
+  audi.png  (Audi, sponsor) – https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg – Public domain
+  allianz.png  (Allianz, sponsor) – https://commons.wikimedia.org/wiki/File:Allianz_logo.svg – Public domain
+  vodafone.png  (Vodafone, sponsor) – https://commons.wikimedia.org/wiki/File:Vodafone_logo_2017.svg – Public domain
+  samsung.png  (Samsung, sponsor) – https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg – Public domain
+  chevrolet.png  (Chevrolet, sponsor) – https://commons.wikimedia.org/wiki/File:Chevrolet-logo.png – Public domain
+  unibet.png  (Unibet, sponsor) – https://commons.wikimedia.org/wiki/File:Unibet_logo.svg – Public domain
+  betway.png  (Betway, sponsor) – https://commons.wikimedia.org/wiki/File:Betway_Logo_(black).svg – Public domain
+  bwin.png  (Bwin, sponsor) – https://commons.wikimedia.org/wiki/File:Logo_Bwin.svg – Public domain
+  riyadh-air.png  (Riyadh Air, sponsor) – https://commons.wikimedia.org/wiki/File:Riyadh_Air_Logo.svg – Public domain
+  coca-cola.png  (Coca-Cola, sponsor) – https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg – Public domain
+  pepsi.png  (Pepsi, sponsor) – https://commons.wikimedia.org/wiki/File:Pepsi_logo_2014.svg – Public domain
+  heineken.png  (Heineken, sponsor) – https://commons.wikimedia.org/wiki/File:Heineken_logo.svg – Public domain
+  red-bull.png  (Red Bull, sponsor) – https://commons.wikimedia.org/wiki/File:Logo_of_Red_bull.svg – Public domain
+  umbro.png  (Umbro, brand) – https://commons.wikimedia.org/wiki/File:Umbro_logo_(current).svg – Public domain
+  new-balance.png  (New Balance, brand) – https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg – Public domain
+  mizuno.png  (Mizuno, brand) – https://commons.wikimedia.org/wiki/File:MIZUNO_logo.svg – Public domain
+  errea.png  (Errea, brand) – https://commons.wikimedia.org/wiki/File:Errea_logo.png – Public domain
+  lotto.png  (Lotto, brand) – https://commons.wikimedia.org/wiki/File:Lotto_Sport_Italia_Logo_colors.svg – Public domain
+  diadora.png  (Diadora, brand) – https://commons.wikimedia.org/wiki/File:Diadora_logo.svg – Public domain
+  uhlsport.png  (Uhlsport, brand) – https://commons.wikimedia.org/wiki/File:Uhlsport_Logo_2019%E2%80%93.svg – Public domain
+  jako.png  (Jako, brand) – https://commons.wikimedia.org/wiki/File:Jako_logo.svg – Public domain
+  under-armour.png  (Under Armour, brand) – https://commons.wikimedia.org/wiki/File:Under_armour_logo.svg – Public domain
+  fila.png  (Fila, brand) – https://commons.wikimedia.org/wiki/File:Fila_logo.svg – Public domain
+  reebok.png  (Reebok, brand) – https://commons.wikimedia.org/wiki/File:Reebok_2019_logo.svg – Public domain
+  asics.png  (Asics, brand) – https://commons.wikimedia.org/wiki/File:Asics_Logo.svg – Public domain
+  admiral.png  (Admiral, brand) – https://commons.wikimedia.org/wiki/File:Admiral_Sportswear_logo.svg – Public domain

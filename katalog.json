@@ -201,6 +201,265 @@
    ]
   },
   {
+   "id": "kit-markenlogos",
+   "name": "Kit Studio: Markenlogos",
+   "art": "kits",
+   "version": "1.0.0",
+   "autor": "dcMario83",
+   "lizenz": "Nur zum privaten Gebrauch. Referenzlogos von Ausrüstermarken für die Markenerkennung im Kit Studio, keine Spieldateien.",
+   "calciom": ">=1.0.1",
+   "beschreibung": "Referenzlogos von Ausrüstermarken für die Markenerkennung und echte Sponsorenlogos für die Sponsorenliste im Kit Studio. Quellen und Lizenzen in kit/marken/quellen.txt.",
+   "hinweis": "Namen und Marken gehören ihren Inhabern.",
+   "groesse": 915362,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 511,
+     "sha256": "cdbda617e7262c1a3fdd2b81665276bb0196420abe5abfadf579301dceac846b"
+    },
+    {
+     "pfad": "kit/marken/adidas.png",
+     "groesse": 4409,
+     "sha256": "540fb54536e6eac50e522ca71de5bb998d2f7ea5c9c62f138a96a1bdc76b79ac"
+    },
+    {
+     "pfad": "kit/marken/admiral.png",
+     "groesse": 21115,
+     "sha256": "e90f260b31cb4692a6666bdd70b693e3d3b530a0a2ad080bd42542d4ba04c4d6"
+    },
+    {
+     "pfad": "kit/marken/allianz.png",
+     "groesse": 20484,
+     "sha256": "2e7824b41df2fdfaf1e267558249299f5d318b9654f7418309aed36ba19cb126"
+    },
+    {
+     "pfad": "kit/marken/asics.png",
+     "groesse": 13607,
+     "sha256": "4f21522aff12bde5d01e130ef55485d0fc2f0bf0c2f6e5f419b638116737a310"
+    },
+    {
+     "pfad": "kit/marken/audi.png",
+     "groesse": 20265,
+     "sha256": "09a49b09f436fce3d36d5c85d25a2548f95b98ffec530a3b65286321c4a4b292"
+    },
+    {
+     "pfad": "kit/marken/betway.png",
+     "groesse": 14359,
+     "sha256": "e3be95de985f8d6c765b1be67e96f5f7e0d10481a806960e15fd4ab47cb45291"
+    },
+    {
+     "pfad": "kit/marken/bwin.png",
+     "groesse": 23682,
+     "sha256": "14a79414ecc232f13e24438dabdb85bb3762710918e38e98f6a705d18b06c3b6"
+    },
+    {
+     "pfad": "kit/marken/castore.png",
+     "groesse": 7864,
+     "sha256": "e467adcda28a9505a81209fcd2cef6df7b13e3bfbaa6d42da1ac2902570fd26f"
+    },
+    {
+     "pfad": "kit/marken/chevrolet.png",
+     "groesse": 65354,
+     "sha256": "5e127d425eae51d0e50d0efa39ada5d48307cb9c319d5af1442d7250f0e00a47"
+    },
+    {
+     "pfad": "kit/marken/coca-cola.png",
+     "groesse": 25594,
+     "sha256": "ba088b2c16f14f2b5b2c383833063cc371375efd678edf4bc158db0f67c24a28"
+    },
+    {
+     "pfad": "kit/marken/deutsche-telekom.png",
+     "groesse": 8863,
+     "sha256": "4843b4800c904684561bcbfcabd551caa05d3e1c2ae4bd9d2afa7294749832d1"
+    },
+    {
+     "pfad": "kit/marken/diadora.png",
+     "groesse": 24572,
+     "sha256": "ef1c1eb46fb69a9d9090659df0f5d2afb00c6fc80992efb823b6de0b6c1e3624"
+    },
+    {
+     "pfad": "kit/marken/emirates.png",
+     "groesse": 24373,
+     "sha256": "a6cc37cf6f8c9f3a79140c2bcff1c9bb13919a2bac25f31fe68cd40b5d70b4ee"
+    },
+    {
+     "pfad": "kit/marken/errea.png",
+     "groesse": 9691,
+     "sha256": "831957be1f4da11b89c70f540e1b34222869ffdc862c5764b4d8432a6bc0f099"
+    },
+    {
+     "pfad": "kit/marken/etihad-airways.png",
+     "groesse": 22791,
+     "sha256": "4979ef744c05d789ffe5d428493e64934e99158bf1c7fcfa0abf4a757d2253a1"
+    },
+    {
+     "pfad": "kit/marken/fila.png",
+     "groesse": 19145,
+     "sha256": "6198a1c8437ebe838489b3efc809b014f3bc7cebb91c0d59ed6fe6e715bb4a86"
+    },
+    {
+     "pfad": "kit/marken/heineken.png",
+     "groesse": 22190,
+     "sha256": "c92eb9a22ef7d2486a2e8441a4b74f8a843bb41ea363273aec064c37db67330d"
+    },
+    {
+     "pfad": "kit/marken/hummel-2.png",
+     "groesse": 9801,
+     "sha256": "b9417fc2232d50e9f0a0f21bc31134d9730fb7521201ae485daf0bb953e7159c"
+    },
+    {
+     "pfad": "kit/marken/hummel.png",
+     "groesse": 2656,
+     "sha256": "4712f705caea9c65624d0d055a609e9c8c0fcdc63da1dc3e236f42e97d344da6"
+    },
+    {
+     "pfad": "kit/marken/jako.png",
+     "groesse": 28655,
+     "sha256": "492e72530b71c2ea0e97fcd25022ecb90953bb6a63acee4267fc3ddbccd0832d"
+    },
+    {
+     "pfad": "kit/marken/jeep.png",
+     "groesse": 12103,
+     "sha256": "e217a06dedd0ee29c228ddb5ab4ed451628ab4e9c2da2b69822dfffd6b3a9f8b"
+    },
+    {
+     "pfad": "kit/marken/joma.png",
+     "groesse": 4051,
+     "sha256": "55f0c9cb809900a508f657cca74efeb92f381415a0b9d182a4c7b796fd281377"
+    },
+    {
+     "pfad": "kit/marken/kappa-2.png",
+     "groesse": 6721,
+     "sha256": "63eb88d67092b26315a494170af3247fe2e7c9f7cdb512143a7eb1473cfdba47"
+    },
+    {
+     "pfad": "kit/marken/kappa.png",
+     "groesse": 3907,
+     "sha256": "87d720fc999e89ba2017a88a972bb10f144afdad0e76897033f5d473b4788bd8"
+    },
+    {
+     "pfad": "kit/marken/lotto.png",
+     "groesse": 19955,
+     "sha256": "bb2ea809e1429877703f0cae58cba323502900fe4184247f473a09e93f28ae01"
+    },
+    {
+     "pfad": "kit/marken/macron.png",
+     "groesse": 5797,
+     "sha256": "35aac9a7992ea0492f7732df38039b8f2219e9597931388ff462f3b7435412e8"
+    },
+    {
+     "pfad": "kit/marken/marken.json",
+     "groesse": 585,
+     "sha256": "559ac19b1bdce90ce1d79a8ca14d23f9f76e4dce43b0e2927e514c7cede00abd"
+    },
+    {
+     "pfad": "kit/marken/mizuno.png",
+     "groesse": 29392,
+     "sha256": "752aa0baf2e72740eac4fb3209055380ad02514fb1c9df8bfad766b7a2df7bd0"
+    },
+    {
+     "pfad": "kit/marken/new-balance.png",
+     "groesse": 18341,
+     "sha256": "b33a6cc74ffaaed9ebaf9daa2526a98f992e810dadfd547d09f0c84bb0503f2a"
+    },
+    {
+     "pfad": "kit/marken/nike.png",
+     "groesse": 3053,
+     "sha256": "20155f89f93d81449468bdf2cab382030eec4f4b97c51e0ba87bff9ba1152040"
+    },
+    {
+     "pfad": "kit/marken/pepsi.png",
+     "groesse": 73168,
+     "sha256": "0f6d61cc6c8ca39bf8c9c5c9624e3cfeb603478dcfa1eabd664eaaa100d1f048"
+    },
+    {
+     "pfad": "kit/marken/puma.png",
+     "groesse": 4958,
+     "sha256": "8352ac17f2bcc3cd84f1a06f20e06a98704480cfd2d83efc5cb27410c9498005"
+    },
+    {
+     "pfad": "kit/marken/qatar-airways.png",
+     "groesse": 48104,
+     "sha256": "654a39923c07744847a2355b028d6993044be84bd9a37ba4fa41c3bed1219eaa"
+    },
+    {
+     "pfad": "kit/marken/quellen.txt",
+     "groesse": 4729,
+     "sha256": "412f8a319213e98bc5c7673d41ecea3f7b41062760bc2c5f4244a92f7cd1a75e"
+    },
+    {
+     "pfad": "kit/marken/red-bull.png",
+     "groesse": 16661,
+     "sha256": "f1fbd872bc72588c9fdd96cd99d317d39e881395fb87418d4f3975fa631dfaf2"
+    },
+    {
+     "pfad": "kit/marken/reebok.png",
+     "groesse": 19396,
+     "sha256": "ed01b8f5e387c2df79ae8ba12291908c8f4301bb33ff999160fcade6760d6933"
+    },
+    {
+     "pfad": "kit/marken/riyadh-air.png",
+     "groesse": 16435,
+     "sha256": "fb4c253ca0add8e6e840a658c9bca74f3e6cdb944c384cd82d43076ded375109"
+    },
+    {
+     "pfad": "kit/marken/samsung.png",
+     "groesse": 11968,
+     "sha256": "3aadcaf9960198c691d9dcc909b1b84c8a56a56ee2f5d14e218a30f591056492"
+    },
+    {
+     "pfad": "kit/marken/sponsoren.json",
+     "groesse": 682,
+     "sha256": "6c692ed787e93cf7bf4ea19f07c7f704e0eb4ce9eac5b5424902ee4dece55a11"
+    },
+    {
+     "pfad": "kit/marken/spotify.png",
+     "groesse": 27230,
+     "sha256": "82862a93489bc32b242da9b6dc29f09baf6dde36d611fdb03e4d531ea1e81f30"
+    },
+    {
+     "pfad": "kit/marken/standard-chartered.png",
+     "groesse": 66737,
+     "sha256": "0d55c95647989f4d8ede3db12ee84bcfb24e2d956201c71a88ac4888d9621d59"
+    },
+    {
+     "pfad": "kit/marken/turkish-airlines.png",
+     "groesse": 17297,
+     "sha256": "a1775c3542cbc9cf703438ffcfc1d97fc05b8b363253acbd154fae6ec5148ff8"
+    },
+    {
+     "pfad": "kit/marken/uhlsport.png",
+     "groesse": 10545,
+     "sha256": "421ef372340930edc87b4f9b9af2534fbdfdb1f75ab12027c778afc47780be67"
+    },
+    {
+     "pfad": "kit/marken/umbro.png",
+     "groesse": 20062,
+     "sha256": "1f82aac7d52711fc64d38c59ae0b155eaafa0e2920ec2fc1369c45ff4b38d925"
+    },
+    {
+     "pfad": "kit/marken/under-armour.png",
+     "groesse": 18706,
+     "sha256": "43a55c0e2072a36e0fe99fed145bcdf0876de0a5a6fcea78547852c71bf42ecf"
+    },
+    {
+     "pfad": "kit/marken/unibet.png",
+     "groesse": 21464,
+     "sha256": "c0f72664120738dbd3464f51ab0b08679dea67dd238c1e64670498ae7fe43352"
+    },
+    {
+     "pfad": "kit/marken/vodafone.png",
+     "groesse": 11860,
+     "sha256": "eff2c9723cb6e5d5555d356d8324f9da2d9976818d4477f207403f8eae677b61"
+    },
+    {
+     "pfad": "kit/marken/volkswagen.png",
+     "groesse": 31474,
+     "sha256": "3074b93a072e10833e808fc08ff27846a910b6ef8250253317683ebbe0f7d43a"
+    }
+   ]
+  },
+  {
    "id": "realistischer-spielplan",
    "name": "Realistischer Spielplan 26/27",
    "art": "spielplan",

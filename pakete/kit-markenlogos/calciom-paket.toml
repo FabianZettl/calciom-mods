@@ -1,0 +1,10 @@
+[paket]
+id = "kit-markenlogos"
+name = "Kit Studio: Markenlogos"
+art = "kits"
+version = "1.0.0"
+autor = "dcMario83"
+lizenz = "Nur zum privaten Gebrauch. Referenzlogos von Ausrüstermarken für die Markenerkennung im Kit Studio, keine Spieldateien."
+calciom = ">=1.0.1"
+beschreibung = "Referenzlogos von Ausrüstermarken für die Markenerkennung und echte Sponsorenlogos für die Sponsorenliste im Kit Studio. Quellen und Lizenzen in kit/marken/quellen.txt."
+hinweis = "Namen und Marken gehören ihren Inhabern."
