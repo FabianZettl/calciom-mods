@@ -1,0 +1,13 @@
+# Quellen
+
+- **Englische Wikipedia** – Tabellen „Career statistics“ und Infoboxen der Spielerartikel. Autorinnen und Autoren: die Wikipedia-Mitwirkenden,
+  siehe die Versionsgeschichte des jeweiligen Artikels (in `realdaten/laufbahnen.json` steht bei jedem Spieler `quelle` = Artikeltitel#Versionsnummer).
+  Lizenz: Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+  Die Zahlen wurden ausgezogen, zusammengefasst (je Verein) und auf die Saisons bis einschließlich 2025/26 gekürzt. Diese Datei steht unter derselben Lizenz.
+- **Wikidata** – Zuordnung der Spieler (Name, Geburtsjahr, Vereine). Lizenz: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+
+Abruf: Dezember 2026, über die öffentlichen Schnittstellen (MediaWiki-API und Wikidata Query Service), höchstens etwa eine Anfrage pro Sekunde.
+Erzeugt mit `tools/laufbahnen.py`.
+
+`art` je Station: `alle` = alle Wettbewerbe (Spalte „Total“), `liga` = nur Ligaspiele (Infobox oder Tabelle ohne Gesamtspalte).
+Eine laufende Station ohne Tabelle hat keine Zahlen, damit nichts aus 2026/27 doppelt gezählt wird.

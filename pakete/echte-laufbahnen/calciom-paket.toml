@@ -1,0 +1,10 @@
+[paket]
+id = "echte-laufbahnen"
+name = "Echte Laufbahnen"
+art = "spieler"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "CC BY-SA 4.0 (Wikipedia), CC0 (Wikidata). Nur zum privaten Gebrauch, keine Spieldateien."
+calciom = ">=1.1"
+beschreibung = "Echte Vereinsstationen mit Spielen und Toren bis einschließlich Saison 2025/26, Leihen markiert, für die Spieler der FL27-Welt."
+hinweis = "Enthält Namen echter Personen und Vereine. Zahlen aus der englischen Wikipedia, Stand Dezember 2026; nicht jeder Spieler hat einen Artikel. Namen und Marken gehören ihren Inhabern."

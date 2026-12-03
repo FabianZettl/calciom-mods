@@ -3,6 +3,35 @@
  "betreiber": "Fabian Zettl",
  "pakete": [
   {
+   "id": "echte-laufbahnen",
+   "name": "Echte Laufbahnen",
+   "art": "spieler",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "CC BY-SA 4.0 (Wikipedia), CC0 (Wikidata). Nur zum privaten Gebrauch, keine Spieldateien.",
+   "calciom": ">=1.1",
+   "beschreibung": "Echte Vereinsstationen mit Spielen und Toren bis einschließlich Saison 2025/26, Leihen markiert, für die Spieler der FL27-Welt.",
+   "hinweis": "Enthält Namen echter Personen und Vereine. Zahlen aus der englischen Wikipedia, Stand Dezember 2026; nicht jeder Spieler hat einen Artikel. Namen und Marken gehören ihren Inhabern.",
+   "groesse": 6234062,
+   "dateien": [
+    {
+     "pfad": "QUELLEN.txt",
+     "groesse": 1160,
+     "sha256": "0d8161d4430fdb86642da43c5407717ae9aef3c4340e7036d81e042decce5291"
+    },
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 575,
+     "sha256": "e05bbdc057c748e125164896f4d7533f6f568c103ff9d15c6da051202907edb0"
+    },
+    {
+     "pfad": "realdaten/laufbahnen.json",
+     "groesse": 6232327,
+     "sha256": "200cb1a6588a082314f5e58a14146601a386ea6a61f6dc741d40a1f84a6917a1"
+    }
+   ]
+  },
+  {
    "id": "echte-partnervereine",
    "name": "Echte Partner- und Zweitvereine",
    "art": "vereine",
