@@ -56,6 +56,30 @@
    ]
   },
   {
+   "id": "echte-sponsoren",
+   "name": "Echte Sponsoren",
+   "art": "vereine",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Nur zum privaten Gebrauch. Firmennamen aus öffentlichem Wissen, keine Logos, keine Spieldateien.",
+   "calciom": ">=1.0",
+   "beschreibung": "Echte Sponsoren je Land und Liga (England, Deutschland, Spanien, Italien, Frankreich, Niederlande, Portugal, Schottland, Türkei, Belgien) statt der erfundenen Marken; Budgets sind Schätzungen.",
+   "hinweis": "Firmennamen sind Marken ihrer Inhaber. Wettanbieter sind bewusst nicht dabei. Die Budgets sind grobe Schätzungen, keine veröffentlichten Zahlen.",
+   "groesse": 38275,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 611,
+     "sha256": "5ecd2ca1da48637d68be29dd1fe424de4090428e010c3110352d4436c5452f81"
+    },
+    {
+     "pfad": "regeln/sponsoren.toml",
+     "groesse": 37664,
+     "sha256": "1bd78dab8044165025b6e1bef7347a5e9676113be8eb18b846e333b148a9f363"
+    }
+   ]
+  },
+  {
    "id": "echte-trainer",
    "name": "Echte Trainer",
    "art": "trainer",

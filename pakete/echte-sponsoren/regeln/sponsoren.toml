@@ -1,0 +1,1933 @@
+# Real sponsors for CalcioM's sponsor database (replaces the made-up brands of assets/regeln/sponsoren.toml).
+# Brands by country and league level; budgets are rough estimates of the biggest yearly deal, not published figures.
+# Names and brands belong to their owners. Betting companies are left out on purpose.
+
+[[sponsor]]
+name = "Nike"
+land = ""
+ligen = []
+groesse = "global"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 60_000_000
+beschreibung = "US sportswear giant, kit supplier of many top clubs and national teams."
+
+[[sponsor]]
+name = "adidas"
+land = ""
+ligen = []
+groesse = "global"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 60_000_000
+beschreibung = "German sportswear group with a long football tradition."
+
+[[sponsor]]
+name = "PUMA"
+land = ""
+ligen = []
+groesse = "global"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 30_000_000
+beschreibung = "Sportswear brand from Herzogenaurach."
+
+[[sponsor]]
+name = "New Balance"
+land = ""
+ligen = []
+groesse = "international"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 15_000_000
+beschreibung = "US sportswear brand with a growing football range."
+
+[[sponsor]]
+name = "Hummel"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 4_000_000
+beschreibung = "Danish sportswear brand with the chevrons on the sleeves."
+
+[[sponsor]]
+name = "Macron"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 4_000_000
+beschreibung = "Italian teamwear maker from Bologna."
+
+[[sponsor]]
+name = "Joma"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 4_000_000
+beschreibung = "Spanish sportswear maker from Portillo de Toledo."
+
+[[sponsor]]
+name = "Kappa"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 4_000_000
+beschreibung = "Italian sportswear brand from Turin."
+
+[[sponsor]]
+name = "Le Coq Sportif"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 4_000_000
+beschreibung = "French sportswear brand with the rooster."
+
+[[sponsor]]
+name = "Kelme"
+land = ""
+ligen = []
+groesse = "regional"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 2_000_000
+beschreibung = "Spanish sportswear brand from Elche."
+
+[[sponsor]]
+name = "Erreà"
+land = ""
+ligen = []
+groesse = "regional"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 2_000_000
+beschreibung = "Italian teamwear maker from Parma."
+
+[[sponsor]]
+name = "Umbro"
+land = ""
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 5_000_000
+beschreibung = "English football brand with the double diamond."
+
+[[sponsor]]
+name = "Emirates"
+land = ""
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "stadion", "neben"]
+budget = 70_000_000
+beschreibung = "Dubai airline, long-time shirt and stadium partner of top clubs."
+
+[[sponsor]]
+name = "Etihad Airways"
+land = ""
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "stadion", "neben"]
+budget = 70_000_000
+beschreibung = "Abu Dhabi airline with big football deals."
+
+[[sponsor]]
+name = "Qatar Airways"
+land = ""
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "stadion", "neben"]
+budget = 60_000_000
+beschreibung = "Qatar's state airline, big spender in world football."
+
+[[sponsor]]
+name = "Riyadh Air"
+land = ""
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 40_000_000
+beschreibung = "New Saudi airline building its name through football."
+
+[[sponsor]]
+name = "Coca-Cola"
+land = ""
+ligen = []
+groesse = "global"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 20_000_000
+beschreibung = "The soft drink on boards in every big league."
+
+[[sponsor]]
+name = "Heineken"
+land = ""
+ligen = []
+groesse = "global"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 20_000_000
+beschreibung = "Dutch brewer, a fixture on European football boards."
+
+[[sponsor]]
+name = "Visa"
+land = ""
+ligen = []
+groesse = "global"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 15_000_000
+beschreibung = "Card payments worldwide."
+
+[[sponsor]]
+name = "Mastercard"
+land = ""
+ligen = []
+groesse = "global"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 15_000_000
+beschreibung = "Card payments worldwide, a long-time football partner."
+
+[[sponsor]]
+name = "PlayStation"
+land = ""
+ligen = []
+groesse = "global"
+branche = "tech"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Sony's game console brand."
+
+[[sponsor]]
+name = "EA Sports"
+land = ""
+ligen = []
+groesse = "global"
+branche = "tech"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "The football video game maker."
+
+[[sponsor]]
+name = "Hisense"
+land = ""
+ligen = []
+groesse = "global"
+branche = "tech"
+arten = ["neben", "bande"]
+budget = 8_000_000
+beschreibung = "Chinese TV and appliance maker, often on tournament boards."
+
+[[sponsor]]
+name = "Lay's"
+land = ""
+ligen = []
+groesse = "global"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 8_000_000
+beschreibung = "Crisps brand of PepsiCo."
+
+[[sponsor]]
+name = "Booking.com"
+land = ""
+ligen = []
+groesse = "global"
+branche = "travel"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Online hotel booking platform."
+
+[[sponsor]]
+name = "McDonald's"
+land = ""
+ligen = []
+groesse = "global"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 15_000_000
+beschreibung = "The fast-food chain, title partner of a top league."
+
+[[sponsor]]
+name = "Hyundai"
+land = ""
+ligen = []
+groesse = "global"
+branche = "car"
+arten = ["trikot", "neben", "bande"]
+budget = 20_000_000
+beschreibung = "Korean carmaker, a long-time football partner."
+
+[[sponsor]]
+name = "Kia"
+land = ""
+ligen = []
+groesse = "global"
+branche = "car"
+arten = ["neben", "bande"]
+budget = 15_000_000
+beschreibung = "Korean carmaker with football deals around the world."
+
+[[sponsor]]
+name = "Vodafone"
+land = ""
+ligen = []
+groesse = "global"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 30_000_000
+beschreibung = "British mobile network in many European countries."
+
+[[sponsor]]
+name = "Allianz"
+land = ""
+ligen = []
+groesse = "global"
+branche = "insurance"
+arten = ["trikot", "stadion"]
+budget = 50_000_000
+beschreibung = "German insurer that names arenas across Europe."
+
+[[sponsor]]
+name = "BKT"
+land = ""
+ligen = [1, 2]
+groesse = "international"
+branche = "car"
+arten = ["trikot", "neben", "bande"]
+budget = 5_000_000
+beschreibung = "Indian tyre maker, title partner of second divisions."
+
+[[sponsor]]
+name = "Spotify"
+land = ""
+ligen = [1]
+groesse = "global"
+branche = "tech"
+arten = ["trikot", "stadion", "neben"]
+budget = 70_000_000
+beschreibung = "Swedish music streaming service."
+
+[[sponsor]]
+name = "Standard Chartered"
+land = "England"
+ligen = [1]
+groesse = "global"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 50_000_000
+beschreibung = "International bank with London headquarters."
+
+[[sponsor]]
+name = "AIA"
+land = "England"
+ligen = [1]
+groesse = "global"
+branche = "insurance"
+arten = ["trikot", "neben"]
+budget = 50_000_000
+beschreibung = "Asian life insurer with a big London club deal."
+
+[[sponsor]]
+name = "Snapdragon"
+land = "England"
+ligen = [1]
+groesse = "global"
+branche = "tech"
+arten = ["trikot", "neben"]
+budget = 60_000_000
+beschreibung = "Qualcomm's chip brand."
+
+[[sponsor]]
+name = "Expedia"
+land = "England"
+ligen = [1]
+groesse = "international"
+branche = "travel"
+arten = ["neben"]
+budget = 15_000_000
+beschreibung = "Online travel agency."
+
+[[sponsor]]
+name = "Barclays"
+land = "England"
+ligen = [1]
+groesse = "global"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 20_000_000
+beschreibung = "British bank, long-time partner of the top flight."
+
+[[sponsor]]
+name = "Cadbury"
+land = "England"
+ligen = []
+groesse = "international"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 8_000_000
+beschreibung = "British chocolate brand."
+
+[[sponsor]]
+name = "Carabao"
+land = "England"
+ligen = []
+groesse = "international"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 8_000_000
+beschreibung = "Energy drink, partner of the League Cup."
+
+[[sponsor]]
+name = "cinch"
+land = "England"
+ligen = [1, 2]
+groesse = "national"
+branche = "car"
+arten = ["trikot", "neben", "bande"]
+budget = 10_000_000
+beschreibung = "Online used-car dealer."
+
+[[sponsor]]
+name = "Castore"
+land = "England"
+ligen = [1, 2]
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 8_000_000
+beschreibung = "British premium sportswear brand."
+
+[[sponsor]]
+name = "Jet2.com"
+land = "England"
+ligen = [1, 2]
+groesse = "national"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "British leisure airline and holiday company."
+
+[[sponsor]]
+name = "Utilita Energy"
+land = "England"
+ligen = [1, 2]
+groesse = "national"
+branche = "energy"
+arten = ["trikot", "stadion", "neben"]
+budget = 4_000_000
+beschreibung = "British energy supplier."
+
+[[sponsor]]
+name = "BOXT"
+land = "England"
+ligen = [2]
+groesse = "national"
+branche = "energy"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Boiler and heating company."
+
+[[sponsor]]
+name = "Hays Travel"
+land = "England"
+ligen = [2]
+groesse = "regional"
+branche = "travel"
+arten = ["trikot", "neben"]
+budget = 2_000_000
+beschreibung = "Independent travel agency chain."
+
+[[sponsor]]
+name = "Greene King"
+land = "England"
+ligen = []
+groesse = "regional"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Pub group and brewer."
+
+[[sponsor]]
+name = "Thatchers"
+land = "England"
+ligen = []
+groesse = "regional"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 1_500_000
+beschreibung = "Cider maker from Somerset."
+
+[[sponsor]]
+name = "Morrisons"
+land = "England"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Greggs"
+land = "England"
+ligen = []
+groesse = "lokal"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 500_000
+beschreibung = "Bakery chain on every high street."
+
+[[sponsor]]
+name = "Specsavers"
+land = "England"
+ligen = []
+groesse = "lokal"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 500_000
+beschreibung = "Opticians who like a joke about referees."
+
+[[sponsor]]
+name = "Kwik Fit"
+land = "England"
+ligen = []
+groesse = "lokal"
+branche = "car"
+arten = ["neben", "bande"]
+budget = 500_000
+beschreibung = "Tyres and car repairs."
+
+[[sponsor]]
+name = "Halfords"
+land = "England"
+ligen = []
+groesse = "lokal"
+branche = "car"
+arten = ["neben", "bande"]
+budget = 500_000
+beschreibung = "Car parts and bikes."
+
+[[sponsor]]
+name = "Telekom"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "telecom"
+arten = ["trikot", "stadion", "neben"]
+budget = 60_000_000
+beschreibung = "Deutsche Telekom, Germany's biggest telecom company."
+
+[[sponsor]]
+name = "Volkswagen"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "car"
+arten = ["trikot", "stadion", "neben"]
+budget = 60_000_000
+beschreibung = "Germany's biggest carmaker."
+
+[[sponsor]]
+name = "Audi"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "car"
+arten = ["trikot", "neben"]
+budget = 40_000_000
+beschreibung = "Premium carmaker from Ingolstadt."
+
+[[sponsor]]
+name = "Mercedes-Benz"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "car"
+arten = ["trikot", "stadion", "neben"]
+budget = 40_000_000
+beschreibung = "Premium carmaker from Stuttgart."
+
+[[sponsor]]
+name = "Lufthansa"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 30_000_000
+beschreibung = "Germany's flag carrier."
+
+[[sponsor]]
+name = "SAP"
+land = "Deutschland"
+ligen = [1]
+groesse = "global"
+branche = "tech"
+arten = ["neben", "bande"]
+budget = 20_000_000
+beschreibung = "Business software from Walldorf."
+
+[[sponsor]]
+name = "Evonik"
+land = "Deutschland"
+ligen = [1]
+groesse = "national"
+branche = "chemicals"
+arten = ["trikot", "neben"]
+budget = 15_000_000
+beschreibung = "Specialty chemicals group from Essen."
+
+[[sponsor]]
+name = "Signal Iduna"
+land = "Deutschland"
+ligen = [1]
+groesse = "national"
+branche = "insurance"
+arten = ["stadion"]
+budget = 6_000_000
+beschreibung = "Insurer from Dortmund and Hamburg."
+
+[[sponsor]]
+name = "WWK"
+land = "Deutschland"
+ligen = [1, 2]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "stadion"]
+budget = 5_000_000
+beschreibung = "Insurer from Munich."
+
+[[sponsor]]
+name = "MHP"
+land = "Deutschland"
+ligen = [1]
+groesse = "national"
+branche = "consulting"
+arten = ["stadion"]
+budget = 5_000_000
+beschreibung = "Management and IT consultancy."
+
+[[sponsor]]
+name = "Wiesenhof"
+land = "Deutschland"
+ligen = [1, 2]
+groesse = "national"
+branche = "food"
+arten = ["trikot", "neben"]
+budget = 4_000_000
+beschreibung = "Poultry brand."
+
+[[sponsor]]
+name = "Veltins"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["stadion", "neben", "bande"]
+budget = 8_000_000
+beschreibung = "Brewery from the Sauerland."
+
+[[sponsor]]
+name = "Krombacher"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 6_000_000
+beschreibung = "Brewery from Kreuztal."
+
+[[sponsor]]
+name = "Bitburger"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 6_000_000
+beschreibung = "Brewery from the Eifel."
+
+[[sponsor]]
+name = "Gerolsteiner"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Mineral water from the Eifel."
+
+[[sponsor]]
+name = "REWE"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "EDEKA"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["trikot", "neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket group."
+
+[[sponsor]]
+name = "Lidl"
+land = "Deutschland"
+ligen = []
+groesse = "international"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Discount supermarket chain."
+
+[[sponsor]]
+name = "Hermes"
+land = "Deutschland"
+ligen = [2]
+groesse = "national"
+branche = "logistics"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Parcel service."
+
+[[sponsor]]
+name = "Jako"
+land = "Deutschland"
+ligen = []
+groesse = "national"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 3_000_000
+beschreibung = "German teamwear maker."
+
+[[sponsor]]
+name = "Erima"
+land = "Deutschland"
+ligen = []
+groesse = "regional"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 2_000_000
+beschreibung = "German teamwear maker."
+
+[[sponsor]]
+name = "Hellweg"
+land = "Deutschland"
+ligen = [2]
+groesse = "regional"
+branche = "retail"
+arten = ["trikot", "neben"]
+budget = 1_500_000
+beschreibung = "DIY store chain."
+
+[[sponsor]]
+name = "Sparkasse"
+land = "Deutschland"
+ligen = []
+groesse = "lokal"
+branche = "bank"
+arten = ["trikot", "stadion", "neben", "bande"]
+budget = 1_000_000
+beschreibung = "The local savings bank, in every town."
+
+[[sponsor]]
+name = "Volksbank"
+land = "Deutschland"
+ligen = []
+groesse = "lokal"
+branche = "bank"
+arten = ["trikot", "stadion", "neben", "bande"]
+budget = 1_000_000
+beschreibung = "The local cooperative bank."
+
+[[sponsor]]
+name = "Santander"
+land = "Spanien"
+ligen = [1]
+groesse = "global"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 15_000_000
+beschreibung = "Spain's biggest bank."
+
+[[sponsor]]
+name = "BBVA"
+land = "Spanien"
+ligen = [1]
+groesse = "international"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Spanish bank from Bilbao."
+
+[[sponsor]]
+name = "CaixaBank"
+land = "Spanien"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben"]
+budget = 8_000_000
+beschreibung = "Spanish bank from Valencia."
+
+[[sponsor]]
+name = "Iberdrola"
+land = "Spanien"
+ligen = []
+groesse = "international"
+branche = "energy"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Spanish power company."
+
+[[sponsor]]
+name = "Movistar"
+land = "Spanien"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 10_000_000
+beschreibung = "Telefónica's mobile brand."
+
+[[sponsor]]
+name = "Mahou"
+land = "Spanien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Brewery from Madrid."
+
+[[sponsor]]
+name = "Estrella Galicia"
+land = "Spanien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Brewery from A Coruña."
+
+[[sponsor]]
+name = "Estrella Damm"
+land = "Spanien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Brewery from Barcelona."
+
+[[sponsor]]
+name = "Mercadona"
+land = "Spanien"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain from Valencia."
+
+[[sponsor]]
+name = "ElPozo"
+land = "Spanien"
+ligen = [1, 2]
+groesse = "national"
+branche = "food"
+arten = ["trikot", "neben"]
+budget = 2_000_000
+beschreibung = "Meat products from Murcia."
+
+[[sponsor]]
+name = "Ibercaja"
+land = "Spanien"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "stadion", "neben"]
+budget = 2_000_000
+beschreibung = "Regional bank from Zaragoza."
+
+[[sponsor]]
+name = "Unicaja"
+land = "Spanien"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 2_000_000
+beschreibung = "Regional bank from Málaga."
+
+[[sponsor]]
+name = "Caja Rural"
+land = "Spanien"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_500_000
+beschreibung = "Rural savings banks."
+
+[[sponsor]]
+name = "Gadis"
+land = "Spanien"
+ligen = [2]
+groesse = "regional"
+branche = "retail"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Supermarket chain from Galicia."
+
+[[sponsor]]
+name = "Cervezas Alhambra"
+land = "Spanien"
+ligen = []
+groesse = "lokal"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 1_000_000
+beschreibung = "Brewery from Granada."
+
+[[sponsor]]
+name = "Jeep"
+land = "Italien"
+ligen = [1]
+groesse = "global"
+branche = "car"
+arten = ["trikot"]
+budget = 40_000_000
+beschreibung = "Car brand of the Stellantis group."
+
+[[sponsor]]
+name = "Pirelli"
+land = "Italien"
+ligen = [1]
+groesse = "international"
+branche = "car"
+arten = ["trikot", "neben"]
+budget = 15_000_000
+beschreibung = "Tyre maker from Milan."
+
+[[sponsor]]
+name = "Lavazza"
+land = "Italien"
+ligen = []
+groesse = "international"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Coffee roaster from Turin."
+
+[[sponsor]]
+name = "Unipol"
+land = "Italien"
+ligen = [1]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "stadion"]
+budget = 8_000_000
+beschreibung = "Insurer from Bologna."
+
+[[sponsor]]
+name = "Mapei"
+land = "Italien"
+ligen = [1]
+groesse = "national"
+branche = "construction"
+arten = ["trikot", "stadion"]
+budget = 8_000_000
+beschreibung = "Building chemicals from Milan."
+
+[[sponsor]]
+name = "Eni"
+land = "Italien"
+ligen = []
+groesse = "international"
+branche = "energy"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Italian energy company."
+
+[[sponsor]]
+name = "Enel"
+land = "Italien"
+ligen = []
+groesse = "international"
+branche = "energy"
+arten = ["neben", "bande"]
+budget = 10_000_000
+beschreibung = "Italian power company."
+
+[[sponsor]]
+name = "TIM"
+land = "Italien"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["neben", "bande"]
+budget = 8_000_000
+beschreibung = "Telecom Italia."
+
+[[sponsor]]
+name = "Intesa Sanpaolo"
+land = "Italien"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben", "bande"]
+budget = 6_000_000
+beschreibung = "Italy's biggest bank."
+
+[[sponsor]]
+name = "Barilla"
+land = "Italien"
+ligen = []
+groesse = "international"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Pasta maker from Parma."
+
+[[sponsor]]
+name = "Peroni"
+land = "Italien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Brewery from Rome."
+
+[[sponsor]]
+name = "Birra Moretti"
+land = "Italien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Brewery from Udine."
+
+[[sponsor]]
+name = "Acqua San Benedetto"
+land = "Italien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Mineral water from the Veneto."
+
+[[sponsor]]
+name = "Conad"
+land = "Italien"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket cooperative."
+
+[[sponsor]]
+name = "Coop"
+land = "Italien"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket cooperative."
+
+[[sponsor]]
+name = "Acqua Sant'Anna"
+land = "Italien"
+ligen = []
+groesse = "lokal"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 1_000_000
+beschreibung = "Mineral water from Piedmont."
+
+[[sponsor]]
+name = "Orange"
+land = "Frankreich"
+ligen = [1]
+groesse = "global"
+branche = "telecom"
+arten = ["trikot", "stadion", "neben"]
+budget = 20_000_000
+beschreibung = "France's biggest telecom company."
+
+[[sponsor]]
+name = "TotalEnergies"
+land = "Frankreich"
+ligen = [1]
+groesse = "global"
+branche = "energy"
+arten = ["trikot", "neben"]
+budget = 15_000_000
+beschreibung = "French energy group."
+
+[[sponsor]]
+name = "Air France"
+land = "Frankreich"
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 10_000_000
+beschreibung = "France's flag carrier."
+
+[[sponsor]]
+name = "Crédit Agricole"
+land = "Frankreich"
+ligen = [1, 2]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "French cooperative bank."
+
+[[sponsor]]
+name = "Groupama"
+land = "Frankreich"
+ligen = [1]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "stadion"]
+budget = 5_000_000
+beschreibung = "French mutual insurer."
+
+[[sponsor]]
+name = "Matmut"
+land = "Frankreich"
+ligen = [1, 2]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "stadion"]
+budget = 4_000_000
+beschreibung = "French mutual insurer."
+
+[[sponsor]]
+name = "Michelin"
+land = "Frankreich"
+ligen = [1]
+groesse = "international"
+branche = "car"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "Tyre maker from Clermont-Ferrand."
+
+[[sponsor]]
+name = "Renault"
+land = "Frankreich"
+ligen = [1]
+groesse = "international"
+branche = "car"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "French carmaker."
+
+[[sponsor]]
+name = "Kronenbourg"
+land = "Frankreich"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Brewery from Alsace."
+
+[[sponsor]]
+name = "Carrefour"
+land = "Frankreich"
+ligen = []
+groesse = "international"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Supermarket group."
+
+[[sponsor]]
+name = "Decathlon"
+land = "Frankreich"
+ligen = []
+groesse = "international"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Sports retailer."
+
+[[sponsor]]
+name = "Kipsta"
+land = "Frankreich"
+ligen = []
+groesse = "regional"
+branche = "sportswear"
+arten = ["ausruester"]
+budget = 2_000_000
+beschreibung = "Decathlon's football brand."
+
+[[sponsor]]
+name = "Intermarché"
+land = "Frankreich"
+ligen = [2]
+groesse = "national"
+branche = "retail"
+arten = ["trikot", "neben"]
+budget = 2_000_000
+beschreibung = "Supermarket group."
+
+[[sponsor]]
+name = "E.Leclerc"
+land = "Frankreich"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket group."
+
+[[sponsor]]
+name = "Caisse d'Epargne"
+land = "Frankreich"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_500_000
+beschreibung = "Regional savings banks."
+
+[[sponsor]]
+name = "Banque Populaire"
+land = "Frankreich"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_500_000
+beschreibung = "Regional cooperative banks."
+
+[[sponsor]]
+name = "Ziggo"
+land = "Niederlande"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "stadion", "neben"]
+budget = 10_000_000
+beschreibung = "Dutch cable and internet company."
+
+[[sponsor]]
+name = "ING"
+land = "Niederlande"
+ligen = [1]
+groesse = "international"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 8_000_000
+beschreibung = "Dutch bank."
+
+[[sponsor]]
+name = "Rabobank"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "stadion", "neben"]
+budget = 6_000_000
+beschreibung = "Dutch cooperative bank."
+
+[[sponsor]]
+name = "ABN AMRO"
+land = "Niederlande"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben"]
+budget = 6_000_000
+beschreibung = "Dutch bank."
+
+[[sponsor]]
+name = "KPN"
+land = "Niederlande"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 6_000_000
+beschreibung = "Dutch telecom company."
+
+[[sponsor]]
+name = "Philips"
+land = "Niederlande"
+ligen = [1]
+groesse = "global"
+branche = "tech"
+arten = ["trikot", "stadion"]
+budget = 15_000_000
+beschreibung = "Electronics and health technology from Eindhoven."
+
+[[sponsor]]
+name = "AFAS Software"
+land = "Niederlande"
+ligen = [1]
+groesse = "national"
+branche = "tech"
+arten = ["trikot", "stadion"]
+budget = 4_000_000
+beschreibung = "Dutch business software."
+
+[[sponsor]]
+name = "Grolsch"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Brewery from Enschede."
+
+[[sponsor]]
+name = "Bavaria"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Brewery from Lieshout."
+
+[[sponsor]]
+name = "Jumbo"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Albert Heijn"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Coolblue"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Online electronics shop."
+
+[[sponsor]]
+name = "bol"
+land = "Niederlande"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Online shop."
+
+[[sponsor]]
+name = "Keuken Kampioen"
+land = "Niederlande"
+ligen = [2]
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 1_500_000
+beschreibung = "Kitchen retailer, title partner of the second division."
+
+[[sponsor]]
+name = "Univé"
+land = "Niederlande"
+ligen = [2]
+groesse = "regional"
+branche = "insurance"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Regional insurer."
+
+[[sponsor]]
+name = "MEO"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "stadion", "neben"]
+budget = 6_000_000
+beschreibung = "Portuguese telecom brand."
+
+[[sponsor]]
+name = "NOS"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 6_000_000
+beschreibung = "Portuguese telecom company."
+
+[[sponsor]]
+name = "Super Bock"
+land = "Portugal"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Brewery from Porto."
+
+[[sponsor]]
+name = "Sagres"
+land = "Portugal"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Brewery from Lisbon."
+
+[[sponsor]]
+name = "Millennium bcp"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 4_000_000
+beschreibung = "Portuguese bank."
+
+[[sponsor]]
+name = "Caixa Geral de Depósitos"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 4_000_000
+beschreibung = "Portugal's state bank."
+
+[[sponsor]]
+name = "Galp"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "energy"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "Portuguese energy company."
+
+[[sponsor]]
+name = "EDP"
+land = "Portugal"
+ligen = []
+groesse = "international"
+branche = "energy"
+arten = ["neben", "bande"]
+budget = 6_000_000
+beschreibung = "Portuguese power company."
+
+[[sponsor]]
+name = "TAP Air Portugal"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 4_000_000
+beschreibung = "Portugal's flag carrier."
+
+[[sponsor]]
+name = "Fidelidade"
+land = "Portugal"
+ligen = [1]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Portuguese insurer."
+
+[[sponsor]]
+name = "Continente"
+land = "Portugal"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Pingo Doce"
+land = "Portugal"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Delta Cafés"
+land = "Portugal"
+ligen = []
+groesse = "national"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Coffee roaster."
+
+[[sponsor]]
+name = "Crédito Agrícola"
+land = "Portugal"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Regional cooperative bank."
+
+[[sponsor]]
+name = "Meu Super"
+land = "Portugal"
+ligen = []
+groesse = "lokal"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 600_000
+beschreibung = "Neighbourhood supermarkets."
+
+[[sponsor]]
+name = "Irn-Bru"
+land = "Schottland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Scotland's own soft drink."
+
+[[sponsor]]
+name = "Tennent's"
+land = "Schottland"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Lager brewed in Glasgow."
+
+[[sponsor]]
+name = "ScottishPower"
+land = "Schottland"
+ligen = [1]
+groesse = "international"
+branche = "energy"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Energy supplier from Glasgow."
+
+[[sponsor]]
+name = "Arnold Clark"
+land = "Schottland"
+ligen = []
+groesse = "national"
+branche = "car"
+arten = ["trikot", "neben", "bande"]
+budget = 2_000_000
+beschreibung = "Car dealer group."
+
+[[sponsor]]
+name = "Royal Bank of Scotland"
+land = "Schottland"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Scottish bank."
+
+[[sponsor]]
+name = "Loganair"
+land = "Schottland"
+ligen = [1, 2]
+groesse = "regional"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Scottish regional airline."
+
+[[sponsor]]
+name = "Baxters"
+land = "Schottland"
+ligen = []
+groesse = "regional"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 800_000
+beschreibung = "Soups and preserves from Speyside."
+
+[[sponsor]]
+name = "Walkers Shortbread"
+land = "Schottland"
+ligen = []
+groesse = "regional"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 800_000
+beschreibung = "Shortbread from Aberlour."
+
+[[sponsor]]
+name = "Tunnock's"
+land = "Schottland"
+ligen = []
+groesse = "lokal"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 500_000
+beschreibung = "Teacakes and caramel wafers."
+
+[[sponsor]]
+name = "Mackie's"
+land = "Schottland"
+ligen = []
+groesse = "lokal"
+branche = "food"
+arten = ["neben", "bande"]
+budget = 300_000
+beschreibung = "Ice cream from Aberdeenshire."
+
+[[sponsor]]
+name = "Turkish Airlines"
+land = "Türkei"
+ligen = [1]
+groesse = "global"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 30_000_000
+beschreibung = "Turkey's flag carrier."
+
+[[sponsor]]
+name = "Türk Telekom"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "stadion", "neben"]
+budget = 10_000_000
+beschreibung = "Turkish telecom company."
+
+[[sponsor]]
+name = "Turkcell"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 10_000_000
+beschreibung = "Turkish mobile operator."
+
+[[sponsor]]
+name = "Rams"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "construction"
+arten = ["stadion"]
+budget = 6_000_000
+beschreibung = "Turkish construction group."
+
+[[sponsor]]
+name = "Garanti BBVA"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 6_000_000
+beschreibung = "Turkish bank."
+
+[[sponsor]]
+name = "Akbank"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben"]
+budget = 4_000_000
+beschreibung = "Turkish bank."
+
+[[sponsor]]
+name = "Türkiye İş Bankası"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben"]
+budget = 4_000_000
+beschreibung = "Turkish bank."
+
+[[sponsor]]
+name = "Ülker"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "food"
+arten = ["stadion", "neben"]
+budget = 5_000_000
+beschreibung = "Biscuits and chocolate."
+
+[[sponsor]]
+name = "Beko"
+land = "Türkei"
+ligen = [1]
+groesse = "international"
+branche = "tech"
+arten = ["trikot", "neben"]
+budget = 10_000_000
+beschreibung = "Home appliances."
+
+[[sponsor]]
+name = "Tüpraş"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "energy"
+arten = ["trikot", "neben"]
+budget = 5_000_000
+beschreibung = "Oil refiner."
+
+[[sponsor]]
+name = "Petrol Ofisi"
+land = "Türkei"
+ligen = []
+groesse = "national"
+branche = "energy"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Fuel stations."
+
+[[sponsor]]
+name = "Efes"
+land = "Türkei"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Brewery from Istanbul."
+
+[[sponsor]]
+name = "Trendyol"
+land = "Türkei"
+ligen = [1]
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 5_000_000
+beschreibung = "Online shop, title partner of the top flight."
+
+[[sponsor]]
+name = "Hepsiburada"
+land = "Türkei"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 3_000_000
+beschreibung = "Online shop."
+
+[[sponsor]]
+name = "Torku"
+land = "Türkei"
+ligen = [2]
+groesse = "regional"
+branche = "food"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Food brand from Konya."
+
+[[sponsor]]
+name = "Jupiler"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Belgian lager, title partner of the top flight."
+
+[[sponsor]]
+name = "Stella Artois"
+land = "Belgien"
+ligen = []
+groesse = "international"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 4_000_000
+beschreibung = "Lager from Leuven."
+
+[[sponsor]]
+name = "Duvel"
+land = "Belgien"
+ligen = []
+groesse = "national"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 1_500_000
+beschreibung = "Strong golden ale."
+
+[[sponsor]]
+name = "Proximus"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 4_000_000
+beschreibung = "Belgian telecom company."
+
+[[sponsor]]
+name = "Telenet"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "telecom"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Belgian cable and internet company."
+
+[[sponsor]]
+name = "Ethias"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "insurance"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Belgian insurer."
+
+[[sponsor]]
+name = "KBC"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 3_000_000
+beschreibung = "Belgian bank."
+
+[[sponsor]]
+name = "Belfius"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "bank"
+arten = ["neben"]
+budget = 3_000_000
+beschreibung = "Belgian bank."
+
+[[sponsor]]
+name = "Brussels Airlines"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "airline"
+arten = ["trikot", "neben"]
+budget = 2_000_000
+beschreibung = "Belgium's flag carrier."
+
+[[sponsor]]
+name = "Ghelamco"
+land = "Belgien"
+ligen = [1]
+groesse = "national"
+branche = "construction"
+arten = ["trikot", "stadion"]
+budget = 2_000_000
+beschreibung = "Property developer."
+
+[[sponsor]]
+name = "Delhaize"
+land = "Belgien"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Colruyt"
+land = "Belgien"
+ligen = []
+groesse = "national"
+branche = "retail"
+arten = ["neben", "bande"]
+budget = 2_000_000
+beschreibung = "Supermarket chain."
+
+[[sponsor]]
+name = "Crelan"
+land = "Belgien"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Cooperative bank."
+
+[[sponsor]]
+name = "Argenta"
+land = "Belgien"
+ligen = [2]
+groesse = "regional"
+branche = "bank"
+arten = ["trikot", "neben"]
+budget = 1_000_000
+beschreibung = "Savings bank."
+
+[[sponsor]]
+name = "Spa"
+land = "Belgien"
+ligen = []
+groesse = "lokal"
+branche = "beverage"
+arten = ["neben", "bande"]
+budget = 800_000
+beschreibung = "Mineral water from the Ardennes."

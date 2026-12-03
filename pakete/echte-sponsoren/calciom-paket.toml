@@ -1,0 +1,10 @@
+[paket]
+id = "echte-sponsoren"
+name = "Echte Sponsoren"
+art = "vereine"
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Nur zum privaten Gebrauch. Firmennamen aus öffentlichem Wissen, keine Logos, keine Spieldateien."
+calciom = ">=1.0"
+beschreibung = "Echte Sponsoren je Land und Liga (England, Deutschland, Spanien, Italien, Frankreich, Niederlande, Portugal, Schottland, Türkei, Belgien) statt der erfundenen Marken; Budgets sind Schätzungen."
+hinweis = "Firmennamen sind Marken ihrer Inhaber. Wettanbieter sind bewusst nicht dabei. Die Budgets sind grobe Schätzungen, keine veröffentlichten Zahlen."
