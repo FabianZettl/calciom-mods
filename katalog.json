@@ -8,11 +8,11 @@
    "art": "spieler",
    "version": "1.0.0",
    "autor": "Fabian Zettl",
-   "lizenz": "CC BY-SA 4.0 (Wikipedia), CC0 (Wikidata). Nur zum privaten Gebrauch, keine Spieldateien.",
-   "calciom": ">=1.1",
+   "lizenz": "CC BY-SA 4.0 (Zahlen aus der englischen Wikipedia, Quellen in QUELLEN.txt), CC0 (Wikidata). Keine Spieldateien.",
+   "calciom": ">=1.1.2",
    "beschreibung": "Echte Vereinsstationen mit Spielen und Toren bis einschließlich Saison 2025/26, Leihen markiert, für die Spieler der FL27-Welt.",
-   "hinweis": "Enthält Namen echter Personen und Vereine. Zahlen aus der englischen Wikipedia, Stand Dezember 2026; nicht jeder Spieler hat einen Artikel. Namen und Marken gehören ihren Inhabern.",
-   "groesse": 6234062,
+   "hinweis": "Wirkt ab der nächsten CalcioM-Version nach 1.1.1, ältere Versionen übergehen es. Enthält Namen echter Personen und Vereine. Zahlen aus der englischen Wikipedia, Stand Dezember 2026; nicht jeder Spieler hat einen Artikel. Namen und Marken gehören ihren Inhabern.",
+   "groesse": 6234171,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -21,8 +21,8 @@
     },
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 575,
-     "sha256": "e05bbdc057c748e125164896f4d7533f6f568c103ff9d15c6da051202907edb0"
+     "groesse": 684,
+     "sha256": "61d485d167bf10fd6ec0c6b56ef1d296d49be5f8237500d7eaddb668bd512cd3"
     },
     {
      "pfad": "realdaten/laufbahnen.json",
