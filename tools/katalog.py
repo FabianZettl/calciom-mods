@@ -23,6 +23,6 @@ for ordner in sorted(p for p in (ROOT / "pakete").iterdir() if p.is_dir()):
     if summe > GRENZE: fehler.append(f"{ordner.name}: größer als 50 MB")
     pakete.append({**m, "groesse": summe, "dateien": dateien})
 if fehler: sys.exit("\n".join(fehler))
-katalog = {"name": "CalcioM-Pakete", "betreiber": "Fabian Zettl", "pakete": pakete}
+katalog = {"name": "CalcioM packs", "name_de": "CalcioM-Pakete", "betreiber": "Fabian Zettl", "pakete": pakete}
 (ROOT / "katalog.json").write_text(json.dumps(katalog, ensure_ascii=False, indent=1) + "\n")
 print(f"{len(pakete)} Pakete, katalog.json geschrieben")
