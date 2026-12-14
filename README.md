@@ -14,6 +14,7 @@ Datenpakete für [CalcioM](https://github.com/FabianZettl/calciom). CalcioM selb
 | `echte-wertungen` | UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub- und FIFA-Weltrangliste, Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27, voll wirksam ab CalcioM 1.0 |
 | `echte-sponsoren` | echte Sponsoren je Land und Liga (zehn Länder, erste und zweite Liga) mit Größe, Branche und Budget; die Budgets sind Schätzungen, keine Logos, ohne Wettanbieter, ab CalcioM 1.0 |
 | `echte-laufbahnen` | echte Vereinsstationen mit Spielen und Toren bis einschließlich 2025/26 für rund 13.800 Spieler der FL27-Welt, Leihen markiert, aus der englischen Wikipedia (CC BY-SA 4.0), ab der nächsten CalcioM-Version nach 1.1.1 |
+| `liga-regeln-gigapack` | Ligamodi (Runden, Teilungen) für acht Ligen der Gigapack-Welt, Näherungen nach den Daten des Gigapacks, ab der nächsten CalcioM-Version nach 1.3.0 |
 
 **Nur Daten.** Keine Programme, keine Skripte und nie Dateien aus Football Life, PES, eFootball oder FC (Datenbanken, CPKs, Gesichter, Trikots). Namen und Marken gehören ihren Inhabern. Die Daten stammen aus öffentlichen Quellen (vor allem Wikipedia, openfootball, kassiesa.net und FIFA) und sind nur zum privaten Gebrauch gedacht.
 

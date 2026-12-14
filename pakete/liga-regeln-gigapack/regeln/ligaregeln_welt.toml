@@ -1,0 +1,79 @@
+# Ligamodi für eine Welt (CalcioM liest die Datei aus einem Paket beim Start: regeln/ligaregeln_welt.toml).
+# Jeder [[liga]]-Eintrag nennt das Land (= name eines [[land]] in daten/ligaregeln.toml) und die Stufe. Seine Felder
+# (alle Felder einer Liga in daten/ligaregeln.toml: runden, vereine, split, playoffs, relegation, playout,
+# aufsteiger_direkt, absteiger_direkt …) gelten über dem eingebauten Eintrag dieser Stufe; was fehlt, bleibt.
+# Mit welt_name gilt der Eintrag nur für die Liga dieses Namens in der Welt (fl26world.txt: name=…), andere Welten
+# und andere Ligen derselben Stufe behalten ihre Regeln.
+# Welt: _FL26Megapack (Gigapack), geprüft am 10.12.2026 gegen fl26world.txt (legs, split).
+
+[meta]
+welt = "_FL26Megapack"
+stand = "2026-12-10"
+
+# Regionalgruppen, die die Welt zu einer großen Liga zusammenlegt (fl26world: legs=1). Ohne Eintrag: Hin- und Rückrunde,
+# also 54 bis 62 Spiele je Verein.
+[[liga]]
+land = "Brasilien"
+stufe = 3
+welt_name = "Brasileirão Série C"
+runden = 1
+sicher = false
+hinweis = "20 Vereine, echte erste Phase einfache Runde (19 Spiele); die Gruppenphase danach ist nicht gebaut."
+
+[[liga]]
+land = "Chile"
+stufe = 5
+welt_name = "Tercera División B"
+runden = 1
+sicher = false
+hinweis = "In der Welt 28 Vereine in einer Liga (in echt Regionalgruppen); einfache Runde wie in fl26world."
+
+[[liga]]
+land = "Saudi-Arabien"
+stufe = 3
+welt_name = "Saudi Second Division"
+runden = 1
+sicher = false
+hinweis = "In der Welt 32 Vereine in einer Liga (in echt zwei Gruppen zu 16); einfache Runde wie in fl26world."
+
+[[liga]]
+land = "Kolumbien"
+stufe = 3
+welt_name = "Primera C Especial"
+runden = 1
+sicher = false
+hinweis = "Liga der Welt ohne echtes Vorbild; 30 Vereine, einfache Runde wie in fl26world."
+
+[[liga]]
+land = "Kolumbien"
+stufe = 4
+welt_name = "Primera C"
+runden = 1
+sicher = false
+hinweis = "Liga der Welt ohne echtes Vorbild; 19 Vereine, einfache Runde wie in fl26world."
+
+# Dreifachrunde laut fl26world (legs=3), im eingebauten Regelwerk ohne Rundenzahl.
+[[liga]]
+land = "Jordanien"
+stufe = 1
+welt_name = "Jordanian Pro League"
+runden = 3
+sicher = false
+hinweis = "10 Vereine, 27 Spieltage laut fl26world (legs=3); nicht an einer Ligaquelle geprüft."
+
+[[liga]]
+land = "Mongolei"
+stufe = 1
+welt_name = "Mongolian Premier League"
+runden = 3
+sicher = false
+hinweis = "10 Vereine, 27 Spieltage laut fl26world (legs=3); nicht an einer Ligaquelle geprüft."
+
+# Teilung laut fl26world (split mit drei Gruppen), im eingebauten Regelwerk ohne.
+[[liga]]
+land = "Rumänien"
+stufe = 2
+welt_name = "Liga 2 România"
+split = { nach_spieltagen = 21, gruppen = [{ name = "Aufstiegsrunde", plaetze = [1, 6] }, { name = "Abstiegsrunde 1", plaetze = [7, 14] }, { name = "Abstiegsrunde 2", plaetze = [15, 22] }], punkte = "behalten" }
+sicher = false
+hinweis = "22 Vereine, einfache Runde, dann Aufstiegsrunde der ersten sechs und zwei Abstiegsrunden; Punkteteilung nicht geprüft."

@@ -554,6 +554,34 @@
    ]
   },
   {
+   "id": "liga-regeln-gigapack",
+   "name": "League formats for the Gigapack world",
+   "name_de": "Ligamodi für die Gigapack-Welt",
+   "art": "regeln",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "CC0. Only numbers about league formats (rounds, splits), no game files.",
+   "lizenz_de": "CC0. Nur Zahlen zu Ligamodi (Runden, Teilungen), keine Spieldateien.",
+   "calciom": ">=1.3.1",
+   "beschreibung": "Formats for eight leagues of the Gigapack world: one round instead of up to 62 matches in five very large leagues (e.g. Brasileirão Série C, Saudi Second Division), three rounds in Jordan and Mongolia, a split in Romania's Liga 2.",
+   "beschreibung_de": "Modi für acht Ligen der Gigapack-Welt: eine einfache Runde statt bis zu 62 Spielen in fünf sehr großen Ligen (z. B. Brasileirão Série C, Saudi Second Division), drei Runden in Jordanien und der Mongolei, eine Teilung in Rumäniens Liga 2.",
+   "hinweis": "Works from the next CalcioM version after 1.3.0 on; older versions ignore it. Only for leagues of the Gigapack world, found by their name. Running careers get the new formats from their next season. The formats follow the Gigapack's own data and are approximations, not checked against the leagues' official rules.",
+   "hinweis_de": "Wirkt erst ab der nächsten CalcioM-Version nach 1.3.0, ältere ignorieren es. Nur für Ligen der Gigapack-Welt, erkannt am Namen. Laufende Karrieren bekommen die neuen Modi ab der nächsten Saison. Die Modi folgen den Daten des Gigapacks und sind Näherungen, nicht an den amtlichen Regeln geprüft.",
+   "groesse": 4446,
+   "dateien": [
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 1526,
+     "sha256": "1b7f5c0da629689ce9dfee3a42509de5f645803810c83034877b404056c381cf"
+    },
+    {
+     "pfad": "regeln/ligaregeln_welt.toml",
+     "groesse": 2920,
+     "sha256": "e5c0a03b43eb8a2ae7e3bb091442690649f49473ac77ed9e3d14765632e784d1"
+    }
+   ]
+  },
+  {
    "id": "realistischer-spielplan",
    "name": "Realistic fixture list 26/27",
    "name_de": "Realistischer Spielplan 26/27",
