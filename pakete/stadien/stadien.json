@@ -1364,7 +1364,58 @@
    "liga": "La Liga",
    "name_local": "Futbol Club Barcelona",
    "kapazitaet": 62652,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/34607291",
+   "osm_name": "Spotify Camp Nou",
+   "form": "rund",
+   "rundheit": 0.95,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 26,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.16
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 46,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.316
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 36,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.289
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 25,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.123
+    }
+   ],
+   "ecken": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ecken_anteil": 0.111,
+   "qualitaet": "gut"
   },
   "Celta Vigo": {
    "stadion": "Balaídos",
@@ -2021,48 +2072,48 @@
    "liga": "La Liga",
    "name_local": "Real Madrid Club de Fútbol",
    "kapazitaet": 83186,
-   "treffer": "unsicher",
-   "osm": "way/458731140",
-   "osm_name": "Riyadh Air Metropolitano",
+   "treffer": "sicher",
+   "osm": "way/1507411898",
+   "osm_name": "Bernabéu",
    "form": "eckig",
-   "rundheit": 0.9,
+   "rundheit": 0.93,
    "laufbahn": false,
    "seiten": [
     {
      "richtung": "O",
      "da": true,
      "name": null,
-     "tiefe_m": 66,
+     "tiefe_m": 83,
      "raenge": 3,
      "dach": null,
-     "anteil": 0.132
+     "anteil": 0.256
     },
     {
      "richtung": "S",
      "da": true,
      "name": null,
-     "tiefe_m": 62,
+     "tiefe_m": 53,
      "raenge": 3,
      "dach": null,
-     "anteil": 0.095
+     "anteil": 0.126
     },
     {
      "richtung": "W",
      "da": true,
      "name": null,
-     "tiefe_m": 114,
+     "tiefe_m": 61,
      "raenge": 3,
      "dach": null,
-     "anteil": 0.234
+     "anteil": 0.191
     },
     {
      "richtung": "N",
      "da": true,
      "name": null,
-     "tiefe_m": 87,
+     "tiefe_m": 46,
      "raenge": 3,
      "dach": null,
-     "anteil": 0.134
+     "anteil": 0.108
     }
    ],
    "ecken": [
@@ -2071,8 +2122,8 @@
     true,
     true
    ],
-   "ecken_anteil": 0.405,
-   "qualitaet": "gut"
+   "ecken_anteil": 0.319,
+   "qualitaet": "umriss"
   },
   "Real Sociedad": {
    "stadion": "Anoeta Stadium",
@@ -6494,7 +6545,58 @@
    "liga": "Eredivisie",
    "name_local": "Feyenoord Rotterdam",
    "kapazitaet": 47500,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/54096891",
+   "osm_name": "Stadion Feijenoord",
+   "form": "rund",
+   "rundheit": 0.95,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 74,
+     "raenge": 3,
+     "dach": true,
+     "anteil": 0.32
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 31,
+     "raenge": 2,
+     "dach": true,
+     "anteil": 0.131
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 32,
+     "raenge": 2,
+     "dach": true,
+     "anteil": 0.168
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 50,
+     "raenge": 3,
+     "dach": true,
+     "anteil": 0.218
+    }
+   ],
+   "ecken": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ecken_anteil": 0.163,
+   "qualitaet": "gut"
   },
   "PSV Eindhoven": {
    "stadion": "Philips Stadion",
@@ -7033,7 +7135,58 @@
    "liga": "Süper Lig",
    "name_local": "Beşiktaş Jimnastik Kulübü",
    "kapazitaet": 42684,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/1328815936",
+   "osm_name": "Tüpraş Stadyumu",
+   "form": "eckig",
+   "rundheit": 0.91,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 38,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.256
+    },
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 91,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.308
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 29,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.177
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 28,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.132
+    }
+   ],
+   "ecken": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "ecken_anteil": 0.127,
+   "qualitaet": "gut"
   },
   "Fenerbahçe": {
    "stadion": "Şükrü Saracoğlu Stadium",
@@ -7749,7 +7902,58 @@
    "liga": "Campeonato Brasileiro Série A",
    "name_local": "Sport Club Internacional",
    "kapazitaet": 50128,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "relation/4587043",
+   "osm_name": "Estádio José Pinheiro Borda",
+   "form": "rund",
+   "rundheit": 0.97,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 49,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.182
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 56,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.165
+    },
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 62,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.24
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 67,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.204
+    }
+   ],
+   "ecken": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ecken_anteil": 0.209,
+   "qualitaet": "umriss"
   },
   "Palmeiras": {
    "stadion": "Nubank Parque",
@@ -7816,7 +8020,58 @@
    "liga": "Campeonato Brasileiro Série A",
    "name_local": "Santos Futebol Clube",
    "kapazitaet": 20120,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/1013950391",
+   "osm_name": "Estádio Urbano Caldeira",
+   "form": "eckig",
+   "rundheit": 0.89,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 15,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.328
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 24,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.365
+    },
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 17,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.257
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 20,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.029
+    }
+   ],
+   "ecken": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "ecken_anteil": 0.021,
+   "qualitaet": "gut"
   },
   "São Paulo": {
    "stadion": "Estádio do Morumbi",
@@ -7942,57 +8197,57 @@
    "liga": "Argentine Primera División",
    "name_local": "Club Atlético River Plate",
    "kapazitaet": 85018,
-   "treffer": "unsicher",
-   "osm": "relation/6830059",
-   "osm_name": "Estadio Presidente Juan Domingo Perón",
+   "treffer": "sicher",
+   "osm": "relation/1646999",
+   "osm_name": "Estadio Monumental",
    "form": "eckig",
-   "rundheit": 0.86,
+   "rundheit": 0.94,
    "laufbahn": false,
    "seiten": [
     {
      "richtung": "W",
      "da": true,
      "name": null,
-     "tiefe_m": 34,
+     "tiefe_m": 57,
      "raenge": 3,
-     "dach": true,
-     "anteil": 0.254
+     "dach": null,
+     "anteil": 0.215
     },
     {
      "richtung": "N",
      "da": true,
      "name": null,
-     "tiefe_m": 19,
+     "tiefe_m": 72,
      "raenge": 3,
-     "dach": true,
-     "anteil": 0.114
+     "dach": null,
+     "anteil": 0.205
     },
     {
      "richtung": "O",
      "da": true,
      "name": null,
-     "tiefe_m": 44,
+     "tiefe_m": 73,
      "raenge": 3,
-     "dach": true,
-     "anteil": 0.314
+     "dach": null,
+     "anteil": 0.222
     },
     {
      "richtung": "S",
      "da": true,
      "name": null,
-     "tiefe_m": 36,
+     "tiefe_m": 51,
      "raenge": 3,
-     "dach": true,
-     "anteil": 0.222
+     "dach": null,
+     "anteil": 0.142
     }
    ],
    "ecken": [
-    false,
+    true,
     true,
     true,
     true
    ],
-   "ecken_anteil": 0.096,
+   "ecken_anteil": 0.216,
    "qualitaet": "gut"
   },
   "Al-Hilal": {
@@ -8826,8 +9081,59 @@
    "stadt": null,
    "liga": "Scottish Premiership",
    "name_local": "Motherwell F.C.",
-   "kapazitaet": null,
-   "treffer": "fehlt"
+   "kapazitaet": 13742,
+   "treffer": "sicher",
+   "osm": "way/193879599",
+   "osm_name": "Fir Park Stadium",
+   "form": "eckig",
+   "rundheit": 0.88,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "O",
+     "da": true,
+     "name": "East Stand",
+     "tiefe_m": 37,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.272
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": "South Stand",
+     "tiefe_m": 48,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.46
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": "Phil O'Donnell Stand",
+     "tiefe_m": 14,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.154
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": "Davie Cooper Stand",
+     "tiefe_m": 11,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.101
+    }
+   ],
+   "ecken": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "ecken_anteil": 0.012,
+   "qualitaet": "gut"
   },
   "Aberdeen FC": {
    "stadion": "Pittodrie Stadium",
@@ -10452,7 +10758,58 @@
    "liga": "EFL Championship",
    "name_local": "Watford F.C.",
    "kapazitaet": null,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/7989344",
+   "osm_name": "Vicarage Road Stadium",
+   "form": "eckig",
+   "rundheit": 0.85,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "N",
+     "da": true,
+     "name": "The Sir Elton John Stand",
+     "tiefe_m": 42,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.177
+    },
+    {
+     "richtung": "O",
+     "da": true,
+     "name": "The Rookery Stand",
+     "tiefe_m": 42,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.387
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": "The Graham Taylor Stand",
+     "tiefe_m": 27,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.248
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": "Vicarage Road Stand",
+     "tiefe_m": 15,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.095
+    }
+   ],
+   "ecken": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "ecken_anteil": 0.093,
+   "qualitaet": "gut"
   },
   "Stoke City": {
    "stadion": "bet365 Stadium",
@@ -10999,7 +11356,58 @@
    "liga": "Segunda División",
    "name_local": "Cádiz CF",
    "kapazitaet": null,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/39361183",
+   "osm_name": "Estadio Nuevo Mirandilla",
+   "form": "eckig",
+   "rundheit": 0.81,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 30,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.249
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 22,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.126
+    },
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 30,
+     "raenge": 2,
+     "dach": null,
+     "anteil": 0.238
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 36,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.244
+    }
+   ],
+   "ecken": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ecken_anteil": 0.143,
+   "qualitaet": "umriss"
   },
   "Caykur Rizespor": {
    "stadion": "Rize City Stadium",
@@ -11924,7 +12332,58 @@
    "liga": "Segunda División",
    "name_local": "Sporting de Gijón",
    "kapazitaet": null,
-   "treffer": "fehlt"
+   "treffer": "sicher",
+   "osm": "way/4540461",
+   "osm_name": "Estadio El Molinón-Enrique Castro “Quini”",
+   "form": "eckig",
+   "rundheit": 0.92,
+   "laufbahn": false,
+   "seiten": [
+    {
+     "richtung": "W",
+     "da": true,
+     "name": null,
+     "tiefe_m": 37,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.26
+    },
+    {
+     "richtung": "N",
+     "da": true,
+     "name": null,
+     "tiefe_m": 16,
+     "raenge": 1,
+     "dach": null,
+     "anteil": 0.086
+    },
+    {
+     "richtung": "O",
+     "da": true,
+     "name": null,
+     "tiefe_m": 37,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.278
+    },
+    {
+     "richtung": "S",
+     "da": true,
+     "name": null,
+     "tiefe_m": 39,
+     "raenge": 3,
+     "dach": null,
+     "anteil": 0.252
+    }
+   ],
+   "ecken": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "ecken_anteil": 0.123,
+   "qualitaet": "umriss"
   },
   "Real Oviedo": {
    "stadion": "Estadio Carlos Tartiere",

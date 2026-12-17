@@ -57,12 +57,25 @@ FUELL = {"stadium", "stadion", "stadio", "estadio", "estadi", "stade", "arena", 
 def woerter(s): return {w for w in re.findall(r"[a-z0-9]+", flach(s)) if len(w) > 2 and w not in FUELL}
 
 
-def suchen(st, land=""):
+# where the club data's stadium name does not find the ground on the map: the name and town OpenStreetMap knows it by
+SUCHE = {"Real Madrid": "Estadio Santiago Bernabéu, Madrid", "Barcelona": "Spotify Camp Nou, Barcelona",
+         "Lille": "Stade Pierre-Mauroy, Villeneuve-d'Ascq", "Rennes": "Roazhon Park, Rennes", "Auxerre": "Stade de l'Abbé-Deschamps, Auxerre",
+         "Troyes": "Stade de l'Aube, Troyes", "Feyenoord": "Stadion Feijenoord, Rotterdam", "Burnley FC": "Turf Moor, Burnley",
+         "Watford FC": "Vicarage Road Stadium, Watford", "Lincoln City": "Sincil Bank, Lincoln", "Motherwell FC": "Fir Park, Motherwell",
+         "Beşiktaş": "Tüpraş Stadyumu, İstanbul", "Internacional": "Estádio Beira-Rio, Porto Alegre", "Santos": "Vila Belmiro, Santos",
+         "VfL Osnabrück": "Stadion an der Bremer Brücke, Osnabrück", "Energie Cottbus": "Stadion der Freundschaft, Cottbus",
+         "Brøndby IF": "Brøndby Stadion, Brøndby", "Sporting Gijón": "El Molinón, Gijón", "SD Eibar": "Ipurua, Eibar",
+         "Cádiz CF": "Estadio Nuevo Mirandilla, Cádiz", "UD Almería": "Estadio de los Juegos Mediterráneos, Almería",
+         "River Plate": "Estadio Monumental, Buenos Aires", "Shakhtar Donetsk": "Arena Lviv, Lviv", "Al-Hilal": "Kingdom Arena, Riyadh"}
+
+
+def suchen(st, land="", club=""):
     """Nominatim: '<stadium>, <city>', '<stadium>', '<stadium>, <country>', then 'stadium <city>'. A hit is sure when its
     name shares a word with the stadium's name; a sports centre or pitch only counts with such a name. Returns (hit, sure)."""
     stadt = re.sub(r"\s*\(.*?\)", "", st.get("city") or "").strip()
     name = st["name"]
     versuche = [(f"{name}, {stadt}" if stadt else name, True), (name, True)]
+    if club in SUCHE: versuche.insert(0, (SUCHE[club], True)); name = f"{name} {SUCHE[club].split(',')[0]}"
     if land: versuche.append((f"{name}, {land}", True))
     if stadt: versuche.append((f"stadium {stadt}", False))
     ersatz = None  # a stadium without a fitting name: kept as an unsure hit in case nothing better comes
@@ -260,7 +273,7 @@ def main():
         if not st or not st.get("name"): continue
         if LIGEN and c.get("league") not in LIGEN: continue
         print(club, "-", st["name"], file=sys.stderr)
-        h, sicher = suchen(st, c.get("country", ""))
+        h, sicher = suchen(st, c.get("country", ""), club)
         e = {"stadion": st["name"], "stadt": st.get("city"), "liga": c.get("league"), "name_local": c.get("name_local"),
              "kapazitaet": st.get("capacity"), "treffer": "fehlt"}
         if h:

@@ -623,7 +623,7 @@
    "beschreibung_de": "Der echte Aufbau der Vereinsstadien für den Stadionplan: rund oder eckig, Laufbahn, welche Seiten eine Tribüne haben, Tribünennamen und -größen, geschlossene Ecken. Aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
    "hinweis": "Worked out automatically from map data: tiers and roofs are estimates, unsure matches are left out (those clubs get a default ground). Each career can correct its ground once in the plan.",
    "hinweis_de": "Automatisch aus Kartendaten ermittelt: Ränge und Dächer sind Schätzungen, unsichere Treffer bleiben weg (diese Vereine bekommen ein Standardstadion). Jede Karriere kann ihr Stadion im Plan einmal korrigieren.",
-   "groesse": 298853,
+   "groesse": 306672,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
@@ -632,8 +632,8 @@
     },
     {
      "pfad": "stadien.json",
-     "groesse": 297395,
-     "sha256": "4e2eca31d07c84b0deaec224e5a805b503b702dc784360fd6b2fcb45979884b5"
+     "groesse": 305214,
+     "sha256": "eda851a24adb841d934e719899d80baeec0cc65b1fc0344ebbb6d20d08ab3bd4"
     }
    ]
   }
