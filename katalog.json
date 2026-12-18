@@ -618,17 +618,17 @@
    "autor": "Fabian Zettl",
    "lizenz": "Open Database License (ODbL) 1.0: layout data © OpenStreetMap contributors, openstreetmap.org/copyright. Stadium names, cities and capacities from public sources (Wikipedia).",
    "lizenz_de": "Open Database License (ODbL) 1.0: Daten zum Aufbau © OpenStreetMap-Mitwirkende, openstreetmap.org/copyright. Stadionnamen, Städte und Zuschauerzahlen aus öffentlichen Quellen (Wikipedia).",
-   "calciom": ">1.6.0",
+   "calciom": ">=1.7.1",
    "beschreibung": "The real layout of the clubs' grounds for the stadium plan: round or square, running track, which sides have a stand, stand names and sizes, closed corners. From OpenStreetMap (© OpenStreetMap contributors, ODbL).",
    "beschreibung_de": "Der echte Aufbau der Vereinsstadien für den Stadionplan: rund oder eckig, Laufbahn, welche Seiten eine Tribüne haben, Tribünennamen und -größen, geschlossene Ecken. Aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
    "hinweis": "Worked out automatically from map data: tiers and roofs are estimates, unsure matches are left out (those clubs get a default ground). Each career can correct its ground once in the plan.",
    "hinweis_de": "Automatisch aus Kartendaten ermittelt: Ränge und Dächer sind Schätzungen, unsichere Treffer bleiben weg (diese Vereine bekommen ein Standardstadion). Jede Karriere kann ihr Stadion im Plan einmal korrigieren.",
-   "groesse": 306672,
+   "groesse": 306673,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1458,
-     "sha256": "a0304ccd8fb95b0f199209664fa2c0171be7057ea89b13da913346ac8ec44ce6"
+     "groesse": 1459,
+     "sha256": "2f34406cd401af678d6267ce3dbbb1873f66ea439a8656c6fbdd13f4dc19a160"
     },
     {
      "pfad": "stadien.json",
