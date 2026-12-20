@@ -68,6 +68,15 @@ SUCHE = {"Real Madrid": "Estadio Santiago Bernabéu, Madrid", "Barcelona": "Spot
          "Cádiz CF": "Estadio Nuevo Mirandilla, Cádiz", "UD Almería": "Estadio de los Juegos Mediterráneos, Almería",
          "River Plate": "Estadio Monumental, Buenos Aires", "Shakhtar Donetsk": "Arena Lviv, Lviv", "Al-Hilal": "Kingdom Arena, Riyadh"}
 
+# oval or round grounds whose outline on the map stays below the limit of 0.95 (lowering it would make Old Trafford round)
+RUND = {"relation/22227981",  # Allianz Arena
+        "relation/4587734",   # Maracanã
+        "relation/1646999",   # Monumental, Buenos Aires
+        "way/71229178",       # Estádio da Luz
+        "way/458731140",      # Metropolitano
+        "way/3869991",        # MHPArena, Stuttgart
+        "relation/2991844"}   # Olympic Stadium, Athens
+
 
 def suchen(st, land="", club=""):
     """Nominatim: '<stadium>, <city>', '<stadium>', '<stadium>, <country>', then 'stadium <city>'. A hit is sure when its
@@ -259,8 +268,9 @@ def auswerten(h, d, kapazitaet):
     rund = round(4 * math.pi * flaeche(hu) / umfang(hu) ** 2, 2) if len(hu) > 2 else 0
     qualitaet = "umriss" if umriss else ("gut" if platz and len(tribuenen) >= 2 else "geschaetzt")
     cap = kapazitaet or (int(re.sub(r"[^0-9]", "", tg(st)["capacity"])) if re.sub(r"[^0-9]", "", tg(st).get("capacity", "")) else None)
-    return {"osm": f"{st['type']}/{st['id']}", "osm_name": tg(st).get("name"), "kapazitaet": cap,
-            "form": "rund" if rund >= 0.95 else "eckig", "rundheit": rund, "laufbahn": bahn,
+    osm = f"{st['type']}/{st['id']}"
+    return {"osm": osm, "osm_name": tg(st).get("name"), "kapazitaet": cap,
+            "form": "rund" if rund >= 0.95 or osm in RUND else "eckig", "rundheit": rund, "laufbahn": bahn,
             "seiten": seiten, "ecken": ecken, "ecken_anteil": round(sum(len(zellen.get(("e", i), [])) for i in range(4)) / gesamt, 3),
             "qualitaet": qualitaet}
 

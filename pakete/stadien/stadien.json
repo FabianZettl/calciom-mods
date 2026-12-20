@@ -1308,7 +1308,7 @@
    "treffer": "sicher",
    "osm": "way/458731140",
    "osm_name": "Riyadh Air Metropolitano",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.9,
    "laufbahn": false,
    "seiten": [
@@ -3609,7 +3609,7 @@
    "treffer": "sicher",
    "osm": "relation/22227981",
    "osm_name": "Allianz Arena",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.94,
    "laufbahn": false,
    "seiten": [
@@ -4435,7 +4435,7 @@
    "treffer": "sicher",
    "osm": "way/3869991",
    "osm_name": "MHPArena",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.91,
    "laufbahn": false,
    "seiten": [
@@ -6666,7 +6666,7 @@
    "treffer": "sicher",
    "osm": "way/71229178",
    "osm_name": "Estádio da Luz",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.9,
    "laufbahn": false,
    "seiten": [
@@ -7728,7 +7728,7 @@
    "treffer": "sicher",
    "osm": "relation/4587734",
    "osm_name": "Estádio Jornalista Mário Filho",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.94,
    "laufbahn": false,
    "seiten": [
@@ -7787,7 +7787,7 @@
    "treffer": "sicher",
    "osm": "relation/4587734",
    "osm_name": "Estádio Jornalista Mário Filho",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.94,
    "laufbahn": false,
    "seiten": [
@@ -8200,7 +8200,7 @@
    "treffer": "sicher",
    "osm": "relation/1646999",
    "osm_name": "Estadio Monumental",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.94,
    "laufbahn": false,
    "seiten": [
@@ -14448,7 +14448,7 @@
    "treffer": "sicher",
    "osm": "relation/2991844",
    "osm_name": "Κεντρικό Ολυμπιακό Στάδιο",
-   "form": "eckig",
+   "form": "rund",
    "rundheit": 0.86,
    "laufbahn": true,
    "seiten": [

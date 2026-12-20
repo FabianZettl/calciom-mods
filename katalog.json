@@ -614,7 +614,7 @@
    "name": "Real stadium layouts",
    "name_de": "Echte Stadionformen",
    "art": "stadien",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "autor": "Fabian Zettl",
    "lizenz": "Open Database License (ODbL) 1.0: layout data © OpenStreetMap contributors, openstreetmap.org/copyright. Stadium names, cities and capacities from public sources (Wikipedia).",
    "lizenz_de": "Open Database License (ODbL) 1.0: Daten zum Aufbau © OpenStreetMap-Mitwirkende, openstreetmap.org/copyright. Stadionnamen, Städte und Zuschauerzahlen aus öffentlichen Quellen (Wikipedia).",
@@ -623,17 +623,17 @@
    "beschreibung_de": "Der echte Aufbau der Vereinsstadien für den Stadionplan: rund oder eckig, Laufbahn, welche Seiten eine Tribüne haben, Tribünennamen und -größen, geschlossene Ecken. Aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
    "hinweis": "Worked out automatically from map data: tiers and roofs are estimates, unsure matches are left out (those clubs get a default ground). Each career can correct its ground once in the plan.",
    "hinweis_de": "Automatisch aus Kartendaten ermittelt: Ränge und Dächer sind Schätzungen, unsichere Treffer bleiben weg (diese Vereine bekommen ein Standardstadion). Jede Karriere kann ihr Stadion im Plan einmal korrigieren.",
-   "groesse": 306673,
+   "groesse": 306665,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 1459,
-     "sha256": "2f34406cd401af678d6267ce3dbbb1873f66ea439a8656c6fbdd13f4dc19a160"
+     "sha256": "12800ce831236fdeffb48129023ee7fbbc4ba7c1fea5dd09401b7057fee1f854"
     },
     {
      "pfad": "stadien.json",
-     "groesse": 305214,
-     "sha256": "eda851a24adb841d934e719899d80baeec0cc65b1fc0344ebbb6d20d08ab3bd4"
+     "groesse": 305206,
+     "sha256": "61e3f3b76f85ddbe8a49c4849c434944c9c123fef538d61625c65207b5ccebdb"
     }
    ]
   }
