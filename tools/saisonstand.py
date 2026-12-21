@@ -276,6 +276,19 @@ def pokal(text, land):
                                      torschuetzen(f.get("goals1", ""), True) + torschuetzen(f.get("goals2", ""), False) if tor else []])
     return runden, stand
 
+OLDB_FELDER = {"team1": ("teamName", "teamId"), "team2": ("teamName", "teamId"), "group": ("groupName", "groupOrderID"),
+               "matchResults": ("resultTypeID", "pointsTeam1", "pointsTeam2"),
+               "goals": ("scoreTeam1", "scoreTeam2", "scoringTeamId", "isOwnGoal", "goalGetterName", "matchMinute")}
+def schmal(s):
+    """An OpenLigaDB match with only what CalcioM's live start reads."""
+    aus = {k: s.get(k) for k in ("matchDateTime", "matchIsFinished")}
+    for k, felder in OLDB_FELDER.items():
+        v = s.get(k)
+        aus[k] = [{f: x.get(f) for f in felder} for x in v or []] if isinstance(v, list) or k in ("matchResults", "goals") else {f: (v or {}).get(f) for f in felder}
+    return aus
+assert schmal({"team1": {"teamName": "A", "teamIconUrl": "x"}, "goals": None, "matchIsFinished": True}) == {"matchDateTime": None, "matchIsFinished": True,
+    "team1": {"teamName": "A", "teamId": None}, "team2": {"teamName": None, "teamId": None}, "group": {"groupName": None, "groupOrderID": None}, "matchResults": [], "goals": []}
+
 def saisonstand_bauen():
     q = json.loads(ZIEL.read_text())
     zu = q["vereine"]
@@ -308,6 +321,13 @@ def saisonstand_bauen():
         pokale.append({"land": land, "art": art, "artikel": titel % jahr, "stand": pstand, "runden": runden})
         n = sum(1 for r in runden for x in r["spiele"] if x[4] is not None)
         print(f"{titel % jahr}: {len(runden)} Runden, {n} Ergebnisse, Stand {pstand}, ohne Weltverein {sum(1 for r in runden for x in r['spiele'] for k in (2, 3) if x[k] is None)}")
+    # OpenLigaDB (ODbL): the leagues and cups CalcioM reads live, kept for a start without internet; only the fields it reads
+    oldb = {}
+    for k in [x["kuerzel"] for x in q["openligadb"]["ligen"] + q["openligadb"]["pokale"]]:
+        try: oldb[k] = [schmal(x) for x in holen(f"{q['openligadb']['adresse']}/getmatchdata/{k}/{q['saison']}")]
+        except Exception as e: offen.append(f"OpenLigaDB {k}: {e}"); continue
+        print(f"OpenLigaDB {k}: {len(oldb[k])} Spiele")
+    (PAKET.parent / "openligadb.json").write_text(json.dumps(oldb, ensure_ascii=False, separators=(",", ":")) + "\n")
     stand = max((l["stand"] for l in ligen if l["stand"]), default=None)
     PAKET.parent.mkdir(parents=True, exist_ok=True)
     PAKET.write_text(json.dumps({"saison": SAISON, "stand": stand, "quelle": "Wikipedia, CC BY-SA 4.0", "ligen": ligen, "pokale": pokale}, ensure_ascii=False) + "\n")
