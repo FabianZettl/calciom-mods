@@ -16,6 +16,8 @@ Datenpakete für [CalcioM](https://github.com/FabianZettl/calciom). CalcioM selb
 | `echte-laufbahnen` | echte Vereinsstationen mit Spielen und Toren bis einschließlich 2025/26 für rund 13.800 Spieler der FL27-Welt, Leihen markiert, aus der englischen Wikipedia (CC BY-SA 4.0), ab der nächsten CalcioM-Version nach 1.1.1 |
 | `liga-regeln-gigapack` | Ligamodi (Runden, Teilungen) für acht Ligen der Gigapack-Welt, Näherungen nach den Daten des Gigapacks, ab der nächsten CalcioM-Version nach 1.3.0 |
 | `stadien` | echter Aufbau der Vereinsstadien für den Stadionplan (rund oder eckig, Laufbahn, Tribünen mit Namen und Größe, geschlossene Ecken), aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL 1.0), ab der nächsten CalcioM-Version nach 1.7.0 |
+| `live-quellen` | nur Adressen und Vereinslisten für den Live-Start (Karriere am heutigen Tag der echten Saison), keine Daten; liest beim Start OpenLigaDB (ODbL), ab der nächsten CalcioM-Version nach 1.8.0 |
+| `echte-saison-live` | Ergebnisse, Punktabzüge und Torjäger der laufenden Saison von 15 Ligen aus der englischen Wikipedia (CC BY-SA 4.0), täglich neu gebaut (`tools/saisonstand.py`, `.github/workflows/saisonstand.yml`), nur zusammen mit `live-quellen` |
 
 **Nur Daten.** Keine Programme, keine Skripte und nie Dateien aus Football Life, PES, eFootball oder FC (Datenbanken, CPKs, Gesichter, Trikots). Namen und Marken gehören ihren Inhabern. Die Daten stammen aus öffentlichen Quellen (vor allem Wikipedia, openfootball, kassiesa.net, FIFA und OpenStreetMap) und sind nur zum privaten Gebrauch gedacht.
 
