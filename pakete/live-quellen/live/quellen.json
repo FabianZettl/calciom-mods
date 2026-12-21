@@ -1099,6 +1099,14 @@
     "land": "Schottland",
     "nr": 0
    }
+  ],
+  "berichte": [
+   "eng.1",
+   "ger.1",
+   "esp.1",
+   "ita.1",
+   "fra.1",
+   "ned.1"
   ]
  },
  "transfermarkt": {
