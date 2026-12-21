@@ -1049,6 +1049,56 @@
    "esp.1",
    "ita.1",
    "fra.1"
+  ],
+  "pokale": [
+   {
+    "kuerzel": "eng.fa",
+    "art": 0,
+    "land": "England",
+    "nr": 0
+   },
+   {
+    "kuerzel": "eng.league_cup",
+    "art": 0,
+    "land": "England",
+    "nr": 1
+   },
+   {
+    "kuerzel": "ger.dfb_pokal",
+    "art": 0,
+    "land": "Deutschland",
+    "nr": 0
+   },
+   {
+    "kuerzel": "esp.copa_del_rey",
+    "art": 0,
+    "land": "Spanien",
+    "nr": 0
+   },
+   {
+    "kuerzel": "ita.coppa_italia",
+    "art": 0,
+    "land": "Italien",
+    "nr": 0
+   },
+   {
+    "kuerzel": "fra.coupe_de_france",
+    "art": 0,
+    "land": "Frankreich",
+    "nr": 0
+   },
+   {
+    "kuerzel": "ned.cup",
+    "art": 0,
+    "land": "Niederlande",
+    "nr": 0
+   },
+   {
+    "kuerzel": "sco.tennents",
+    "art": 0,
+    "land": "Schottland",
+    "nr": 0
+   }
   ]
  },
  "transfermarkt": {
