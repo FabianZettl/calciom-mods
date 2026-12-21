@@ -102,7 +102,7 @@
    "name": "Real season, live",
    "name_de": "Echte Saison live",
    "art": "live",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "CC BY-SA 4.0. Results, deductions and top scorers from the English Wikipedia season articles (contributors of Wikipedia), rebuilt daily.",
    "lizenz_de": "CC BY-SA 4.0. Ergebnisse, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia (Wikipedia-Autoren), täglich neu gebaut.",
@@ -111,7 +111,7 @@
    "beschreibung_de": "Die laufende Saison 2026/27 von 15 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz) für den Live-Start.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 56860,
+   "groesse": 220977,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -121,12 +121,12 @@
     {
      "pfad": "calciom-paket.toml",
      "groesse": 1410,
-     "sha256": "b8ce02f4947fa8d9c4011618ba9d195a0f1340204f0c9b88d83db471eb213918"
+     "sha256": "f16c6ba3e49a6b7c17f0c825941961d3790ba4c7b50deb7f0952c7f1052eb2b5"
     },
     {
      "pfad": "live/ergebnisse.json",
-     "groesse": 55319,
-     "sha256": "cd77ea8b8e6f668919cb27de66bc1cd25359a70381ff43e1b0b571c9139d8943"
+     "groesse": 219436,
+     "sha256": "3425a450332f3921c38df98e592c02991be97193b1b7a4015b00c57b310bb2ba"
     }
    ]
   },
@@ -619,7 +619,7 @@
    "name": "Live sources",
    "name_de": "Live-Quellen",
    "art": "live",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "autor": "Fabian Zettl",
    "lizenz": "CC0. Only web addresses and club name lists (source name to FL27 club number), no results, no player data.",
    "lizenz_de": "CC0. Nur Webadressen und Vereinsnamen-Listen (Name der Quelle zu FL27-Vereinsnummer), keine Ergebnisse, keine Spielerdaten.",
@@ -628,17 +628,17 @@
    "beschreibung_de": "Schaltet den Live-Start frei: eine neue Karriere beginnt am heutigen Tag der echten Saison, mit echten Tabellen, Ergebnissen und Torschützen. Liest beim Start OpenLigaDB (ODbL); passt zum Paket echte-saison-live.",
    "hinweis": "Needs an internet connection at the career start. Results come from OpenLigaDB (Open Database License) and, with the pack echte-saison-live, from Wikipedia.",
    "hinweis_de": "Braucht beim Karrierestart eine Internetverbindung. Ergebnisse kommen von OpenLigaDB (Open Database License) und mit dem Paket echte-saison-live aus Wikipedia.",
-   "groesse": 23725,
+   "groesse": 30188,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 1209,
-     "sha256": "7cb22412d9a327b5974a7c2f383d8870932caeb4a6179848c336f13095156e9c"
+     "sha256": "ca5318992a6e74034bdcaaae6aef67b5bc7c66c8842ca69de7e76a2e4459b707"
     },
     {
      "pfad": "live/quellen.json",
-     "groesse": 22516,
-     "sha256": "19b3c17667d1c380320eef75e7584163a710a03c5cfeb8d1f3b0d449f6f742ec"
+     "groesse": 28979,
+     "sha256": "ff3cc791b0ff94a7e2cece1659f179aeb55da8a8dee02ce8a1bb92e534ab4f9b"
     }
    ]
   },

@@ -29,6 +29,28 @@
     "land": "Niederlande",
     "stufe": 1
    }
+  ],
+  "pokale": [
+   {
+    "kuerzel": "ucl",
+    "art": 1,
+    "land": ""
+   },
+   {
+    "kuerzel": "uel2026",
+    "art": 2,
+    "land": ""
+   },
+   {
+    "kuerzel": "uecl2026",
+    "art": 3,
+    "land": ""
+   },
+   {
+    "kuerzel": "dfb",
+    "art": 0,
+    "land": "Deutschland"
+   }
   ]
  },
  "wikipedia": {
@@ -293,8 +315,9 @@
   "Deutschland|Borussia Mönchengladbach": 225,
   "Deutschland|DSC Arminia Bielefeld": 71588,
   "Deutschland|Dynamo Dresden": 71595,
-  "Deutschland|Eintracht Braunschweig": 71589,
+  "Deutschland|Eintracht Braunschweig": 226,
   "Deutschland|Eintracht Frankfurt": 226,
+  "Deutschland|Eintracht Trier": 226,
   "Deutschland|Energie Cottbus": 71590,
   "Deutschland|FC Augsburg": 4124,
   "Deutschland|FC Bayern Munich": 127,
@@ -311,6 +334,7 @@
   "Deutschland|Holstein Kiel": 71593,
   "Deutschland|Jahn Regensburg": 71614,
   "Deutschland|Karlsruher SC": 71594,
+  "Deutschland|Lüneburger SK Hansa": 71602,
   "Deutschland|MSV Duisburg": 71608,
   "Deutschland|Mainz 05": 436,
   "Deutschland|Preußen Münster": 71611,
@@ -319,6 +343,7 @@
   "Deutschland|SC Freiburg": 227,
   "Deutschland|SC Paderborn": 4324,
   "Deutschland|SC Paderborn 07": 4324,
+  "Deutschland|SC St. Tönis": 71582,
   "Deutschland|SC Verl": 71613,
   "Deutschland|SG Sonnenhof Großaspach": 71612,
   "Deutschland|SV 07 Elversberg": 9009,
@@ -333,14 +358,17 @@
   "Deutschland|TSG 1899 Hoffenheim": 4126,
   "Deutschland|TSG 1899 Hoffenheim II": 71619,
   "Deutschland|TSG Hoffenheim": 4126,
+  "Deutschland|TSV 1860 München": 127,
   "Deutschland|TSV Havelse": 71622,
+  "Deutschland|TSV Schott Mainz": 436,
   "Deutschland|Union Berlin": 4140,
+  "Deutschland|VSG Altglienicke Berlin": 4140,
   "Deutschland|VfB Stuttgart": 231,
   "Deutschland|VfB Stuttgart II": 71623,
   "Deutschland|VfL Bochum": 71599,
   "Deutschland|VfL Osnabrück": 71600,
   "Deutschland|VfL Wolfsburg": 71583,
-  "Deutschland|Viktoria Köln": 71604,
+  "Deutschland|Viktoria Köln": 4137,
   "Deutschland|Werder Bremen": 185,
   "Deutschland|Würzburger Kickers": 71606,
   "England|AFC Bournemouth": 4071,
@@ -440,6 +468,80 @@
   "England|Wolverhampton Wanderers F.C.": 208,
   "England|Wrexham": 6069,
   "England|Wrexham A.F.C.": 6069,
+  "Europa|AC Mailand": 121,
+  "Europa|AFC Bournemouth": 4071,
+  "Europa|AS Monaco": 112,
+  "Europa|AS Rom": 125,
+  "Europa|AZ Alkmaar": 242,
+  "Europa|Ajax Amsterdam": 116,
+  "Europa|Aston Villa": 107,
+  "Europa|Atalanta Bergamo": 234,
+  "Europa|Atletico Madrid": 172,
+  "Europa|Bayer 04 Leverkusen": 128,
+  "Europa|Benfica Lissabon": 191,
+  "Europa|Borussia Dortmund": 126,
+  "Europa|Brann": 71794,
+  "Europa|Brighton & Hove Albion F.C.": 377,
+  "Europa|Celta Vigo": 195,
+  "Europa|Celtic Glasgow": 131,
+  "Europa|Como 1907": 4219,
+  "Europa|Crystal Palace FC": 382,
+  "Europa|Dinamo Zagreb": 1203,
+  "Europa|FC Arsenal": 101,
+  "Europa|FC Bayern München": 127,
+  "Europa|FC Brügge": 269,
+  "Europa|FC Getafe": 362,
+  "Europa|FC Kopenhagen": 1207,
+  "Europa|FC Liverpool": 103,
+  "Europa|FC Lugano": 4965,
+  "Europa|FC Midtjylland": 2069,
+  "Europa|FC Porto": 192,
+  "Europa|FC Red Bull Salzburg": 1586,
+  "Europa|FC Thun": 71746,
+  "Europa|FC Twente Enschede": 250,
+  "Europa|FK Jablonec": 71774,
+  "Europa|Fenerbahçe SK": 197,
+  "Europa|Feyenoord Rotterdam": 117,
+  "Europa|Galatasaray Istanbul": 130,
+  "Europa|Hajduk Split": 2525,
+  "Europa|Heart of Midlothian FC": 1221,
+  "Europa|Inter Mailand": 119,
+  "Europa|Juventus Turin": 120,
+  "Europa|KAA Gent": 1196,
+  "Europa|LASK": 2078,
+  "Europa|Lillestrøm SK": 71790,
+  "Europa|Manchester City": 173,
+  "Europa|Manchester United FC": 100,
+  "Europa|Mjällby AIF": 71849,
+  "Europa|NEC Nijmegen": 247,
+  "Europa|Olympique Lyon": 181,
+  "Europa|Olympique Marseille": 113,
+  "Europa|PSV Eindhoven": 118,
+  "Europa|Panathinaikos FC": 198,
+  "Europa|Paris St. Germain": 114,
+  "Europa|RB Leipzig": 5010,
+  "Europa|RC Lens": 182,
+  "Europa|RSC Anderlecht": 174,
+  "Europa|Real Betis": 194,
+  "Europa|Real Madrid": 109,
+  "Europa|Real Sociedad": 196,
+  "Europa|SC Freiburg": 227,
+  "Europa|SC União Torreense": 71705,
+  "Europa|SK Puntigamer Sturm Graz": 2081,
+  "Europa|SSC Napoli": 327,
+  "Europa|Slavia Prag": 5189,
+  "Europa|Sparta Prag": 175,
+  "Europa|Sporting Braga": 1974,
+  "Europa|Sporting CP": 193,
+  "Europa|Stade Rennes": 218,
+  "Europa|Sunderland AFC": 396,
+  "Europa|TSG Hoffenheim": 4126,
+  "Europa|Trabzonspor": 1945,
+  "Europa|Union Saint-Gilloise": 5220,
+  "Europa|VV Sint-Truiden": 5194,
+  "Europa|VfB Stuttgart": 231,
+  "Europa|Viking": 5249,
+  "Europa|Villarreal CF": 267,
   "Frankreich|AJ Auxerre": 180,
   "Frankreich|AS Monaco FC": 112,
   "Frankreich|AS Nancy Lorraine": 415,
@@ -811,5 +913,247 @@
   "Österreich|TSV Hartberg": 71712,
   "Österreich|WSG Tirol": 71714,
   "Österreich|Wolfsberger AC": 71713
+ },
+ "espn": {
+  "adresse": "https://site.api.espn.com/apis/site/v2/sports/soccer",
+  "ligen": [
+   {
+    "kuerzel": "eng.1",
+    "land": "England",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "eng.2",
+    "land": "England",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "eng.3",
+    "land": "England",
+    "stufe": 3
+   },
+   {
+    "kuerzel": "ger.1",
+    "land": "Deutschland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "ger.2",
+    "land": "Deutschland",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "ger.3",
+    "land": "Deutschland",
+    "stufe": 3
+   },
+   {
+    "kuerzel": "esp.1",
+    "land": "Spanien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "esp.2",
+    "land": "Spanien",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "ita.1",
+    "land": "Italien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "ita.2",
+    "land": "Italien",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "fra.1",
+    "land": "Frankreich",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "fra.2",
+    "land": "Frankreich",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "ned.1",
+    "land": "Niederlande",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "por.1",
+    "land": "Portugal",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "bel.1",
+    "land": "Belgien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "tur.1",
+    "land": "Türkei",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "sco.1",
+    "land": "Schottland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "aut.1",
+    "land": "Österreich",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "sui.1",
+    "land": "Schweiz",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "gre.1",
+    "land": "Griechenland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "den.1",
+    "land": "Dänemark",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "usa.1",
+    "land": "USA",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "bra.1",
+    "land": "Brasilien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "arg.1",
+    "land": "Argentinien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "ksa.1",
+    "land": "Saudi-Arabien",
+    "stufe": 1
+   }
+  ],
+  "kader": [
+   "eng.1",
+   "ger.1",
+   "esp.1",
+   "ita.1",
+   "fra.1"
+  ]
+ },
+ "transfermarkt": {
+  "adresse": "https://www.transfermarkt.com",
+  "ligen": [
+   {
+    "kuerzel": "GB1",
+    "land": "England",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "GB2",
+    "land": "England",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "L1",
+    "land": "Deutschland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "L2",
+    "land": "Deutschland",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "L3",
+    "land": "Deutschland",
+    "stufe": 3
+   },
+   {
+    "kuerzel": "ES1",
+    "land": "Spanien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "ES2",
+    "land": "Spanien",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "IT1",
+    "land": "Italien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "IT2",
+    "land": "Italien",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "FR1",
+    "land": "Frankreich",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "FR2",
+    "land": "Frankreich",
+    "stufe": 2
+   },
+   {
+    "kuerzel": "NL1",
+    "land": "Niederlande",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "PO1",
+    "land": "Portugal",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "BE1",
+    "land": "Belgien",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "TR1",
+    "land": "Türkei",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "SC1",
+    "land": "Schottland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "A1",
+    "land": "Österreich",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "C1",
+    "land": "Schweiz",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "GR1",
+    "land": "Griechenland",
+    "stufe": 1
+   },
+   {
+    "kuerzel": "DK1",
+    "land": "Dänemark",
+    "stufe": 1
+   }
+  ]
  }
 }
