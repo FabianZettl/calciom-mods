@@ -1,0 +1,3 @@
+Source: fminside.net player pages (Football Manager 27 database), exported by the FCFL Stats Converter's list (fminside-spieler-aktuell.csv, 24 Nov 2026).
+Columns kept: UID, names, nationality, club, positions, ability, potential, age, date of birth, height, foot, weak foot and the FM attributes the conversion uses.
+Football Manager is a trademark of Sports Interactive / SEGA. The ratings belong to their owners; this pack is for private use only.

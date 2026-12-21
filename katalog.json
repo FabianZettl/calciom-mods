@@ -628,7 +628,7 @@
    "beschreibung_de": "Schaltet den Live-Start frei: eine neue Karriere beginnt am heutigen Tag der echten Saison, mit echten Tabellen, Ergebnissen und Torschützen. Liest beim Start OpenLigaDB (ODbL); passt zum Paket echte-saison-live.",
    "hinweis": "Needs an internet connection at the career start. Results come from OpenLigaDB (Open Database License) and, with the pack echte-saison-live, from Wikipedia.",
    "hinweis_de": "Braucht beim Karrierestart eine Internetverbindung. Ergebnisse kommen von OpenLigaDB (Open Database License) und mit dem Paket echte-saison-live aus Wikipedia.",
-   "groesse": 30188,
+   "groesse": 31047,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
@@ -637,8 +637,8 @@
     },
     {
      "pfad": "live/quellen.json",
-     "groesse": 28979,
-     "sha256": "ff3cc791b0ff94a7e2cece1659f179aeb55da8a8dee02ce8a1bb92e534ab4f9b"
+     "groesse": 29838,
+     "sha256": "abe3e0e0b4c1fb9cf897557ba17a5e0969b5b64e7d383836cc80f20d29da31fe"
     }
    ]
   },
@@ -667,6 +667,39 @@
      "pfad": "spielplan.json",
      "groesse": 57908,
      "sha256": "2abbb567dfd937b40d676edcc9296e39296cc7183f823b87c9ceeabdb9e5cad0"
+    }
+   ]
+  },
+  {
+   "id": "spielerwerte-fminside",
+   "name": "Player values (FMInside)",
+   "name_de": "Spielerwerte (FMInside)",
+   "art": "spieler",
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Private use only. Football Manager ratings as published on fminside.net (state 24 Nov 2026), only the columns CalcioM needs; ratings belong to their owners. No game files.",
+   "lizenz_de": "Nur zum privaten Gebrauch. Football-Manager-Werte, wie sie fminside.net veröffentlicht (Stand 24.11.2026), nur die Spalten, die CalcioM braucht; die Werte gehören ihren Inhabern. Keine Spieldateien.",
+   "calciom": ">=1.8.1",
+   "beschreibung": "Ratings of about 61,000 players. A live start gives players of the real squads that your world lacks their values from here first, put on the scale of your database; without this pack SoFIFA, else an estimate.",
+   "beschreibung_de": "Werte von rund 61.000 Spielern. Ein Live-Start gibt Spielern der echten Kader, die deine Welt nicht hat, ihre Werte zuerst von hier, auf die Skala deiner Datenbank gebracht; ohne dieses Paket SoFIFA, sonst eine Schätzung.",
+   "hinweis": "Read only when a live start creates new players. The player profile shows where a player's values come from.",
+   "hinweis_de": "Wird nur gelesen, wenn ein Live-Start neue Spieler anlegt. Im Spielerprofil steht, woher die Werte eines Spielers kommen.",
+   "groesse": 12607310,
+   "dateien": [
+    {
+     "pfad": "QUELLEN.txt",
+     "groesse": 451,
+     "sha256": "13bd9a85e57248ada241de4f8bfcab5220dd5c59a7395baa220cdef0c0b4ac65"
+    },
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 1310,
+     "sha256": "9ea763d407f163930dd357fddec6d34d61613ffee5873f5309df4fe52619dbe8"
+    },
+    {
+     "pfad": "werte/fminside.csv",
+     "groesse": 12605549,
+     "sha256": "ffd67d6abab1ac24b5a0382b02a73439aa2cce5586199bbce44fdce675fdddfc"
     }
    ]
   },

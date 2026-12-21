@@ -4,7 +4,7 @@ Refuses programs and game files (only data may be in a pack). Run: python3 -I to
 import hashlib, json, pathlib, sys, tomllib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ERLAUBT = {".toml", ".json", ".png", ".dds", ".ogg", ".txt"}
+ERLAUBT = {".toml", ".json", ".png", ".dds", ".ogg", ".txt", ".csv"}
 GRENZE = 50 * 1024 * 1024  # per pack
 fehler, pakete = [], []
 for ordner in sorted(p for p in (ROOT / "pakete").iterdir() if p.is_dir()):
