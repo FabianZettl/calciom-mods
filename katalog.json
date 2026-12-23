@@ -119,7 +119,7 @@
    "beschreibung_de": "Die laufende Saison 2026/27 von 16 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz, Schottland) für den Live-Start, mit der ganzen Tabelle, wo einzelne Ergebnisse fehlen; dazu die Spiele von OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), damit ein Live-Start ohne Internet die Tabellen hat.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 1328971,
+   "groesse": 1342856,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -133,8 +133,8 @@
     },
     {
      "pfad": "live/ergebnisse.json",
-     "groesse": 236215,
-     "sha256": "d9dbf628ef602628fcd104402086826eb47198d7538368af41466f90a13a5606"
+     "groesse": 250100,
+     "sha256": "2e17892c85aab2bfb262b2bcc4026405696ddfe998a680a0480fa6f2d964ec49"
     },
     {
      "pfad": "live/openligadb.json",

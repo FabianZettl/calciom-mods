@@ -309,17 +309,22 @@ def saisonstand_bauen():
     plan = json.loads(PLAN.read_text()) if PLAN.exists() else {"ligen": []}
     def nr(name, land, stufe): return zu.get(f"{land}|{name}") or finden(name, land, stufe)
     ligen, tabellen, offen = [], [], []
+    weltname = {v[0]: v[1] for v in vereine}
     for land, stufe, art in WIKI:
         text = artikel_text(art % jahr)
         namen = namen_der_tabelle(text)
+        code = {c: nr(a, land, stufe) or nr(z, land, stufe) for c, (z, a) in namen.items()}
+        offen += [f"{land} {stufe}: {namen[c][1]}" for c, n in code.items() if n is None]
+        wiki = {z: weltname[n] for c, (_, z) in namen.items() if (n := code[c]) in weltname}
+        # the world's own names: also CalcioM 2.0, which does not know every spelling of Wikipedia, finds these clubs
+        for c, n in code.items():
+            if n in weltname and list(code.values()).count(n) == 1: namen[c] = (namen[c][0], weltname[n])
         abzug = [[namen[c][1], int(v)] for c, v in re.findall(r"\|\s*adjust_points_([^\W_]+)\s*=\s*(-?\d+)", text) if c in namen and int(v) != 0]
         # a list of its own: older versions of CalcioM don't know it and read the rest as before
         if tab := tabelle(text, namen):
             tabellen.append({"land": land, "stufe": stufe, "artikel": art % jahr, "vereine": tab, "abzug": abzug})
             print(f"{art % jahr}: Tabelle, {sum(z[1] for z in tab) // 2} Spiele")
         if "match_" not in text: offen.append(f"{art % jahr}: keine Ergebnisse"); continue
-        code = {c: nr(a, land, stufe) or nr(z, land, stufe) for c, (z, a) in namen.items()}
-        offen += [f"{land} {stufe}: {namen[c][1]}" for c, n in code.items() if n is None]
         tage = {(h, a): tag for l in plan["ligen"] if l["land"] == land and l["stufe"] == stufe for tag, _, h, a in l["spiele"]}
         spiele = []
         for h, a, inhalt in re.findall(r"\|\s*match_([^\W_]+)_([^\W_]+)\s*=([^\n]*)", text):
@@ -328,7 +333,7 @@ def saisonstand_bauen():
             if not m or h not in namen or a not in namen: continue
             # clubs by name: the world CalcioM loads decides who they are (its numbers differ from the built-in world's)
             spiele.append([namen[h][1], namen[a][1], int(m.group(1)), int(m.group(2)), tage.get((code[h], code[a]))])
-        def liste(titel): return [[v, n, z] for n, v, z in rangliste(text, titel)]
+        def liste(titel): return [[wiki.get(v, v), n, z] for n, v, z in rangliste(text, titel)]
         ligen.append({"land": land, "stufe": stufe, "artikel": art % jahr, "stand": stand_von(text), "spiele": spiele, "abzug": abzug,
                       "torjaeger": liste("Top (?:goal)?scorers"), "vorlagen": liste("Top assists")})
         print(f"{art % jahr}: {len(spiele)} Spiele, {len(ligen[-1]['torjaeger'])} Torschützen, {len(ligen[-1]['vorlagen'])} Vorlagengeber, Stand {ligen[-1]['stand']}")
