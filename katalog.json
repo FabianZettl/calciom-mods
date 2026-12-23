@@ -110,7 +110,7 @@
    "art": "live",
    "gruppe": "live",
    "pflicht": true,
-   "version": "1.2.1",
+   "version": "1.2.2",
    "autor": "Fabian Zettl",
    "lizenz": "CC BY-SA 4.0 (live/ergebnisse.json: results, deductions and top scorers from the English Wikipedia season articles, contributors of Wikipedia) and ODbL 1.0 (live/openligadb.json: matches of OpenLigaDB, openligadb.de contributors). Rebuilt daily.",
    "lizenz_de": "CC BY-SA 4.0 (live/ergebnisse.json: Ergebnisse, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia, Wikipedia-Autoren) und ODbL 1.0 (live/openligadb.json: Spiele von OpenLigaDB, Mitwirkende von openligadb.de). Täglich neu gebaut.",
@@ -119,7 +119,7 @@
    "beschreibung_de": "Die laufende Saison 2026/27 von 15 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz) für den Live-Start; dazu die Spiele von OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), damit ein Live-Start ohne Internet die Tabellen hat.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 1314577,
+   "groesse": 1317813,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -129,12 +129,12 @@
     {
      "pfad": "calciom-paket.toml",
      "groesse": 2054,
-     "sha256": "16b85cbec333cbad8e63664a18045f685b822aec4a52eac77351599b36232718"
+     "sha256": "6a20967ca14c71737cf5a45948a92b673f7bfc73ae855cf8613e0f51e6530ef6"
     },
     {
      "pfad": "live/ergebnisse.json",
-     "groesse": 221981,
-     "sha256": "83b18bc42bb1f3f4700c995469f0a1d40c4b6b901d2143de8b587dd90f11a5b6"
+     "groesse": 225217,
+     "sha256": "e177c15a46929ebf3617dd4828653d8c659310cedfbe68381845268697fb2376"
     },
     {
      "pfad": "live/openligadb.json",
