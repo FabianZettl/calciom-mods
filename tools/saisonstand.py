@@ -7,7 +7,7 @@
 --quellen: where the live start reads (addresses only, no data) and the lists that turn a source's club name into the
 FL27 club number of CalcioM's world, matched against the world's clubs of the same country and tier; a name that is not
 unambiguous is left out and printed.
-Default: results, deductions, top scorers and assists of the Wikipedia leagues (CC BY-SA 4.0) with the world's club
+Default: results, tables, deductions, top scorers and assists of the Wikipedia leagues (CC BY-SA 4.0) with the world's club
 numbers; the day of a result comes from the realistic fixture list where it has the pairing (else none). Run daily by
 .github/workflows/saisonstand.yml. Players are kept by name only: CalcioM matches them to its squads (club + surname +
 initial) and leaves out who is not unambiguous."""
@@ -141,7 +141,10 @@ def artikel_text(titel):
 
 def namen_der_tabelle(text):
     """code -> (link target, shown name) of a Sports table."""
-    return {c: (z.strip(), (a or z).strip()) for c, z, a in re.findall(r"\|\s*name_([A-Za-z0-9]+)\s*=\s*\[\[([^|\]]+)(?:\|([^\]]+))?\]\]", text)}
+    return {c: (z.strip(), (a or z).strip()) for c, z, a in re.findall(r"\|\s*name_([^\W_]+)\s*=\s*(?:\{\{nowrap\|)?\[\[([^|\]]+)(?:\|([^\]]+))?\]\]", text)}
+
+# club codes with letters beyond A-Z count too (BEŞ, KÖL, ZÜR: their matches were left out)
+assert namen_der_tabelle("| name_BEŞ = [[Beşiktaş J.K.|Beşiktaş]]\n|name_STE={{nowrap|[[AS Saint-Étienne|Saint-Étienne]]}}") == {"BEŞ": ("Beşiktaş J.K.", "Beşiktaş"), "STE": ("AS Saint-Étienne", "Saint-Étienne")}
 
 jahr = f"{SAISON}–{(SAISON + 1) % 100:02d}"
 
@@ -289,28 +292,48 @@ def schmal(s):
 assert schmal({"team1": {"teamName": "A", "teamIconUrl": "x"}, "goals": None, "matchIsFinished": True}) == {"matchDateTime": None, "matchIsFinished": True,
     "team1": {"teamName": "A", "teamId": None}, "team2": {"teamName": None, "teamId": None}, "group": {"groupName": None, "groupOrderID": None}, "matchResults": [], "goals": []}
 
+def tabelle(text, namen):
+    """[club, played, won, drawn, lost, goals, against, points] per club of a Sports table that holds the figures itself,
+    points without deductions (those are in `abzug`); [] when a club lacks a figure or wins and losses don't match."""
+    z = {}
+    for feld, c, v in re.findall(r"\|\s*(win|draw|loss|gf|ga)_([^\W_]+)\s*=\s*(\d+)", text): z.setdefault(c, {}).setdefault(feld, int(v))
+    if not z or set(z) != set(namen) or any(len(x) != 5 for x in z.values()): return []
+    if sum(x["win"] - x["loss"] for x in z.values()) or sum(x["draw"] for x in z.values()) % 2: return []
+    return [[namen[c][1], x["win"] + x["draw"] + x["loss"], x["win"], x["draw"], x["loss"], x["gf"], x["ga"], 3 * x["win"] + x["draw"]] for c, x in z.items()]
+assert tabelle("|win_A=2|draw_A=1|loss_A=0|gf_A=5|ga_A=1\n|win_Ö=0|draw_Ö=1|loss_Ö=2|gf_Ö=1|ga_Ö=5\n|adjust_points_A=-3", {"A": ("a", "a"), "Ö": ("ö", "ö")}) == [["a", 3, 2, 1, 0, 5, 1, 7], ["ö", 3, 0, 1, 2, 1, 5, 1]]
+assert tabelle("|win_A=2|draw_A=1|loss_A=0|gf_A=5|ga_A=1", {"A": ("a", "a"), "B": ("b", "b")}) == []
+
 def saisonstand_bauen():
     q = json.loads(ZIEL.read_text())
     zu = q["vereine"]
     plan = json.loads(PLAN.read_text()) if PLAN.exists() else {"ligen": []}
     def nr(name, land, stufe): return zu.get(f"{land}|{name}") or finden(name, land, stufe)
-    ligen, offen = [], []
+    ligen, tabellen, offen = [], [], []
+    weltname = {v[0]: v[1] for v in vereine}
     for land, stufe, art in WIKI:
         text = artikel_text(art % jahr)
-        if "match_" not in text: offen.append(f"{art % jahr}: keine Ergebnisse"); continue
         namen = namen_der_tabelle(text)
         code = {c: nr(a, land, stufe) or nr(z, land, stufe) for c, (z, a) in namen.items()}
         offen += [f"{land} {stufe}: {namen[c][1]}" for c, n in code.items() if n is None]
+        wiki = {z: weltname[n] for c, (_, z) in namen.items() if (n := code[c]) in weltname}
+        # the world's own names: also CalcioM 2.0, which does not know every spelling of Wikipedia, finds these clubs
+        for c, n in code.items():
+            if n in weltname and list(code.values()).count(n) == 1: namen[c] = (namen[c][0], weltname[n])
+        abzug = [[namen[c][1], int(v)] for c, v in re.findall(r"\|\s*adjust_points_([^\W_]+)\s*=\s*(-?\d+)", text) if c in namen and int(v) != 0]
+        # a list of its own: older versions of CalcioM don't know it and read the rest as before
+        if tab := tabelle(text, namen):
+            tabellen.append({"land": land, "stufe": stufe, "artikel": art % jahr, "vereine": tab, "abzug": abzug})
+            print(f"{art % jahr}: Tabelle, {sum(z[1] for z in tab) // 2} Spiele")
+        if "match_" not in text: offen.append(f"{art % jahr}: keine Ergebnisse"); continue
         tage = {(h, a): tag for l in plan["ligen"] if l["land"] == land and l["stufe"] == stufe for tag, _, h, a in l["spiele"]}
         spiele = []
-        for h, a, inhalt in re.findall(r"\|\s*match_([A-Za-z0-9]+)_([A-Za-z0-9]+)\s*=([^\n]*)", text):
+        for h, a, inhalt in re.findall(r"\|\s*match_([^\W_]+)_([^\W_]+)\s*=([^\n]*)", text):
             inhalt = inhalt.split("| match_")[0]
             m = re.search(r"(\d+)\s*[–-]\s*(\d+)", ohne_markup(inhalt))
             if not m or h not in namen or a not in namen: continue
             # clubs by name: the world CalcioM loads decides who they are (its numbers differ from the built-in world's)
             spiele.append([namen[h][1], namen[a][1], int(m.group(1)), int(m.group(2)), tage.get((code[h], code[a]))])
-        abzug = [[namen[c][1], int(v)] for c, v in re.findall(r"\|\s*adjust_points_([A-Za-z0-9]+)\s*=\s*(-?\d+)", text) if c in namen and int(v) != 0]
-        def liste(titel): return [[v, n, z] for n, v, z in rangliste(text, titel)]
+        def liste(titel): return [[wiki.get(v, v), n, z] for n, v, z in rangliste(text, titel)]
         ligen.append({"land": land, "stufe": stufe, "artikel": art % jahr, "stand": stand_von(text), "spiele": spiele, "abzug": abzug,
                       "torjaeger": liste("Top (?:goal)?scorers"), "vorlagen": liste("Top assists")})
         print(f"{art % jahr}: {len(spiele)} Spiele, {len(ligen[-1]['torjaeger'])} Torschützen, {len(ligen[-1]['vorlagen'])} Vorlagengeber, Stand {ligen[-1]['stand']}")
@@ -330,7 +353,7 @@ def saisonstand_bauen():
     (PAKET.parent / "openligadb.json").write_text(json.dumps(oldb, ensure_ascii=False, separators=(",", ":")) + "\n")
     stand = max((l["stand"] for l in ligen if l["stand"]), default=None)
     PAKET.parent.mkdir(parents=True, exist_ok=True)
-    PAKET.write_text(json.dumps({"saison": SAISON, "stand": stand, "quelle": "Wikipedia, CC BY-SA 4.0", "ligen": ligen, "pokale": pokale}, ensure_ascii=False) + "\n")
+    PAKET.write_text(json.dumps({"saison": SAISON, "stand": stand, "quelle": "Wikipedia, CC BY-SA 4.0", "ligen": ligen, "tabellen": tabellen, "pokale": pokale}, ensure_ascii=False) + "\n")
     for o in offen: print("  offen:", o)
 
 if __name__ == "__main__":
