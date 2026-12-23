@@ -141,7 +141,10 @@ def artikel_text(titel):
 
 def namen_der_tabelle(text):
     """code -> (link target, shown name) of a Sports table."""
-    return {c: (z.strip(), (a or z).strip()) for c, z, a in re.findall(r"\|\s*name_([A-Za-z0-9]+)\s*=\s*\[\[([^|\]]+)(?:\|([^\]]+))?\]\]", text)}
+    return {c: (z.strip(), (a or z).strip()) for c, z, a in re.findall(r"\|\s*name_([^\W_]+)\s*=\s*(?:\{\{nowrap\|)?\[\[([^|\]]+)(?:\|([^\]]+))?\]\]", text)}
+
+# club codes with letters beyond A-Z count too (BEŞ, KÖL, ZÜR: their matches were left out)
+assert namen_der_tabelle("| name_BEŞ = [[Beşiktaş J.K.|Beşiktaş]]\n|name_STE={{nowrap|[[AS Saint-Étienne|Saint-Étienne]]}}") == {"BEŞ": ("Beşiktaş J.K.", "Beşiktaş"), "STE": ("AS Saint-Étienne", "Saint-Étienne")}
 
 jahr = f"{SAISON}–{(SAISON + 1) % 100:02d}"
 
@@ -303,13 +306,13 @@ def saisonstand_bauen():
         offen += [f"{land} {stufe}: {namen[c][1]}" for c, n in code.items() if n is None]
         tage = {(h, a): tag for l in plan["ligen"] if l["land"] == land and l["stufe"] == stufe for tag, _, h, a in l["spiele"]}
         spiele = []
-        for h, a, inhalt in re.findall(r"\|\s*match_([A-Za-z0-9]+)_([A-Za-z0-9]+)\s*=([^\n]*)", text):
+        for h, a, inhalt in re.findall(r"\|\s*match_([^\W_]+)_([^\W_]+)\s*=([^\n]*)", text):
             inhalt = inhalt.split("| match_")[0]
             m = re.search(r"(\d+)\s*[–-]\s*(\d+)", ohne_markup(inhalt))
             if not m or h not in namen or a not in namen: continue
             # clubs by name: the world CalcioM loads decides who they are (its numbers differ from the built-in world's)
             spiele.append([namen[h][1], namen[a][1], int(m.group(1)), int(m.group(2)), tage.get((code[h], code[a]))])
-        abzug = [[namen[c][1], int(v)] for c, v in re.findall(r"\|\s*adjust_points_([A-Za-z0-9]+)\s*=\s*(-?\d+)", text) if c in namen and int(v) != 0]
+        abzug = [[namen[c][1], int(v)] for c, v in re.findall(r"\|\s*adjust_points_([^\W_]+)\s*=\s*(-?\d+)", text) if c in namen and int(v) != 0]
         def liste(titel): return [[v, n, z] for n, v, z in rangliste(text, titel)]
         ligen.append({"land": land, "stufe": stufe, "artikel": art % jahr, "stand": stand_von(text), "spiele": spiele, "abzug": abzug,
                       "torjaeger": liste("Top (?:goal)?scorers"), "vorlagen": liste("Top assists")})
