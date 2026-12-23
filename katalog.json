@@ -8,7 +8,9 @@
    "name": "Real career paths",
    "name_de": "Echte Laufbahnen",
    "art": "spieler",
-   "version": "1.0.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "CC BY-SA 4.0 (numbers from the English Wikipedia, sources in QUELLEN.txt), CC0 (Wikidata). No game files.",
    "lizenz_de": "CC BY-SA 4.0 (Zahlen aus der englischen Wikipedia, Quellen in QUELLEN.txt), CC0 (Wikidata). Keine Spieldateien.",
@@ -17,7 +19,7 @@
    "beschreibung_de": "Echte Vereinsstationen mit Spielen und Toren bis einschließlich Saison 2025/26, Leihen markiert, für die Spieler der FL27-Welt.",
    "hinweis": "Works from the CalcioM version after 1.1.1 on; older versions skip it. Contains names of real people and clubs. Numbers from the English Wikipedia, as of December 2026; not every player has an article. Names and trademarks belong to their owners.",
    "hinweis_de": "Wirkt ab der nächsten CalcioM-Version nach 1.1.1, ältere Versionen übergehen es. Enthält Namen echter Personen und Vereine. Zahlen aus der englischen Wikipedia, Stand Dezember 2026; nicht jeder Spieler hat einen Artikel. Namen und Marken gehören ihren Inhabern.",
-   "groesse": 6234736,
+   "groesse": 6234768,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -26,8 +28,8 @@
     },
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1249,
-     "sha256": "01406ca53d06536a5f88cd3a9e4c23c2d4c1e5ad9c44537196a3864208e109bd"
+     "groesse": 1281,
+     "sha256": "06f0b7ebb7d854779e7c5841e93c0744435845598ff9fd1df7f599e3cc207907"
     },
     {
      "pfad": "realdaten/laufbahnen.json",
@@ -41,7 +43,9 @@
    "name": "Real partner and reserve clubs",
    "name_de": "Echte Partner- und Zweitvereine",
    "art": "vereine",
-   "version": "1.1.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.1.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (Wikipedia, club websites), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, Vereinsseiten), keine Spieldateien.",
@@ -50,12 +54,12 @@
    "beschreibung_de": "Echte Kooperationen und zweite Mannschaften der Vereine.",
    "hinweis": "Names and trademarks belong to their owners.",
    "hinweis_de": "Namen und Marken gehören ihren Inhabern.",
-   "groesse": 3783,
+   "groesse": 3815,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 664,
-     "sha256": "f631c574736625324275d0c3f634c9944321d3bfa405e9d2d8ac6578e67f26b3"
+     "groesse": 696,
+     "sha256": "de104e65fb711faf030cd9550714fa2fc9eef8cc79b660393b4c77459cbe7fd1"
     },
     {
      "pfad": "kooperationen.json",
@@ -74,7 +78,9 @@
    "name": "Real press",
    "name_de": "Echte Presse",
    "art": "presse",
-   "version": "1.0.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (media company websites, own research), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Webseiten der Medienhäuser, eigene Recherche), keine Spieldateien.",
@@ -83,12 +89,12 @@
    "beschreibung_de": "Echte Zeitungen, Sender, Podcasts und Journalisten statt der erfundenen.",
    "hinweis": "Contains names of real people. CalcioM only gives them neutral lines; rumours get an invented source. Names and trademarks belong to their owners.",
    "hinweis_de": "Enthält Namen echter Personen. CalcioM legt ihnen nur neutrale Texte in den Mund, Gerüchte bekommen eine erfundene Quelle. Namen und Marken gehören ihren Inhabern.",
-   "groesse": 59931,
+   "groesse": 59963,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 937,
-     "sha256": "d99c78aa1cab10f0e4a4c43d40e6b9290d59cac09edc5f57778e4aa22755554f"
+     "groesse": 969,
+     "sha256": "07b8d1872c5c786f3d85271e4ee0ed3087cb95d0cad2ec96aa5e095d88655a15"
     },
     {
      "pfad": "medienpool.json",
@@ -102,7 +108,9 @@
    "name": "Real season, live",
    "name_de": "Echte Saison live",
    "art": "live",
-   "version": "1.2.0",
+   "gruppe": "live",
+   "pflicht": true,
+   "version": "1.2.1",
    "autor": "Fabian Zettl",
    "lizenz": "CC BY-SA 4.0 (live/ergebnisse.json: results, deductions and top scorers from the English Wikipedia season articles, contributors of Wikipedia) and ODbL 1.0 (live/openligadb.json: matches of OpenLigaDB, openligadb.de contributors). Rebuilt daily.",
    "lizenz_de": "CC BY-SA 4.0 (live/ergebnisse.json: Ergebnisse, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia, Wikipedia-Autoren) und ODbL 1.0 (live/openligadb.json: Spiele von OpenLigaDB, Mitwirkende von openligadb.de). Täglich neu gebaut.",
@@ -111,7 +119,7 @@
    "beschreibung_de": "Die laufende Saison 2026/27 von 15 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz) für den Live-Start; dazu die Spiele von OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), damit ein Live-Start ohne Internet die Tabellen hat.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 1314546,
+   "groesse": 1314577,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -120,8 +128,8 @@
     },
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 2023,
-     "sha256": "f189a050637be6bee3c23aacfadb08a5b02d7eaa83c0d9d5db6acf9127a9a486"
+     "groesse": 2054,
+     "sha256": "16b85cbec333cbad8e63664a18045f685b822aec4a52eac77351599b36232718"
     },
     {
      "pfad": "live/ergebnisse.json",
@@ -140,7 +148,9 @@
    "name": "Real sponsors",
    "name_de": "Echte Sponsoren",
    "art": "vereine",
-   "version": "1.0.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Company names from public knowledge, no logos, no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Firmennamen aus öffentlichem Wissen, keine Logos, keine Spieldateien.",
@@ -149,12 +159,12 @@
    "beschreibung_de": "Echte Sponsoren je Land und Liga (England, Deutschland, Spanien, Italien, Frankreich, Niederlande, Portugal, Schottland, Türkei, Belgien) statt der erfundenen Marken; Budgets sind Schätzungen.",
    "hinweis": "Company names are trademarks of their owners. Betting companies are left out on purpose. The budgets are rough estimates, not published figures.",
    "hinweis_de": "Firmennamen sind Marken ihrer Inhaber. Wettanbieter sind bewusst nicht dabei. Die Budgets sind grobe Schätzungen, keine veröffentlichten Zahlen.",
-   "groesse": 38758,
+   "groesse": 38790,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1094,
-     "sha256": "6721c268508e20a2f6d2104a58e5486667e5bf7f5e3dfa43dbf767f96532b672"
+     "groesse": 1126,
+     "sha256": "9a19f74aba37dfd4f019a58a4da45c944fdf96a6ef93d8691184e245aea96efe"
     },
     {
      "pfad": "regeln/sponsoren.toml",
@@ -168,7 +178,9 @@
    "name": "Real managers",
    "name_de": "Echte Trainer",
    "art": "trainer",
-   "version": "1.1.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.1.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (Wikipedia, own research), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia, eigene Recherche), keine Spieldateien.",
@@ -177,12 +189,12 @@
    "beschreibung_de": "Echte Vereins- und Nationaltrainer mit Werdegang.",
    "hinweis": "Contains names of real people. Names belong to their owners.",
    "hinweis_de": "Enthält Namen echter Personen. Namen gehören ihren Inhabern.",
-   "groesse": 279003,
+   "groesse": 279035,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 677,
-     "sha256": "6fb9ffd50f609d0e0e8f18da15845771e9ba7ca821cf1292014857d03852c2ee"
+     "groesse": 709,
+     "sha256": "bc88c27dd207f572eb5ed5fcaa6773e876fbc3460d42ce842327ff4129352c18"
     },
     {
      "pfad": "regeln/nationaltrainer.toml",
@@ -206,7 +218,9 @@
    "name": "Real club boards and stadiums",
    "name_de": "Echte Vereinsführungen und Stadien",
    "art": "vereine",
-   "version": "1.1.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.1.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (Wikipedia), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
@@ -215,12 +229,12 @@
    "beschreibung_de": "Präsidenten, Vorstände, Sportdirektoren, Stadion- und Trainingsgeländenamen der Vereine.",
    "hinweis": "Contains names of real people and places, as of the Wikipedia pages on 1 Dec 2026 (older entries 23 Nov 2026). Names and trademarks belong to their owners.",
    "hinweis_de": "Enthält Namen echter Personen und Orte, Stand der Wikipedia-Seiten vom 1.12.2026 (ältere Einträge 23.11.2026). Namen und Marken gehören ihren Inhabern.",
-   "groesse": 609519,
+   "groesse": 609551,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 945,
-     "sha256": "1c8a6ec8425ab612588112869e4c1904ec251984f986f9d926ff6232e7591a4e"
+     "groesse": 977,
+     "sha256": "d991c05994d7a3034337adbd1665810754d51ee113e31c7148eb27c61632fb16"
     },
     {
      "pfad": "vereinsfuehrung.toml",
@@ -234,7 +248,9 @@
    "name": "Real club history, derbies and careers",
    "name_de": "Echte Vereinsgeschichte, Derbys und Laufbahnen",
    "art": "vereine",
-   "version": "1.0.1",
+   "gruppe": "clubs",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources, no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen, keine Spieldateien.",
@@ -243,12 +259,12 @@
    "beschreibung_de": "Gründung, Titel, Legenden, Rekorde und Derbys von 145 Vereinen und Laufbahnen von 305 Spielern. War bis 0.9 Teil des Programms.",
    "hinweis": "Works from CalcioM 1.0 on. Contains names of real people. Names and trademarks belong to their owners.",
    "hinweis_de": "Wirkt ab CalcioM 1.0. Enthält Namen echter Personen. Namen und Marken gehören ihren Inhabern.",
-   "groesse": 169930,
+   "groesse": 169962,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 906,
-     "sha256": "218c58c0694489861aa6da98290380c02a907d9497d85b836609a400ada361f0"
+     "groesse": 938,
+     "sha256": "b01a7a25f2dea530f0892463be24692cb42a0439fb07110d81900b61c0f1d8d3"
     },
     {
      "pfad": "realdaten/spieler.json",
@@ -267,7 +283,9 @@
    "name": "Real rankings and groups 26/27",
    "name_de": "Echte Ranglisten und Gruppen 26/27",
    "art": "ranglisten",
-   "version": "1.0.1",
+   "gruppe": "competitions",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (kassiesa.net after UEFA, Wikipedia, FIFA, footballdatabase.com), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (kassiesa.net nach UEFA, Wikipedia, FIFA, footballdatabase.com), keine Spieldateien.",
@@ -276,12 +294,12 @@
    "beschreibung_de": "UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub-Weltrangliste, FIFA-Weltrangliste, die echten Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27.",
    "hinweis": "Fully effective from CalcioM 1.0 on. Groups, participants and FIFA points apply to new careers, the UEFA coefficients to running ones too. The club world ranking (as of 1 Dec 2026) is a provider's, not an official one. Names belong to their owners.",
    "hinweis_de": "Voll wirksam ab CalcioM 1.0. Gruppen, Teilnehmer und FIFA-Punkte gelten für neue Karrieren, die UEFA-Wertungen auch für laufende. Die Klub-Weltrangliste (Stand 1.12.2026) ist die eines Anbieters, keine amtliche. Namen gehören ihren Inhabern.",
-   "groesse": 45353,
+   "groesse": 45392,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1391,
-     "sha256": "a343b96ce628e6df398da02e5ad54a83457e3d5da0a3e799aebd4cdb9d632099"
+     "groesse": 1430,
+     "sha256": "9bbf7f9a9bab701a56b5e5c9a3df4230246bb64fca11d60e1d49e5365b3363a8"
     },
     {
      "pfad": "regeln/nationalwettbewerbe.toml",
@@ -300,7 +318,9 @@
    "name": "Real league and cup names",
    "name_de": "Echte Liga- und Pokalnamen",
    "art": "vereine",
-   "version": "1.2.1",
+   "gruppe": "competitions",
+   "pflicht": true,
+   "version": "1.2.2",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (Wikipedia), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
@@ -309,12 +329,12 @@
    "beschreibung_de": "Die echten Namen der Ligen, Pokale und Wettbewerbe 2026/27 mit Sponsor.",
    "hinweis": "Competition names are often trademarks of the associations. They belong to their owners.",
    "hinweis_de": "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern.",
-   "groesse": 10791,
+   "groesse": 10830,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 762,
-     "sha256": "0c8365c6a73f92e2bd3893bfb3c46b89f2226c5a4f4ff4aea823d9b223de7e59"
+     "groesse": 801,
+     "sha256": "4c15aefd5dba8ba24e263f04bfcaf4f059421f2cb5c7026aadf6ea051a64a721"
     },
     {
      "pfad": "regeln/pokalnamen.toml",
@@ -333,7 +353,9 @@
    "name": "Kit Studio: brand logos",
    "name_de": "Kit Studio: Markenlogos",
    "art": "kits",
-   "version": "1.0.1",
+   "gruppe": "stadiums",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "dcMario83",
    "lizenz": "Private use only. Reference logos of kit brands for brand detection in the Kit Studio, no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Referenzlogos von Ausrüstermarken für die Markenerkennung im Kit Studio, keine Spieldateien.",
@@ -342,12 +364,12 @@
    "beschreibung_de": "Referenzlogos von Ausrüstermarken für die Markenerkennung und echte Sponsorenlogos für die Sponsorenliste im Kit Studio. Quellen und Lizenzen in kit/marken/quellen.txt.",
    "hinweis": "Names and trademarks belong to their owners.",
    "hinweis_de": "Namen und Marken gehören ihren Inhabern.",
-   "groesse": 915755,
+   "groesse": 915790,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 904,
-     "sha256": "0ac59608e90b06e699205f2170a36677ddb5d36cf6f26bd60fe1a0cf0ed89305"
+     "groesse": 939,
+     "sha256": "fa70f1913661340a3568cb7ba29e1155ba8a16897abd77f8a68cb2de2bd1d861"
     },
     {
      "pfad": "kit/marken/adidas.png",
@@ -596,7 +618,9 @@
    "name": "League formats for the Gigapack world",
    "name_de": "Ligamodi für die Gigapack-Welt",
    "art": "regeln",
-   "version": "1.0.0",
+   "gruppe": "competitions",
+   "pflicht": true,
+   "version": "1.0.1",
    "autor": "Fabian Zettl",
    "lizenz": "CC0. Only numbers about league formats (rounds, splits), no game files.",
    "lizenz_de": "CC0. Nur Zahlen zu Ligamodi (Runden, Teilungen), keine Spieldateien.",
@@ -605,12 +629,12 @@
    "beschreibung_de": "Modi für acht Ligen der Gigapack-Welt: eine einfache Runde statt bis zu 62 Spielen in fünf sehr großen Ligen (z. B. Brasileirão Série C, Saudi Second Division), drei Runden in Jordanien und der Mongolei, eine Teilung in Rumäniens Liga 2.",
    "hinweis": "Works from the next CalcioM version after 1.3.0 on; older versions ignore it. Only for leagues of the Gigapack world, found by their name. Running careers get the new formats from their next season. The formats follow the Gigapack's own data and are approximations, not checked against the leagues' official rules.",
    "hinweis_de": "Wirkt erst ab der nächsten CalcioM-Version nach 1.3.0, ältere ignorieren es. Nur für Ligen der Gigapack-Welt, erkannt am Namen. Laufende Karrieren bekommen die neuen Modi ab der nächsten Saison. Die Modi folgen den Daten des Gigapacks und sind Näherungen, nicht an den amtlichen Regeln geprüft.",
-   "groesse": 4446,
+   "groesse": 4485,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1526,
-     "sha256": "1b7f5c0da629689ce9dfee3a42509de5f645803810c83034877b404056c381cf"
+     "groesse": 1565,
+     "sha256": "37854e17c20070113f76f6eff40d54420e5c6a815cc9020118e17b924222ead6"
     },
     {
      "pfad": "regeln/ligaregeln_welt.toml",
@@ -624,7 +648,9 @@
    "name": "Live sources",
    "name_de": "Live-Quellen",
    "art": "live",
-   "version": "1.1.0",
+   "gruppe": "live",
+   "pflicht": true,
+   "version": "1.1.1",
    "autor": "Fabian Zettl",
    "lizenz": "CC0. Only web addresses and club name lists (source name to FL27 club number), no results, no player data.",
    "lizenz_de": "CC0. Nur Webadressen und Vereinsnamen-Listen (Name der Quelle zu FL27-Vereinsnummer), keine Ergebnisse, keine Spielerdaten.",
@@ -633,12 +659,12 @@
    "beschreibung_de": "Schaltet den Live-Start frei: eine neue Karriere beginnt am heutigen Tag der echten Saison, mit echten Tabellen, Ergebnissen und Torschützen. Liest beim Start OpenLigaDB (ODbL); passt zum Paket echte-saison-live.",
    "hinweis": "Needs an internet connection at the career start. Results come from OpenLigaDB (Open Database License) and, with the pack echte-saison-live, from Wikipedia.",
    "hinweis_de": "Braucht beim Karrierestart eine Internetverbindung. Ergebnisse kommen von OpenLigaDB (Open Database License) und mit dem Paket echte-saison-live aus Wikipedia.",
-   "groesse": 31047,
+   "groesse": 31078,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1209,
-     "sha256": "ca5318992a6e74034bdcaaae6aef67b5bc7c66c8842ca69de7e76a2e4459b707"
+     "groesse": 1240,
+     "sha256": "e486e657816ea8131cc07999d2e360e3a228fbd81f5adc57129b7b45c72e2958"
     },
     {
      "pfad": "live/quellen.json",
@@ -652,7 +678,9 @@
    "name": "Realistic fixture list 26/27",
    "name_de": "Realistischer Spielplan 26/27",
    "art": "spielplan",
-   "version": "1.0.2",
+   "gruppe": "competitions",
+   "pflicht": true,
+   "version": "1.0.3",
    "autor": "Fabian Zettl",
    "lizenz": "CC0. Dates from openfootball (football.json, public domain). Only date, time and pairing, no results and no game files.",
    "lizenz_de": "CC0. Termine aus openfootball (football.json, gemeinfrei). Nur Datum, Uhrzeit und Paarung, keine Ergebnisse und keine Spieldateien.",
@@ -661,12 +689,12 @@
    "beschreibung_de": "Die echten Paarungen und Termine 2026/27 von Bundesliga, Premier League, Championship, LaLiga, Serie A, Ligue 1, Eredivisie und Liga Portugal. Gilt für neue Karrieren in der ersten Saison.",
    "hinweis": "Works from CalcioM 0.9 on and only in new careers. Where the source has no kick-off time, CalcioM sets one following the league's pattern. Dates of the Europa League, Conference League and international breaks are not officially checked.",
    "hinweis_de": "Wirkt erst ab CalcioM 0.9 und nur in neuen Karrieren. Fehlt in der Quelle eine Uhrzeit, setzt CalcioM sie nach dem Muster der Liga. Termine der Europa League, Conference League und Länderspielpausen sind nicht amtlich geprüft.",
-   "groesse": 59282,
+   "groesse": 59321,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1374,
-     "sha256": "6ab834a8cebc35e785e208cf85d615d9f3a5c51266edb461f513b66033e43940"
+     "groesse": 1413,
+     "sha256": "06b4fcec51f8459e6c17f9fee480b6cea62fa9f52c93964cad90037045494de3"
     },
     {
      "pfad": "spielplan.json",
@@ -680,7 +708,9 @@
    "name": "Player values (FMInside)",
    "name_de": "Spielerwerte (FMInside)",
    "art": "spieler",
-   "version": "1.0.0",
+   "gruppe": "live",
+   "pflicht": true,
+   "version": "1.0.1",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Football Manager ratings as published on fminside.net (state 24 Nov 2026), only the columns CalcioM needs; ratings belong to their owners. No game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Football-Manager-Werte, wie sie fminside.net veröffentlicht (Stand 24.11.2026), nur die Spalten, die CalcioM braucht; die Werte gehören ihren Inhabern. Keine Spieldateien.",
@@ -689,7 +719,7 @@
    "beschreibung_de": "Werte von rund 61.000 Spielern. Ein Live-Start gibt Spielern der echten Kader, die deine Welt nicht hat, ihre Werte zuerst von hier, auf die Skala deiner Datenbank gebracht; ohne dieses Paket SoFIFA, sonst eine Schätzung.",
    "hinweis": "Read only when a live start creates new players. The player profile shows where a player's values come from.",
    "hinweis_de": "Wird nur gelesen, wenn ein Live-Start neue Spieler anlegt. Im Spielerprofil steht, woher die Werte eines Spielers kommen.",
-   "groesse": 12607310,
+   "groesse": 12607341,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -698,8 +728,8 @@
     },
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1310,
-     "sha256": "9ea763d407f163930dd357fddec6d34d61613ffee5873f5309df4fe52619dbe8"
+     "groesse": 1341,
+     "sha256": "bc2cffb3f70346f16673d115f09f242e0fde82e415611f85b3e06247e179a909"
     },
     {
      "pfad": "werte/fminside.csv",
@@ -713,7 +743,9 @@
    "name": "Real stadium layouts",
    "name_de": "Echte Stadionformen",
    "art": "stadien",
-   "version": "1.0.1",
+   "gruppe": "stadiums",
+   "pflicht": true,
+   "version": "1.0.2",
    "autor": "Fabian Zettl",
    "lizenz": "Open Database License (ODbL) 1.0: layout data © OpenStreetMap contributors, openstreetmap.org/copyright. Stadium names, cities and capacities from public sources (Wikipedia).",
    "lizenz_de": "Open Database License (ODbL) 1.0: Daten zum Aufbau © OpenStreetMap-Mitwirkende, openstreetmap.org/copyright. Stadionnamen, Städte und Zuschauerzahlen aus öffentlichen Quellen (Wikipedia).",
@@ -722,12 +754,12 @@
    "beschreibung_de": "Der echte Aufbau der Vereinsstadien für den Stadionplan: rund oder eckig, Laufbahn, welche Seiten eine Tribüne haben, Tribünennamen und -größen, geschlossene Ecken. Aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
    "hinweis": "Worked out automatically from map data: tiers and roofs are estimates, unsure matches are left out (those clubs get a default ground). Each career can correct its ground once in the plan.",
    "hinweis_de": "Automatisch aus Kartendaten ermittelt: Ränge und Dächer sind Schätzungen, unsichere Treffer bleiben weg (diese Vereine bekommen ein Standardstadion). Jede Karriere kann ihr Stadion im Plan einmal korrigieren.",
-   "groesse": 306665,
+   "groesse": 306700,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 1459,
-     "sha256": "12800ce831236fdeffb48129023ee7fbbc4ba7c1fea5dd09401b7057fee1f854"
+     "groesse": 1494,
+     "sha256": "9410056f797771bf95502f06e2ee351c3a146a62bcc52d0862e658b34e8e09fb"
     },
     {
      "pfad": "stadien.json",
