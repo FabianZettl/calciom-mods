@@ -102,7 +102,7 @@
    "name": "Real season, live",
    "name_de": "Echte Saison live",
    "art": "live",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "autor": "Fabian Zettl",
    "lizenz": "CC BY-SA 4.0. Results, deductions and top scorers from the English Wikipedia season articles (contributors of Wikipedia), rebuilt daily.",
    "lizenz_de": "CC BY-SA 4.0. Ergebnisse, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia (Wikipedia-Autoren), täglich neu gebaut.",
@@ -111,7 +111,7 @@
    "beschreibung_de": "Die laufende Saison 2026/27 von 15 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz) für den Live-Start.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 220977,
+   "groesse": 226758,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
@@ -121,12 +121,12 @@
     {
      "pfad": "calciom-paket.toml",
      "groesse": 1410,
-     "sha256": "f16c6ba3e49a6b7c17f0c825941961d3790ba4c7b50deb7f0952c7f1052eb2b5"
+     "sha256": "ce2cc3e4c614616bfd9bfc8820e889844d17bfa09fcfd7e19574904382db3d4b"
     },
     {
      "pfad": "live/ergebnisse.json",
-     "groesse": 219436,
-     "sha256": "3425a450332f3921c38df98e592c02991be97193b1b7a4015b00c57b310bb2ba"
+     "groesse": 225217,
+     "sha256": "e177c15a46929ebf3617dd4828653d8c659310cedfbe68381845268697fb2376"
     }
    ]
   },
