@@ -320,7 +320,7 @@
    "art": "vereine",
    "gruppe": "competitions",
    "pflicht": true,
-   "version": "1.2.2",
+   "version": "1.2.3",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (Wikipedia), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (Wikipedia), keine Spieldateien.",
@@ -329,17 +329,17 @@
    "beschreibung_de": "Die echten Namen der Ligen, Pokale und Wettbewerbe 2026/27 mit Sponsor.",
    "hinweis": "Competition names are often trademarks of the associations. They belong to their owners.",
    "hinweis_de": "Wettbewerbsnamen sind oft geschützte Marken der Verbände. Sie gehören ihren Inhabern.",
-   "groesse": 10830,
+   "groesse": 10917,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 801,
-     "sha256": "4c15aefd5dba8ba24e263f04bfcaf4f059421f2cb5c7026aadf6ea051a64a721"
+     "sha256": "249fa5515750b529fe8044ea863a835e39dbefb2912e0614bf942eed621ba510"
     },
     {
      "pfad": "regeln/pokalnamen.toml",
-     "groesse": 4766,
-     "sha256": "ad471048b5960bfa8eb4c82bde2ef171b02e9f22432d69c14b482c7d206a28fd"
+     "groesse": 4853,
+     "sha256": "33dec1e39356eb3d344e9c03f7400b6b39127dfd948d5d664a7df499802a6ba6"
     },
     {
      "pfad": "wettbewerbsnamen.json",

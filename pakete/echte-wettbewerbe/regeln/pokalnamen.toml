@@ -91,7 +91,8 @@ gala_tag = 88       # Ende Oktober: Gala mit Ballon d'Or, Kopa, Jaschin und Gerd
 "ÖFB-Cup" = "Wörthersee Stadion, Klagenfurt"
 
 # Nationale Supercups: Meister gegen Pokalsieger (Fabian 23.11.), nach dem Namen des Landespokals.
-# Korrektur 24.11.: Schottland hat keinen Supercup; der belgische Supercup wird seit 2024 nicht mehr gespielt (änderbar).
+# Korrektur 24.11.: Schottland hat keinen Supercup; der belgische Supercup wird seit 2026 wieder gespielt
+# (31.07.2026, https://en.wikipedia.org/wiki/2026_Belgian_Super_Cup).
 "Emirates FA Cup" = "Wembley Stadium, London"
 "Coppa Italia Frecciarossa" = "Stadio Olimpico, Rom"
 "Eurojackpot KNVB Beker" = "De Kuip, Rotterdam"
@@ -108,6 +109,7 @@ gala_tag = 88       # Ende Oktober: Gala mit Ballon d'Or, Kopa, Jaschin und Gerd
 "Coppa Italia" = "Supercoppa Italiana"
 "KNVB-Beker" = "Johan Cruijff Schaal"
 "KNVB Beker" = "Johan Cruijff Schaal"
+"Croky Cup" = "Belgian Super Cup"
 "Taça de Portugal" = "Supertaça Cândido de Oliveira Placard"
 "Türkiye Kupası" = "Turkcell Süper Kupa"
 "Emirates FA Cup" = "FA Community Shield"
