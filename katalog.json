@@ -102,36 +102,36 @@
    "name": "Real season, live",
    "name_de": "Echte Saison live",
    "art": "live",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "autor": "Fabian Zettl",
-   "lizenz": "CC BY-SA 4.0 (live/ergebnisse.json: results, deductions and top scorers from the English Wikipedia season articles, contributors of Wikipedia) and ODbL 1.0 (live/openligadb.json: matches of OpenLigaDB, openligadb.de contributors). Rebuilt daily.",
-   "lizenz_de": "CC BY-SA 4.0 (live/ergebnisse.json: Ergebnisse, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia, Wikipedia-Autoren) und ODbL 1.0 (live/openligadb.json: Spiele von OpenLigaDB, Mitwirkende von openligadb.de). Täglich neu gebaut.",
+   "lizenz": "CC BY-SA 4.0 (live/ergebnisse.json: results, tables, deductions and top scorers from the English Wikipedia season articles, contributors of Wikipedia) and ODbL 1.0 (live/openligadb.json: matches of OpenLigaDB, openligadb.de contributors). Rebuilt daily.",
+   "lizenz_de": "CC BY-SA 4.0 (live/ergebnisse.json: Ergebnisse, Tabellen, Punktabzüge und Torjägerlisten aus den Saisonartikeln der englischen Wikipedia, Wikipedia-Autoren) und ODbL 1.0 (live/openligadb.json: Spiele von OpenLigaDB, Mitwirkende von openligadb.de). Täglich neu gebaut.",
    "calciom": ">=1.8.1",
-   "beschreibung": "The running season 2026/27 of 15 leagues (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, the second tiers of Spain, Italy and France, Belgium, Türkiye, Austria, Switzerland) for the live start; plus the matches of OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), so a live start without internet still has the tables.",
-   "beschreibung_de": "Die laufende Saison 2026/27 von 15 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz) für den Live-Start; dazu die Spiele von OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), damit ein Live-Start ohne Internet die Tabellen hat.",
+   "beschreibung": "The running season 2026/27 of 16 leagues (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, the second tiers of Spain, Italy and France, Belgium, Türkiye, Austria, Switzerland, Scotland) for the live start, with the whole table where single results are missing; plus the matches of OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), so a live start without internet still has the tables.",
+   "beschreibung_de": "Die laufende Saison 2026/27 von 16 Ligen (LaLiga, Serie A, Ligue 1, Liga Portugal, Championship, Eredivisie, Premier League, Bundesliga, die zweiten Ligen Spaniens, Italiens und Frankreichs, Belgien, Türkei, Österreich, Schweiz, Schottland) für den Live-Start, mit der ganzen Tabelle, wo einzelne Ergebnisse fehlen; dazu die Spiele von OpenLigaDB (Bundesliga 1–3, Premier League, Eredivisie, Champions League, Europa League, Conference League, DFB-Pokal), damit ein Live-Start ohne Internet die Tabellen hat.",
    "hinweis": "Only works together with the pack live-quellen. Wikipedia is edited by volunteers: a result can be a day late. No dates for single matches; CalcioM takes them from the fixture list.",
    "hinweis_de": "Wirkt nur zusammen mit dem Paket live-quellen. Wikipedia wird von Freiwilligen gepflegt: ein Ergebnis kann einen Tag fehlen. Keine Termine einzelner Spiele; CalcioM nimmt sie aus dem Spielplan.",
-   "groesse": 1314546,
+   "groesse": 1328940,
    "dateien": [
     {
      "pfad": "QUELLEN.txt",
-     "groesse": 381,
-     "sha256": "91df38f57e4f2b29d29f204a65c51dd7f6fa9749bce9ef074bb3164e7b12ca89"
+     "groesse": 391,
+     "sha256": "c67f2604ab1191d78615ee4346146ed982639e15a0e48ec7e7f4c487d12a6f7f"
     },
     {
      "pfad": "calciom-paket.toml",
-     "groesse": 2023,
-     "sha256": "f189a050637be6bee3c23aacfadb08a5b02d7eaa83c0d9d5db6acf9127a9a486"
+     "groesse": 2173,
+     "sha256": "62660fe13b87660c62876178856e51f164b14931867b9242eb3444a7dacae1b6"
     },
     {
      "pfad": "live/ergebnisse.json",
-     "groesse": 221981,
-     "sha256": "83b18bc42bb1f3f4700c995469f0a1d40c4b6b901d2143de8b587dd90f11a5b6"
+     "groesse": 236215,
+     "sha256": "d9dbf628ef602628fcd104402086826eb47198d7538368af41466f90a13a5606"
     },
     {
      "pfad": "live/openligadb.json",
      "groesse": 1090161,
-     "sha256": "ee499d454e23b2859cae1908df5c0ecb2cfc70e975055817a86569c13a0a4409"
+     "sha256": "2eb8c664420c0da199c9c1857bba5617977c1a8d09b9f4a73a0c1d55579aa5d6"
     }
    ]
   },
