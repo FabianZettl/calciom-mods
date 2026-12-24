@@ -1,0 +1,16 @@
+[paket]
+id = "echte-personalfotos"
+name = "Real staff and board photos"
+name_de = "Echte Fotos von Präsidium und Mitarbeitern"
+art = "vereine"
+gruppe = "clubs"
+pflicht = false
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Each photo has its own licence: CC0, public domain, CC BY or CC BY-SA, see QUELLEN.txt. Cropped CC BY-SA photos stay CC BY-SA."
+lizenz_de = "Jedes Foto hat seine eigene Lizenz: CC0, Public Domain, CC BY oder CC BY-SA, siehe QUELLEN.txt. Zugeschnittene CC-BY-SA-Fotos bleiben CC BY-SA."
+calciom = ">=2.0.1"
+beschreibung = "Photos of real presidents, sporting directors and coaches from Wikimedia Commons, for the board, the coaching staff and the inbox. Everyone without a free photo keeps the drawn figure. Works together with Real club boards and stadiums."
+beschreibung_de = "Fotos echter Präsidenten, Sportdirektoren und Trainer von Wikimedia Commons, für Präsidium, Trainerteam und Posteingang. Wer kein freies Foto hat, behält die gezeichnete Figur. Wirkt zusammen mit Echte Vereinsführungen und Stadien."
+hinweis = "Shows real people. Author and licence of every photo are in QUELLEN.txt and appear under the mouse in CalcioM. A photo is removed when the person shown asks for it."
+hinweis_de = "Zeigt echte Personen. Urheber und Lizenz jedes Fotos stehen in QUELLEN.txt und erscheinen in CalcioM unter der Maus. Ein Foto wird entfernt, wenn die abgebildete Person das wünscht."

@@ -8,6 +8,7 @@ Datenpakete für [CalcioM](https://github.com/FabianZettl/calciom). CalcioM selb
 |---|---|
 | `echte-laufbahnen` | echte Vereinsstationen mit Spielen und Toren bis einschließlich 2025/26 für rund 13.800 Spieler der FL27-Welt, Leihen markiert, aus der englischen Wikipedia (CC BY-SA 4.0), ab der nächsten CalcioM-Version nach 1.1.1 |
 | `echte-vereinsfuehrung` | Präsidenten, Vorstände, Sportdirektoren, Stadion- und Trainingsgeländenamen |
+| `echte-personalfotos` | Fotos von Präsidenten, Vorständen, Sportdirektoren und Trainerteams aus Wikimedia Commons, nur CC0, Public Domain, CC BY und CC BY-SA, Urheber und Lizenz je Bild in `QUELLEN.txt`; am besten zusammen mit `echte-vereinsfuehrung`, ab der nächsten CalcioM-Version nach 2.0.0 |
 | `echte-trainer` | echte Vereins- und Nationaltrainer |
 | `echte-vereinsgeschichte` | Titel, Legenden, Rekorde, Derbys von 145 Vereinen und Laufbahnen von 305 Spielern, ab CalcioM 1.0 |
 | `echte-presse` | echte Zeitungen, Sender, Podcasts und Journalisten |

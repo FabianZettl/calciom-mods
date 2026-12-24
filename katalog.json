@@ -74,6 +74,656 @@
    ]
   },
   {
+   "id": "echte-personalfotos",
+   "name": "Real staff and board photos",
+   "name_de": "Echte Fotos von Präsidium und Mitarbeitern",
+   "art": "vereine",
+   "gruppe": "clubs",
+   "pflicht": false,
+   "version": "1.0.0",
+   "autor": "Fabian Zettl",
+   "lizenz": "Each photo has its own licence: CC0, public domain, CC BY or CC BY-SA, see QUELLEN.txt. Cropped CC BY-SA photos stay CC BY-SA.",
+   "lizenz_de": "Jedes Foto hat seine eigene Lizenz: CC0, Public Domain, CC BY oder CC BY-SA, siehe QUELLEN.txt. Zugeschnittene CC-BY-SA-Fotos bleiben CC BY-SA.",
+   "calciom": ">=2.0.1",
+   "beschreibung": "Photos of real presidents, sporting directors and coaches from Wikimedia Commons, for the board, the coaching staff and the inbox. Everyone without a free photo keeps the drawn figure. Works together with Real club boards and stadiums.",
+   "beschreibung_de": "Fotos echter Präsidenten, Sportdirektoren und Trainer von Wikimedia Commons, für Präsidium, Trainerteam und Posteingang. Wer kein freies Foto hat, behält die gezeichnete Figur. Wirkt zusammen mit Echte Vereinsführungen und Stadien.",
+   "hinweis": "Shows real people. Author and licence of every photo are in QUELLEN.txt and appear under the mouse in CalcioM. A photo is removed when the person shown asks for it.",
+   "hinweis_de": "Zeigt echte Personen. Urheber und Lizenz jedes Fotos stehen in QUELLEN.txt und erscheinen in CalcioM unter der Maus. Ein Foto wird entfernt, wenn die abgebildete Person das wünscht.",
+   "groesse": 12152498,
+   "dateien": [
+    {
+     "pfad": "QUELLEN.txt",
+     "groesse": 38492,
+     "sha256": "b680b22522af4fc85c8f5d9b57c89abb4e2b2df2dc6855a2bf68f9dbfcc6c36e"
+    },
+    {
+     "pfad": "calciom-paket.toml",
+     "groesse": 1419,
+     "sha256": "2b36238e7734c323dc5003edc4543d74c72119db96ab3425cae0ad446075c3f7"
+    },
+    {
+     "pfad": "fotos/1-fc-kaiserslautern-carsten-rump.png",
+     "groesse": 83893,
+     "sha256": "80f00e5f3650c9dc5c49d51bf0e633299ac373fc9923ba046ee1b779c51b0d7d"
+    },
+    {
+     "pfad": "fotos/1-fc-koln-armin-reutershahn.png",
+     "groesse": 91221,
+     "sha256": "ca7d401ca324b710a6a38dc2ca68bae980865dfb9837879bd1d9d145ee3e6a57"
+    },
+    {
+     "pfad": "fotos/1-fc-koln-thomas-kessler.png",
+     "groesse": 98946,
+     "sha256": "bdc9c3ceb4f185476f902b7a321d0d2b4c318007d9426c7b0e963642adac8d43"
+    },
+    {
+     "pfad": "fotos/1-fc-nurnberg-javier-pinola.png",
+     "groesse": 115220,
+     "sha256": "94d583b9e63858e56ec2876da2bcdbc872dcad7914ba5f09bcbfefa35af86616"
+    },
+    {
+     "pfad": "fotos/ac-milan-paolo-scaroni.png",
+     "groesse": 117371,
+     "sha256": "628dd9c19be8d33b4e47c7c32d43f1f64985ad387049d958e71c38095cd96bf6"
+    },
+    {
+     "pfad": "fotos/ajax-jordi-cruyff.png",
+     "groesse": 63205,
+     "sha256": "694b435c92d7244f561b4bd97e8433f0802248f88df24bdd962672a9c2879f99"
+    },
+    {
+     "pfad": "fotos/al-hilal-massimiliano-farris.png",
+     "groesse": 114510,
+     "sha256": "1ce35b50f240224cc2ac893896a760a98b68b96347ba1fd454a294ced638d11a"
+    },
+    {
+     "pfad": "fotos/al-nassr-paul-nevin.png",
+     "groesse": 123973,
+     "sha256": "ce2bde82b240d8268d48a07a4f111c6a6cb812032d8b0b0294a49a8953d939a2"
+    },
+    {
+     "pfad": "fotos/anderlecht-antoine-sibierski.png",
+     "groesse": 86648,
+     "sha256": "dbf63adc1ab92d99169feb7cf80634f884cf4ac9d9fe68041e9a19f0b37ee669"
+    },
+    {
+     "pfad": "fotos/arsenal-stan-kroenke.png",
+     "groesse": 71055,
+     "sha256": "12e01b3ccd6c20e210cb5c3d179029ee1d4008a63a18a3c33dbaac41cbaf14a9"
+    },
+    {
+     "pfad": "fotos/atalanta-antonio-percassi.png",
+     "groesse": 98352,
+     "sha256": "366002b3427c1941c9447bca0cff3bebd4a28e803b61c85a332aa10dce362c42"
+    },
+    {
+     "pfad": "fotos/atletico-madrid-enrique-cerezo.png",
+     "groesse": 93773,
+     "sha256": "ea162d9ddee21f7564e4717e74a8161db6eb96b380555f994a5f9a4315cfdb35"
+    },
+    {
+     "pfad": "fotos/atletico-madrid-gabi.png",
+     "groesse": 91341,
+     "sha256": "7d7c029170f0e80450369f1f7f42f2b808e34a5f9525e2dbdab01f0683e210e9"
+    },
+    {
+     "pfad": "fotos/atletico-madrid-miguel-angel-gil-marin.png",
+     "groesse": 79989,
+     "sha256": "f3435ffefa3fa3e6e29de8efe1ac4638aed9ace9f22d0641131ae4994849ad3c"
+    },
+    {
+     "pfad": "fotos/barcelona-joan-laporta.png",
+     "groesse": 108341,
+     "sha256": "9ba7ba0d899e07914f46498b395fcc4849ff504487ac59f8fcf34344d09d2a3f"
+    },
+    {
+     "pfad": "fotos/bayer-leverkusen-fernando-carro.png",
+     "groesse": 111945,
+     "sha256": "ba4b9b2591012256f0fc6fcd0cf520bd51013eaf4401c94b23f99743caa9c54d"
+    },
+    {
+     "pfad": "fotos/bayer-leverkusen-simon-rolfes.png",
+     "groesse": 105332,
+     "sha256": "6ab5bf984c946a1ffadeb0d4d85817157ad1a1611f2827f6ed11569f4d4de2d9"
+    },
+    {
+     "pfad": "fotos/bayern-munich-herbert-hainer.png",
+     "groesse": 111168,
+     "sha256": "8e03821eaa0131a37a4652d9d6348c88e2f250ecf223175d75f94d32f178b4d4"
+    },
+    {
+     "pfad": "fotos/benfica-rui-costa.png",
+     "groesse": 87601,
+     "sha256": "34c95c336f28acad01940f940362a62fde91cee99fa9ce1de0e9bdd73388ab7b"
+    },
+    {
+     "pfad": "fotos/besiktas-serdal-adali.png",
+     "groesse": 86608,
+     "sha256": "2fab2632bade9a5818986ade8f1ad667079a17ba5b2c9c906ebeec2b5378f5a2"
+    },
+    {
+     "pfad": "fotos/boca-juniors-juan-roman-riquelme.png",
+     "groesse": 99463,
+     "sha256": "010df4dc6604946fd92892e9d269c63a14dd8dd33dac9c81b10345a515980d38"
+    },
+    {
+     "pfad": "fotos/bologna-joey-saputo.png",
+     "groesse": 96937,
+     "sha256": "651d6fa84ad36025c1a154f7ec7ccc836d8d4c7296d13ea2b3a0a0b7a5f494f0"
+    },
+    {
+     "pfad": "fotos/borussia-dortmund-hans-joachim-watzke.png",
+     "groesse": 98000,
+     "sha256": "bcd974b4b701c57ba82c6ca1440c7cccf23fddb8a0ae893d50fe15e5bd33b322"
+    },
+    {
+     "pfad": "fotos/borussia-dortmund-ole-book.png",
+     "groesse": 112587,
+     "sha256": "29cce8067068d3bdf3252a89ee0da6c37360760225643abcaea6586064ef25da"
+    },
+    {
+     "pfad": "fotos/borussia-dortmund-robert-kovac.png",
+     "groesse": 96152,
+     "sha256": "7cc5ef02844335330e20cde02ace837f44b2df00b6c43e00797da06180a5da59"
+    },
+    {
+     "pfad": "fotos/borussia-monchengladbach-rainer-bonhof.png",
+     "groesse": 100536,
+     "sha256": "5a9b295c91eedfe0b2ae6d2564f78995e92740933e8ae1046639d79eade3827c"
+    },
+    {
+     "pfad": "fotos/bournemouth-bill-foley.png",
+     "groesse": 114819,
+     "sha256": "55be8c248123d9a4e49eae8c549b5a12acf4ce274445350a15c0bb638b0553e9"
+    },
+    {
+     "pfad": "fotos/bournemouth-marco-kurth.png",
+     "groesse": 81162,
+     "sha256": "9d1752ba961e36382ebed7620a7e04d483b7d30c82b5ff90f7bca4ab63edd609"
+    },
+    {
+     "pfad": "fotos/brentford-damien-duff.png",
+     "groesse": 105063,
+     "sha256": "afcb2d8cf36d0fdfb1230b572ed5e30aaafee9c34cb6ba74a27f52303667e78b"
+    },
+    {
+     "pfad": "fotos/brest-gregory-lorenzi.png",
+     "groesse": 88957,
+     "sha256": "bc9403130b5cb0cd17870a94d7fdc3ad3b793f70f7a68e8968ca3771395e73bf"
+    },
+    {
+     "pfad": "fotos/brest-julien-lachuer.png",
+     "groesse": 100374,
+     "sha256": "ca5f1a5f008b373a711952a6fd94cce342dc8bcb6689df9186c33b6b376c18bf"
+    },
+    {
+     "pfad": "fotos/brighton-hove-albion-jonas-scheuermann.png",
+     "groesse": 122773,
+     "sha256": "9957c546bb1972aa7651468eb9d53662840c6568178d8387333d017f4a1e1a06"
+    },
+    {
+     "pfad": "fotos/brighton-hove-albion-tony-bloom.png",
+     "groesse": 66902,
+     "sha256": "dfa6cdd75e16b2c89b16eb159a2b1e4cbf7ddf61f882fb51c1b48e29d1f778b5"
+    },
+    {
+     "pfad": "fotos/cagliari-tommaso-giulini.png",
+     "groesse": 94606,
+     "sha256": "3576fe99dc1d2a10fc8938382e20c4a676cbb8df1ab9cc57df647d8f078f30ed"
+    },
+    {
+     "pfad": "fotos/celtic-shaun-maloney.png",
+     "groesse": 106384,
+     "sha256": "7b57a177fbf74d427269d499b307155fd5e4027b0ae42cf460a7dabe5fe58e2c"
+    },
+    {
+     "pfad": "fotos/chelsea-todd-boehly.png",
+     "groesse": 71394,
+     "sha256": "07dadc8e4e976ec96dfcefea8b662910b0c6ce5fa85d8496d6d873853a37eeb3"
+    },
+    {
+     "pfad": "fotos/club-brugge-bart-verhaeghe.png",
+     "groesse": 99440,
+     "sha256": "88549990988c3209558ff94d898e09fcbb729c96dbf5bebeb709a93af4e383cb"
+    },
+    {
+     "pfad": "fotos/club-brugge-joseph-akpala.png",
+     "groesse": 100600,
+     "sha256": "5f88bb4bfccd99f5a16a052a526fbeb572edb0665acc225424ae956d3eb257c9"
+    },
+    {
+     "pfad": "fotos/club-brugge-siebe-blondelle.png",
+     "groesse": 54672,
+     "sha256": "a45e180c8c74dd40e33c20647d0398e149c7035b87c1e878ddf0872a6a1cb094"
+    },
+    {
+     "pfad": "fotos/coventry-city-dean-austin.png",
+     "groesse": 109988,
+     "sha256": "13b41beb5fd6514e585cadf11290f4a818bc7f8e4ae3e2b020f99e7bf1b5da9a"
+    },
+    {
+     "pfad": "fotos/dinamo-zagreb-zvonimir-boban.png",
+     "groesse": 104070,
+     "sha256": "39a34460d98a4f6496b8f2529d105251b6a217f82d9e9199c3b469584e92ac14"
+    },
+    {
+     "pfad": "fotos/dynamo-dresden-marco-hartmann.png",
+     "groesse": 90567,
+     "sha256": "106ca74c5397d65e1b9b019a81eccf5af756c13567ccededac8f29ae28a47c6e"
+    },
+    {
+     "pfad": "fotos/dynamo-dresden-soren-gonther.png",
+     "groesse": 101233,
+     "sha256": "9ed7b37bd6d99594c16c6413737d73f59266496f21963de58d3d366bb5369a18"
+    },
+    {
+     "pfad": "fotos/eintracht-braunschweig-stefan-kulovits.png",
+     "groesse": 113931,
+     "sha256": "b845d207868cbc4811f94eb796d231a6117c65fe0536cd346ef545524bfba4c1"
+    },
+    {
+     "pfad": "fotos/eintracht-frankfurt-markus-krosche.png",
+     "groesse": 87096,
+     "sha256": "88e47bdb0910da07aca061bfbaf9c2cd052ab4bd1773aa71814c65859ae032c2"
+    },
+    {
+     "pfad": "fotos/everton-alan-irvine.png",
+     "groesse": 93714,
+     "sha256": "09a6de2c6b203e2c8f3ad83dbdb391e4151b4a9075e7cdfcabc8b50b6a8fbeb0"
+    },
+    {
+     "pfad": "fotos/fc-midtjylland-claus-steinlein.png",
+     "groesse": 97034,
+     "sha256": "2d9c7e2d9b90c028ebd657c4986344228051fa682d3233826c7db5c8ca94f6c3"
+    },
+    {
+     "pfad": "fotos/fc-porto-andre-villas-boas.png",
+     "groesse": 114301,
+     "sha256": "30ca23cfbb535728bcd9bb229c77c53e8df3b6d348d36c6e1ee5aa0c1cc894fb"
+    },
+    {
+     "pfad": "fotos/fc-st-pauli-oke-gottlich.png",
+     "groesse": 58335,
+     "sha256": "4cb94d603c992e91c6fe8ce45953050a294923dc23569460a6daa1ef652246cc"
+    },
+    {
+     "pfad": "fotos/fc-st-pauli-peter-nemeth.png",
+     "groesse": 97893,
+     "sha256": "b7d64f49507fc6400304f9092c173b1f31fb8397405c76a706fa5219875eb94c"
+    },
+    {
+     "pfad": "fotos/fc-twente-dominique-scholten.png",
+     "groesse": 104879,
+     "sha256": "741ca9a89ce5b74de8989fa544245fab7130a3b7fb426e0865d6791b919ee2d0"
+    },
+    {
+     "pfad": "fotos/fc-twente-erik-ten-hag.png",
+     "groesse": 107471,
+     "sha256": "3215e07df2c109302c07ca97d9da743a270ce99b45734bb3efe3983cd2bfbe97"
+    },
+    {
+     "pfad": "fotos/fc-twente-jeffrey-de-visscher.png",
+     "groesse": 103810,
+     "sha256": "a95e3ce5ae27ed70c081b42a34fc14e231af22f31795aa124c894336b349469d"
+    },
+    {
+     "pfad": "fotos/fenerbahce-aziz-yildirim.png",
+     "groesse": 91640,
+     "sha256": "ad7c471f27068b981622b51d3094fee0bb5e045e11600e847fc990034aa38c64"
+    },
+    {
+     "pfad": "fotos/frosinone-maurizio-stirpe.png",
+     "groesse": 104231,
+     "sha256": "1e543d4682e4dc07b5e834c772af639dd4af338fa589666febea694a40e977db"
+    },
+    {
+     "pfad": "fotos/fulham-shahid-khan.png",
+     "groesse": 98827,
+     "sha256": "ba2836c32ed3eb2d2687805d4522ef1b40b8934a7b760056bf1b8fccf1e2495f"
+    },
+    {
+     "pfad": "fotos/fulham-tony-khan.png",
+     "groesse": 113378,
+     "sha256": "02c1516a1e678633a365a3d49b5fbb3b2502ea005093536835d52223f65de793"
+    },
+    {
+     "pfad": "fotos/galatasaray-dursun-ozbek.png",
+     "groesse": 105618,
+     "sha256": "70facf9e3a15ba1e12dc62636e36b3de9212b6fb030a369ca08053f0a9d04a0e"
+    },
+    {
+     "pfad": "fotos/genoa-guillermo-giacomazzi.png",
+     "groesse": 72927,
+     "sha256": "43ef8de8fdeab168115b099df52f6fe209ae66ac425813cfae0aea3dbccc311b"
+    },
+    {
+     "pfad": "fotos/getafe-angel-torres.png",
+     "groesse": 133738,
+     "sha256": "9d0c7de62ee54ff68f570e584955a98122c5f991dedfcaf2727fcf967b2e7297"
+    },
+    {
+     "pfad": "fotos/girona-fc-delfi-geli.png",
+     "groesse": 101106,
+     "sha256": "548e6b69033bae9d8c2e717eb1b41ff97bb070079bafacae7c79c767503a69a6"
+    },
+    {
+     "pfad": "fotos/greuther-furth-volker-heismann.png",
+     "groesse": 80817,
+     "sha256": "b7bb169f5253595f0684bb5b32b0fe133598d7b8fe85664e35798cdd9d8204b9"
+    },
+    {
+     "pfad": "fotos/hamburger-sv-kathleen-kruger.png",
+     "groesse": 113800,
+     "sha256": "e94ca38535d54e32057da46266e5ed8c57be4983364b1ecc716d3df76188e7fd"
+    },
+    {
+     "pfad": "fotos/hertha-bsc-andre-mijatovic.png",
+     "groesse": 137962,
+     "sha256": "57765c42036525c176fb6e773863258915012538464bb9677529cbab280a521f"
+    },
+    {
+     "pfad": "fotos/holstein-kiel-dirk-bremser.png",
+     "groesse": 112274,
+     "sha256": "ef73ac839163fa531815e14c3ee41c0c6fd6f25ab305e334b47fb9355e9251be"
+    },
+    {
+     "pfad": "fotos/hull-city-acun-ilicali.png",
+     "groesse": 109212,
+     "sha256": "eb80fa46aa51a900127e2bddd9aeb4485f7dc78606202599a9dc5d9a264cba23"
+    },
+    {
+     "pfad": "fotos/inter-miami-david-beckham.png",
+     "groesse": 84711,
+     "sha256": "a0ca56ee7da67b6ca21dba53ef06bfac88e751da287396fac3157f6b07aa0608"
+    },
+    {
+     "pfad": "fotos/inter-milan-giuseppe-marotta.png",
+     "groesse": 68612,
+     "sha256": "f32ec87ac7e974a707c9bc9b591e5e174440824df6a050300fd9264f58587a8f"
+    },
+    {
+     "pfad": "fotos/istanbul-basaksehir-fk-goksel-gumusdag.png",
+     "groesse": 61754,
+     "sha256": "b34dcde0905202ba80eb66817ec38ff0d4b9390b8a9444e5c8ce6bbfc2a2ae27"
+    },
+    {
+     "pfad": "fotos/juventus-marco-domenichini.png",
+     "groesse": 102014,
+     "sha256": "41e757c7cb4779d2cbf17321682087b4db638a2bfe88cdbdfe4bf5aafe7869cd"
+    },
+    {
+     "pfad": "fotos/lazio-claudio-lotito.png",
+     "groesse": 69392,
+     "sha256": "ddb9663de6fa0dd5ed1e8335930bae4ccdae20e80cb1f70306f7796e6948aee2"
+    },
+    {
+     "pfad": "fotos/le-havre-bryan-bergougnoux.png",
+     "groesse": 84920,
+     "sha256": "1cb688808d2aea0a4f0b58d7beda72189f73f274572301d9bc54ebe56ca8d276"
+    },
+    {
+     "pfad": "fotos/le-havre-gregory-proment.png",
+     "groesse": 96908,
+     "sha256": "97217c21d0524d41af466c29a7d5ad5372438e567fc0e3bc0194b6e48da122f0"
+    },
+    {
+     "pfad": "fotos/le-havre-jeff-luhnow.png",
+     "groesse": 100851,
+     "sha256": "d02d36467fd82a0a1acd65c692648abb0bdbfe4606f9e60c3d2f222e64b563f0"
+    },
+    {
+     "pfad": "fotos/lens-eric-sikora.png",
+     "groesse": 112252,
+     "sha256": "843746d6bd33d4878904306ef960132b99528a5914afe86c06d446836085e8dd"
+    },
+    {
+     "pfad": "fotos/lens-joseph-oughourlian.png",
+     "groesse": 108786,
+     "sha256": "ec154e687b9637745ef7ad0f82c6356c716cfd6ca8fc99e762296c5eef1d9bdb"
+    },
+    {
+     "pfad": "fotos/liverpool-tom-werner.png",
+     "groesse": 86882,
+     "sha256": "48686eaa835e29223cbeee83db2495b362d68c4c4d4b252a7dda978a7f793f8f"
+    },
+    {
+     "pfad": "fotos/lorient-laurent-koscielny.png",
+     "groesse": 109534,
+     "sha256": "820778a59e11ddebfc424df56cf6563a7d032d8d12e575648ddae1f15f9353c1"
+    },
+    {
+     "pfad": "fotos/lorient-loic-fery.png",
+     "groesse": 101557,
+     "sha256": "f868c1345c1ebd73e9c6637817402eef74751940b5bed1afc9fd88eab213b9f4"
+    },
+    {
+     "pfad": "fotos/lyon-michele-kang.png",
+     "groesse": 120932,
+     "sha256": "1945e77da5dbe00ecda3f29342cf0d0cd7cb7a38ddcf6a3b95f3e7e6c8b8be20"
+    },
+    {
+     "pfad": "fotos/mainz-05-christian-heidel.png",
+     "groesse": 79493,
+     "sha256": "e55c162ac1197073a3bf632bfbb0623ef55f38fd56827f75b958fff4e3d02a1f"
+    },
+    {
+     "pfad": "fotos/manchester-city-ferran-soriano.png",
+     "groesse": 104899,
+     "sha256": "8b714877948d25e8fa531dcbb2e7670e048f533f01c7b6a4279d07fdce2e6867"
+    },
+    {
+     "pfad": "fotos/manchester-city-hugo-viana.png",
+     "groesse": 98274,
+     "sha256": "431b56b9f06bd01cff2cc9af12b7f92c9798786027a8b515457b53c714d74bdf"
+    },
+    {
+     "pfad": "fotos/manchester-city-khaldoon-al-mubarak.png",
+     "groesse": 99890,
+     "sha256": "f2530d11adb5230e5bfc24f6cfa1d03ca392daeb387c3ca7bc65c27596955174"
+    },
+    {
+     "pfad": "fotos/marseille-stephane-richard.png",
+     "groesse": 82378,
+     "sha256": "f4abcac51dfbf01044c9d73b292b4190ddafb14ab992566ea6534dd042182f98"
+    },
+    {
+     "pfad": "fotos/monaco-dmitry-rybolovlev.png",
+     "groesse": 101830,
+     "sha256": "cc6ecd94437762cf5817820ff9aa474c6c71109662ea8edda95b963e922e5f4f"
+    },
+    {
+     "pfad": "fotos/montpellier-hsc-laurent-nicollin.png",
+     "groesse": 111289,
+     "sha256": "3f6660c2ae54600da280199369a330ee6698109b0fde3f667476080bbc8bfa37"
+    },
+    {
+     "pfad": "fotos/monza-pedro-obiang.png",
+     "groesse": 91430,
+     "sha256": "6ea4bfb0e66b992b8c5acd8233bf86583b4b77ec86607e910bae05f3e90c08ed"
+    },
+    {
+     "pfad": "fotos/napoli-aurelio-de-laurentiis.png",
+     "groesse": 89808,
+     "sha256": "7892500b981929ca5443a0866315c45ce34f5189e5b76da1b9196a673167639c"
+    },
+    {
+     "pfad": "fotos/napoli-marco-landucci.png",
+     "groesse": 101468,
+     "sha256": "0ee682288621705109f4213175f0f82ab568482be20eaa481a3a282f4f0e593a"
+    },
+    {
+     "pfad": "fotos/newcastle-united-alexander-hauser.png",
+     "groesse": 110360,
+     "sha256": "0d1f286d17267a19a67803e48b6f08fb69881aa176759fa4cacba8bd6644c8dd"
+    },
+    {
+     "pfad": "fotos/newcastle-united-steve-harper.png",
+     "groesse": 114161,
+     "sha256": "0f5934643b3e1dcef95199c82e4c49ae3a6208deb64a47f0300dc1b76d2aeee4"
+    },
+    {
+     "pfad": "fotos/newcastle-united-yasir-al-rumayyan.png",
+     "groesse": 106079,
+     "sha256": "379195cb9208b8db262eec54911eab1880357acf2fdbd52f153c496f5744d5d5"
+    },
+    {
+     "pfad": "fotos/nice-julien-sable.png",
+     "groesse": 106815,
+     "sha256": "3b070f21a3c133a41b54f678e4be77392d701be082355e87e77b61f459a150b8"
+    },
+    {
+     "pfad": "fotos/palmeiras-leila-pereira.png",
+     "groesse": 105731,
+     "sha256": "163e1dfd256a4b018158a5b4a39d662dd4ea21995672cd18db02edf2f20099e3"
+    },
+    {
+     "pfad": "fotos/paok-thessaloniki-ivan-savvidis.png",
+     "groesse": 121159,
+     "sha256": "0c6f77517f31802bd8b94bf401e4b9d7425c048b8156acd18943612304be29fa"
+    },
+    {
+     "pfad": "fotos/paris-saint-germain-nasser-al-khelaifi.png",
+     "groesse": 119723,
+     "sha256": "a28f208e159b08f1049afa62e7e9cdbbbad9f0d2c6f05d9490460effcfd5f519"
+    },
+    {
+     "pfad": "fotos/parma-kyle-krause.png",
+     "groesse": 115720,
+     "sha256": "b1f3fc1f96d512f5735d1fef5a7dfd9af53f64a09aec4db0f29df9cf2cce61d9"
+    },
+    {
+     "pfad": "fotos/pisa-sporting-club-damien-comolli.png",
+     "groesse": 106658,
+     "sha256": "dde4ae0e24b7c883b04e8e15b35b3db5c5bd5c0be20fe5c6146e8e5daf79c734"
+    },
+    {
+     "pfad": "fotos/psv-eindhoven-earnie-stewart.png",
+     "groesse": 90175,
+     "sha256": "33cf5ccdd68a5b7579b82c1257baf80ed04e398c17ef2fc35146be2bd133aaa5"
+    },
+    {
+     "pfad": "fotos/psv-eindhoven-rob-maas.png",
+     "groesse": 103573,
+     "sha256": "65cc7c9c5ad5615edc5a181595bf357653eb45721c5c81474054f89a1e992491"
+    },
+    {
+     "pfad": "fotos/rayo-vallecano-raul-martin-presa.png",
+     "groesse": 76211,
+     "sha256": "1e1a51b8c9c59afff737d05a63101323b9351b0b269e2dad4742b629ae043df4"
+    },
+    {
+     "pfad": "fotos/real-madrid-florentino-perez.png",
+     "groesse": 85525,
+     "sha256": "5f209398ea4e7ad7d17eab01791777c605b44cdcad04b302ff3042155a7d95d6"
+    },
+    {
+     "pfad": "fotos/real-sociedad-omer-toprak.png",
+     "groesse": 90719,
+     "sha256": "57af58941930ec1698fc64ecc3b3ee791d47b522e0a1fbc72798ea7e98f6a7d3"
+    },
+    {
+     "pfad": "fotos/roma-massimo-margiotta.png",
+     "groesse": 68853,
+     "sha256": "7757ffd23d75ab7666f0a3f06ed6bff4d260439bfb2c7df66857b41f6393610f"
+    },
+    {
+     "pfad": "fotos/schalke-04-youri-mulder.png",
+     "groesse": 92847,
+     "sha256": "f7380880771848a05494ab938f5c871e93135ba4eb7e488a66b3913255e0f7cb"
+    },
+    {
+     "pfad": "fotos/shakhtar-donetsk-darijo-srna.png",
+     "groesse": 78065,
+     "sha256": "d0978a05e34ead71ace07bf17c0db050652df698168b05497967d8f5354409e6"
+    },
+    {
+     "pfad": "fotos/stade-lavallois-laurent-lairy.png",
+     "groesse": 102130,
+     "sha256": "53a96970ca699c6ec21abec10360c142e1045b8e3a0b5717bdc96db711da41e1"
+    },
+    {
+     "pfad": "fotos/strasbourg-marc-keller.png",
+     "groesse": 107335,
+     "sha256": "2702d17dfdfea7afcabb1aa963bda27a0c10ea6a7bdb7cb46bf40f7a5ea75998"
+    },
+    {
+     "pfad": "fotos/strasbourg-martin-djetou.png",
+     "groesse": 100259,
+     "sha256": "325ff997e7ae07e523d31fe60ccfccb705fe325f6c20049557c52e871f3de294"
+    },
+    {
+     "pfad": "fotos/sunderland-alessandro-barcherini.png",
+     "groesse": 106288,
+     "sha256": "a6c148bdabde49d3b0a55bd95008ecb146c03d1b2843f50d69faa8083ef2d302"
+    },
+    {
+     "pfad": "fotos/sunderland-florent-ghisolfi.png",
+     "groesse": 102743,
+     "sha256": "e94fc21230cdaa3e9f7954a2378a0579c88c52d9cdb25919e53046d5573a2436"
+    },
+    {
+     "pfad": "fotos/sv-elversberg-mike-frantz.png",
+     "groesse": 83839,
+     "sha256": "445081ae528a3b89ae0c63f5dc391b4bed1b563d99c39543d1841c590d025a9e"
+    },
+    {
+     "pfad": "fotos/tsg-hoffenheim-dominik-deutschl.png",
+     "groesse": 110783,
+     "sha256": "546431501d214ffde062bd7673a761f72100b71d70b8b80b644e5cce160b8939"
+    },
+    {
+     "pfad": "fotos/union-berlin-dirk-zingler.png",
+     "groesse": 96480,
+     "sha256": "3e2b83369ccef06f1555ba3523dae8a983ee9acdb655a254e1b0e056f2193ac4"
+    },
+    {
+     "pfad": "fotos/valencia-kiat-lim.png",
+     "groesse": 90086,
+     "sha256": "fd302eb57c9e29b7f9e1371911c979fa582aaf5dd6a79e0d1f49b87e439ecde3"
+    },
+    {
+     "pfad": "fotos/vfb-stuttgart-fabian-wohlgemuth.png",
+     "groesse": 98367,
+     "sha256": "06252a0e23944134e73d8ef5cebbb621a91e316b9482b331b511536eb892340c"
+    },
+    {
+     "pfad": "fotos/vfl-bochum-marc-andre-kruska.png",
+     "groesse": 117690,
+     "sha256": "13ffd2deff182ca5dee688ff1266ed288b80c38c109201d23146f9e98f37c5be"
+    },
+    {
+     "pfad": "fotos/vfl-wolfsburg-jerome-polenz.png",
+     "groesse": 83260,
+     "sha256": "6f8352c4a29b37e88d0eb71d8abbee872905a42390063797358a86dd08fc1aa4"
+    },
+    {
+     "pfad": "fotos/vfl-wolfsburg-pirmin-schwegler.png",
+     "groesse": 91508,
+     "sha256": "8414d0d77258394d23512ad575e93f00146bca8cee098e996230481eb61b2e0c"
+    },
+    {
+     "pfad": "fotos/villarreal-adrian-lopez.png",
+     "groesse": 92569,
+     "sha256": "e20d24b87598b5486cfe5073c0c400a00503d8970a075a22e4e0d41bbc8a6348"
+    },
+    {
+     "pfad": "fotos/werder-bremen-hubertus-hess-grunewald.png",
+     "groesse": 94609,
+     "sha256": "50a50b2affb8c0548f0d1cb9b0c7833a45214f85cf24fde467c06fb73d3de1b3"
+    },
+    {
+     "pfad": "fotos/wrexham-afc-rob-mcelhenney.png",
+     "groesse": 103029,
+     "sha256": "96f7de02bd251f003fb34cff79d6564ef9f648cc04ca427e11cd7c58c7ec995b"
+    },
+    {
+     "pfad": "personalfotos.json",
+     "groesse": 58209,
+     "sha256": "732811a464a4555eb181e4597899ac36fd9d758ab8dd2c135d75bacf95fe6946"
+    }
+   ]
+  },
+  {
    "id": "echte-presse",
    "name": "Real press",
    "name_de": "Echte Presse",

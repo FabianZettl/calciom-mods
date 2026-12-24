@@ -1,0 +1,750 @@
+Photos of club presidents, directors and coaches - sources and licences
+Fotos von Präsidenten, Direktoren und Trainern - Quellen und Lizenzen
+
+EN: All pictures come from Wikimedia Commons. Each one was cropped to the face and scaled; nothing else was changed.
+Every picture keeps its own licence, named below with its author. Cropped CC BY-SA pictures stay under the same CC BY-SA
+licence. The people shown and the authors do not endorse CalcioM. If you are shown here and do not want that, open an
+issue at github.com/FabianZettl/calciom-mods and the photo will be removed.
+
+DE: Alle Bilder stammen von Wikimedia Commons. Jedes wurde auf das Gesicht zugeschnitten und skaliert, sonst nichts
+geändert. Jedes Bild behält seine eigene Lizenz, die unten mit dem Urheber steht. Zugeschnittene CC-BY-SA-Bilder bleiben
+unter derselben CC-BY-SA-Lizenz. Die Abgebildeten und die Urheber unterstützen CalcioM nicht. Wer hier abgebildet ist und
+das nicht möchte, meldet sich unter github.com/FabianZettl/calciom-mods, dann wird das Foto entfernt.
+
+Carsten Rump (1. FC Kaiserslautern)
+  fotos/1-fc-kaiserslautern-carsten-rump.png, cropped / zugeschnitten
+  Author / Urheber: DSC Arminia 05
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Carsten_Rump.jpg
+
+Armin Reutershahn (1. FC Köln)
+  fotos/1-fc-koln-armin-reutershahn.png, cropped / zugeschnitten
+  Author / Urheber: jeollo von http://www.vfb-exklusiv.de
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Armin_reutershahn.jpg
+
+Thomas Kessler (1. FC Köln)
+  fotos/1-fc-koln-thomas-kessler.png, cropped / zugeschnitten
+  Author / Urheber: Sandro Halank, Wikimedia Commons, CC BY-SA 3.0
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:2018-08-19_BFC_Dynamo_vs._1._FC_K%C3%B6ln_(DFB-Pokal)_by_Sandro_Halank%E2%80%93388.jpg
+
+Javier Pinola (1. FC Nürnberg)
+  fotos/1-fc-nurnberg-javier-pinola.png, cropped / zugeschnitten
+  Author / Urheber: Carlos Figueroa Rojas
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Palestino_-_River_Plate_20190424_15.jpg
+
+Paolo Scaroni (AC Milan)
+  fotos/ac-milan-paolo-scaroni.png, cropped / zugeschnitten
+  Author / Urheber: Government.ru
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Paolo_Scaroni,_April_2012.jpeg
+
+Jordi Cruyff (Ajax)
+  fotos/ajax-jordi-cruyff.png, cropped / zugeschnitten
+  Author / Urheber: Stew jones
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Cruyff,_Jordi.jpg
+
+Massimiliano Farris (Al-Hilal)
+  fotos/al-hilal-massimiliano-farris.png, cropped / zugeschnitten
+  Author / Urheber: Werner100359
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:M._Farris(cropped).jpg
+
+Paul Nevin (Al-Nassr)
+  fotos/al-nassr-paul-nevin.png, cropped / zugeschnitten
+  Author / Urheber: Goalsport1
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Nevin_Pic.jpg
+
+Antoine Sibierski (Anderlecht)
+  fotos/anderlecht-antoine-sibierski.png, cropped / zugeschnitten
+  Author / Urheber: ESTAC Troyes
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Antoine_Sibierski_2024.jpg
+
+Stan Kroenke (Arsenal)
+  fotos/arsenal-stan-kroenke.png, cropped / zugeschnitten
+  Author / Urheber: Fox Sports
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Stan_Kroenke.png
+
+Antonio Percassi (Atalanta)
+  fotos/atalanta-antonio-percassi.png, cropped / zugeschnitten
+  Author / Urheber: Ago76
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Antonio_Percassi_2012.JPG
+
+Enrique Cerezo (Atlético Madrid)
+  fotos/atletico-madrid-enrique-cerezo.png, cropped / zugeschnitten
+  Author / Urheber: JulioCorrales
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Enrique.cerezo.JPG
+
+Gabi (Atlético Madrid)
+  fotos/atletico-madrid-gabi.png, cropped / zugeschnitten
+  Author / Urheber: cristina cifuentes
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Gabi_en_la_presentaci%C3%B3n_de_la_promoci%C3%B3n_de_la_estaci%C3%B3n_Estadio_Metropolitano.jpg
+
+Miguel Ángel Gil Marín (Atlético Madrid)
+  fotos/atletico-madrid-miguel-angel-gil-marin.png, cropped / zugeschnitten
+  Author / Urheber: Diario de Madrid
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:(Miguel_%C3%81ngel_Gil_Mar%C3%ADn)_Cien_razones_para_visitar_Madrid.jpg
+
+Joan Laporta (Barcelona)
+  fotos/barcelona-joan-laporta.png, cropped / zugeschnitten
+  Author / Urheber: President.az
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Joan_Laporta_in_2025_(cropped).jpg
+
+Fernando Carro (Bayer Leverkusen)
+  fotos/bayer-leverkusen-fernando-carro.png, cropped / zugeschnitten
+  Author / Urheber: Blaues Sofa from Berlin, Deutschland
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Fernando_Carro_2011_(6504821199)_(cropped).jpg
+
+Simon Rolfes (Bayer Leverkusen)
+  fotos/bayer-leverkusen-simon-rolfes.png, cropped / zugeschnitten
+  Author / Urheber: Sven Mandel
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Simon_Rolfes_2019.jpg
+
+Herbert Hainer (Bayern Munich)
+  fotos/bayern-munich-herbert-hainer.png, cropped / zugeschnitten
+  Author / Urheber: Sandro Halank, Wikimedia Commons, CC BY-SA 4.0
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:2026-06-19_ALBA_Berlin_gegen_FC_Bayern_M%C3%BCnchen_(Basketball-Bundesliga_2025-26)_by_Sandro_Halank%E2%80%93013.jpg
+
+Rui Costa (Benfica)
+  fotos/benfica-rui-costa.png, cropped / zugeschnitten
+  Author / Urheber: Sport Lisboa e Benfica
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Rui_Costa_2019.png
+
+Serdal Adalı (Beşiktaş)
+  fotos/besiktas-serdal-adali.png, cropped / zugeschnitten
+  Author / Urheber: Zafer
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Serdal_Adal%C4%B1_20241230_(5)_(cropped).jpg
+
+Juan Román Riquelme (Boca Juniors)
+  fotos/boca-juniors-juan-roman-riquelme.png, cropped / zugeschnitten
+  Author / Urheber: Todo Noticias
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Juan_Rom%C3%A1n_Riquelme_-_2019.jpg
+
+Joey Saputo (Bologna)
+  fotos/bologna-joey-saputo.png, cropped / zugeschnitten
+  Author / Urheber: Pietro Luca Cassarino
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Joey_Saputo.jpg
+
+Hans-Joachim Watzke (Borussia Dortmund)
+  fotos/borussia-dortmund-hans-joachim-watzke.png, cropped / zugeschnitten
+  Author / Urheber: Martin Davidsen
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Hans-Joachim_Watzke.jpg
+
+Ole Book (Borussia Dortmund)
+  fotos/borussia-dortmund-ole-book.png, cropped / zugeschnitten
+  Author / Urheber: Aykhan Zayedzadeh
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Nils-Ole_Book_in_October_2026,_match_against_Sabah_02.jpg
+
+Robert Kovač (Borussia Dortmund)
+  fotos/borussia-dortmund-robert-kovac.png, cropped / zugeschnitten
+  Author / Urheber: Helmut S Otto
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Robert_Kovac.jpg
+
+Rainer Bonhof (Borussia Mönchengladbach)
+  fotos/borussia-monchengladbach-rainer-bonhof.png, cropped / zugeschnitten
+  Author / Urheber: Sven Mandel
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:2022128142539_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0096_-_B70I6207.jpg
+
+Bill Foley (Bournemouth)
+  fotos/bournemouth-bill-foley.png, cropped / zugeschnitten
+  Author / Urheber: U.S. Army Photos by Eric Bartelt/USMA PAO
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Vegas_Goldens_Knights_Bring_the_Stanley_Cup_to_West_Point_(53486672358)_(cropped).jpg
+
+Marco Kurth (Bournemouth)
+  fotos/bournemouth-marco-kurth.png, cropped / zugeschnitten
+  Author / Urheber: Perchybits
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Marco_Kurth.png
+
+Damien Duff (Brentford)
+  fotos/brentford-damien-duff.png, cropped / zugeschnitten
+  Author / Urheber: Irish Football Fan TV
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Damien_Duff_2025.png
+
+Grégory Lorenzi (Brest)
+  fotos/brest-gregory-lorenzi.png, cropped / zugeschnitten
+  Author / Urheber: Laymovis87
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Gr%C3%A9gory_Lorenzi.jpg
+
+Julien Lachuer (Brest)
+  fotos/brest-julien-lachuer.png, cropped / zugeschnitten
+  Author / Urheber: Supporterhéninois
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:RC_Lens_-_Stade_brestois_(04-12-2018)_1.jpg
+
+Jonas Scheuermann (Brighton & Hove Albion)
+  fotos/brighton-hove-albion-jonas-scheuermann.png, cropped / zugeschnitten
+  Author / Urheber: Timmy96
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Jonas_Scheuermann_24012026_(1).jpg
+
+Tony Bloom (Brighton & Hove Albion)
+  fotos/brighton-hove-albion-tony-bloom.png, cropped / zugeschnitten
+  Author / Urheber: Photos by flipchip / LasVegasVegas.com
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Tony_bloom.jpg
+
+Tommaso Giulini (Cagliari)
+  fotos/cagliari-tommaso-giulini.png, cropped / zugeschnitten
+  Author / Urheber: Sandrino 14
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Tommaso_Giulini_2022_(cropped).jpg
+
+Shaun Maloney (Celtic)
+  fotos/celtic-shaun-maloney.png, cropped / zugeschnitten
+  Author / Urheber: Alasdair Middleton from Rothesay, Scotland
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Shaun_Maloney_-_Nov2010.jpg
+
+Todd Boehly (Chelsea)
+  fotos/chelsea-todd-boehly.png, cropped / zugeschnitten
+  Author / Urheber: Eric van den Brulle
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Todd_Boehly_Autumn_2024.jpg
+
+Bart Verhaeghe (Club Brugge)
+  fotos/club-brugge-bart-verhaeghe.png, cropped / zugeschnitten
+  Author / Urheber: Ann De Kelver
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Bart_Verhaeghe_(cropped).jpg
+
+Joseph Akpala (Club Brugge)
+  fotos/club-brugge-joseph-akpala.png, cropped / zugeschnitten
+  Author / Urheber: Mooi is de wereld
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Joseph_Akpala_(17_juli_2012).JPG
+
+Siebe Blondelle (Club Brugge)
+  fotos/club-brugge-siebe-blondelle.png, cropped / zugeschnitten
+  Author / Urheber: KAS Eupen fan
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Eupen-rupel_boom_7.jpg
+
+Dean Austin (Coventry City)
+  fotos/coventry-city-dean-austin.png, cropped / zugeschnitten
+  Author / Urheber: Franziska
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Dean_Austin_2015.jpg
+
+Zvonimir Boban (Dinamo Zagreb)
+  fotos/dinamo-zagreb-zvonimir-boban.png, cropped / zugeschnitten
+  Author / Urheber: Kremlin.ru
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Zvonimir_Boban_in_2018.jpg
+
+Marco Hartmann (Dynamo Dresden)
+  fotos/dynamo-dresden-marco-hartmann.png, cropped / zugeschnitten
+  Author / Urheber: Northside
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Hartmann_Marco_Dresden_17-18_WP.jpg
+
+Sören Gonther (Dynamo Dresden)
+  fotos/dynamo-dresden-soren-gonther.png, cropped / zugeschnitten
+  Author / Urheber: Sandro Halank, Wikimedia Commons, CC-BY-SA 3.0
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:2017-08-11_TuS_Koblenz_vs._SG_Dynamo_Dresden_(DFB-Pokal)_by_Sandro_Halank%E2%80%93022.jpg
+
+Stefan Kulovits (Eintracht Braunschweig)
+  fotos/eintracht-braunschweig-stefan-kulovits.png, cropped / zugeschnitten
+  Author / Urheber: Steindy
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:SV_Mattersburg_vs._SK_Rapid_Wien_2013018_(33).jpg
+
+Markus Krösche (Eintracht Frankfurt)
+  fotos/eintracht-frankfurt-markus-krosche.png, cropped / zugeschnitten
+  Author / Urheber: Fuguito
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Markus-Kroesche-2015-08.jpg
+
+Alan Irvine (Everton)
+  fotos/everton-alan-irvine.png, cropped / zugeschnitten
+  Author / Urheber: https://www.flickr.com/photos/alanodonohoe/
+  Licence / Lizenz: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Alan_Irvine_1.png
+
+Claus Steinlein (FC Midtjylland)
+  fotos/fc-midtjylland-claus-steinlein.png, cropped / zugeschnitten
+  Author / Urheber: Lars Schmidt
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Claus_Steinlein_20110611.jpg
+
+André Villas-Boas (FC Porto)
+  fotos/fc-porto-andre-villas-boas.png, cropped / zugeschnitten
+  Author / Urheber: Web Summit
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:2023_-_Stage_3_ENZ_2128_(53331827395)_(cropped).jpg
+
+Oke Göttlich (FC St. Pauli)
+  fotos/fc-st-pauli-oke-gottlich.png, cropped / zugeschnitten
+  Author / Urheber: re:publica
+  Licence / Lizenz: CC BY-SA 3.0 de - https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Oke_G%C3%B6ttlich_-_re-publica_2013.jpg
+
+Peter Németh (FC St. Pauli)
+  fotos/fc-st-pauli-peter-nemeth.png, cropped / zugeschnitten
+  Author / Urheber: Lanthan2003
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:2025-04-23_-_FC_St_Pauli_-_Alexander_Blessin_-_Peter_N%C3%A9meth.jpg
+
+Dominique Scholten (FC Twente)
+  fotos/fc-twente-dominique-scholten.png, cropped / zugeschnitten
+  Author / Urheber: Hans Reefman
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Dominique_Scholten.JPG
+
+Erik ten Hag (FC Twente)
+  fotos/fc-twente-erik-ten-hag.png, cropped / zugeschnitten
+  Author / Urheber: ТОВ "Динамоманія"
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg
+
+Jeffrey de Visscher (FC Twente)
+  fotos/fc-twente-jeffrey-de-visscher.png, cropped / zugeschnitten
+  Author / Urheber: Hans Reefman
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Jeffrey_de_visscher.jpg
+
+Aziz Yıldırım (Fenerbahçe)
+  fotos/fenerbahce-aziz-yildirim.png, cropped / zugeschnitten
+  Author / Urheber: User:Zafer
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Aziz_Y%C4%B1ld%C4%B1r%C4%B1m_20261203_(3)_(cropped).JPG
+
+Maurizio Stirpe (Frosinone)
+  fotos/frosinone-maurizio-stirpe.png, cropped / zugeschnitten
+  Author / Urheber: Luca Lisi
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Maurizio_stirpe_presidente_frosinone_calcio.jpeg
+
+Shahid Khan (Fulham)
+  fotos/fulham-shahid-khan.png, cropped / zugeschnitten
+  Author / Urheber: Keith Allison
+  Licence / Lizenz: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Shahid_Khan_2015.jpg
+
+Tony Khan (Fulham)
+  fotos/fulham-tony-khan.png, cropped / zugeschnitten
+  Author / Urheber: Collision Conf
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Tony_Khan_June_2022_(cropped).jpg
+
+Dursun Özbek (Galatasaray)
+  fotos/galatasaray-dursun-ozbek.png, cropped / zugeschnitten
+  Author / Urheber: User:Zafer
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Dursun_%C3%96zbek_20260926_(1).JPG
+
+Guillermo Giacomazzi (Genoa)
+  fotos/genoa-guillermo-giacomazzi.png, cropped / zugeschnitten
+  Author / Urheber: Original: Lecce2013 / Derivative work: Danyele
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Guillermo_Giacomazzi.jpg
+
+Ángel Torres (Getafe)
+  fotos/getafe-angel-torres.png, cropped / zugeschnitten
+  Author / Urheber: cristina cifuentes
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:%C3%81ngel_Torres_S%C3%A1nchez_en_un_partido_de_Liga_entre_el_Getafe_y_el_Legan%C3%A9s_(4_de_febrero_de_2018).jpg
+
+Delfí Geli (Girona FC)
+  fotos/girona-fc-delfi-geli.png, cropped / zugeschnitten
+  Author / Urheber: Jmsolerb
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Delfi_Geli_presidente_Girona_FC.jpg
+
+Volker Heißmann (Greuther Fürth)
+  fotos/greuther-furth-volker-heismann.png, cropped / zugeschnitten
+  Author / Urheber: Kasa Fue
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Volker_Heissmann_Okt_2026_6.jpg
+
+Kathleen Krüger (Hamburger SV)
+  fotos/hamburger-sv-kathleen-kruger.png, cropped / zugeschnitten
+  Author / Urheber: Sven Mandel
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Kathleen_Kr%C3%BCger_2019.jpg
+
+Andre Mijatović (Hertha BSC)
+  fotos/hertha-bsc-andre-mijatovic.png, cropped / zugeschnitten
+  Author / Urheber: User:Amy.Leonie
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:ANDRE_MIJATOVIC2011.JPG
+
+Dirk Bremser (Holstein Kiel)
+  fotos/holstein-kiel-dirk-bremser.png, cropped / zugeschnitten
+  Author / Urheber: Lanthan2003
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:2025-03-05_Dirk_Bremser_Holstein_Kiel_pic1.jpg
+
+Acun Ilıcalı (Hull City)
+  fotos/hull-city-acun-ilicali.png, cropped / zugeschnitten
+  Author / Urheber: Serkan Yakın and https://www.sekoloji.com/detay/
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:AcunIl%C4%B1cal%C4%B1.jpg
+
+David Beckham (Inter Miami)
+  fotos/inter-miami-david-beckham.png, cropped / zugeschnitten
+  Author / Urheber: Soccer Aid for Unicef
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped).jpg
+
+Giuseppe Marotta (Inter Milan)
+  fotos/inter-milan-giuseppe-marotta.png, cropped / zugeschnitten
+  Author / Urheber: Moxmarco
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Giuseppe_Marotta_a_Varese.png
+
+Göksel Gümüşdağ (Istanbul Başakşehir FK)
+  fotos/istanbul-basaksehir-fk-goksel-gumusdag.png, cropped / zugeschnitten
+  Author / Urheber: beIN SPORTS Türkiye
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:G%C3%B6ksel_G%C3%BCm%C3%BC%C5%9Fda%C4%9F.jpg
+
+Marco Domenichini (Juventus)
+  fotos/juventus-marco-domenichini.png, cropped / zugeschnitten
+  Author / Urheber: MichaelEmilio
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(cropped).jpg
+
+Claudio Lotito (Lazio)
+  fotos/lazio-claudio-lotito.png, cropped / zugeschnitten
+  Author / Urheber: Senato Italiano
+  Licence / Lizenz: CC BY 3.0 it - https://creativecommons.org/licenses/by/3.0/it/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Claudio_Lotito_datisenato.jpeg
+
+Bryan Bergougnoux (Le Havre)
+  fotos/le-havre-bryan-bergougnoux.png, cropped / zugeschnitten
+  Author / Urheber: Wiki4MB4Life
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Bryan_Bergougnoux.jpg
+
+Grégory Proment (Le Havre)
+  fotos/le-havre-gregory-proment.png, cropped / zugeschnitten
+  Author / Urheber: S. Plaine
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:SM_Caen_B_-_Stade_rennais_B_20150913_-_Gr%C3%A9gory_Proment.JPG
+
+Jeff Luhnow (Le Havre)
+  fotos/le-havre-jeff-luhnow.png, cropped / zugeschnitten
+  Author / Urheber: EricEnfermero
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Jeff_Luhnow_at_Union_Station_in_August_2014.jpg
+
+Éric Sikora (Lens)
+  fotos/lens-eric-sikora.png, cropped / zugeschnitten
+  Author / Urheber: File:Sikora 13-06-13.jpg : Supporterhéninois derivative work: Aga
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:%C3%89ric_Sikora_en_2013.jpg
+
+Joseph Oughourlian (Lens)
+  fotos/lens-joseph-oughourlian.png, cropped / zugeschnitten
+  Author / Urheber: Supporterhéninois
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:RC_Lens_-_US_Orl%C3%A9ans_(17-05-2019)_69.jpg
+
+Tom Werner (Liverpool)
+  fotos/liverpool-tom-werner.png, cropped / zugeschnitten
+  Author / Urheber: Office of Governor Deval Patrick of Massachusetts
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:2007-10-31_sox_champs_03web_(1).jpg
+
+Laurent Koscielny (Lorient)
+  fotos/lorient-laurent-koscielny.png, cropped / zugeschnitten
+  Author / Urheber: Кирилл Венедиктов
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Laurent_Koscielny_-_France_-_2018.jpg
+
+Loïc Féry (Lorient)
+  fotos/lorient-loic-fery.png, cropped / zugeschnitten
+  Author / Urheber: User Kermaguer on Flickr : https://www.flickr.com/photos/39839693@N04/
+  Licence / Lizenz: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Loic_Fery_au_stade_du_Mousoir.jpg
+
+Michele Kang (Lyon)
+  fotos/lyon-michele-kang.png, cropped / zugeschnitten
+  Author / Urheber: U.S. Air Force photo by Eric Dietrich
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Michelle_Kang_220917-F-LE393-0304.jpg
+
+Christian Heidel (Mainz 05)
+  fotos/mainz-05-christian-heidel.png, cropped / zugeschnitten
+  Author / Urheber: Karsten Rabas
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:S04_Vorstand_392.jpg
+
+Ferran Soriano (Manchester City)
+  fotos/manchester-city-ferran-soriano.png, cropped / zugeschnitten
+  Author / Urheber: Jr155
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Soriano.JPG
+
+Hugo Viana (Manchester City)
+  fotos/manchester-city-hugo-viana.png, cropped / zugeschnitten
+  Author / Urheber: Roger Gorączniak
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Hugo_Viana.jpg
+
+Khaldoon Al Mubarak (Manchester City)
+  fotos/manchester-city-khaldoon-al-mubarak.png, cropped / zugeschnitten
+  Author / Urheber: The White House
+  Licence / Lizenz: Public domain
+  Original: https://commons.wikimedia.org/wiki/File:Khaldoon_Al_Mubarak_-_The_White_House_-_54410779860_(cropped).jpg
+
+Stéphane Richard (Marseille)
+  fotos/marseille-stephane-richard.png, cropped / zugeschnitten
+  Author / Urheber: Guillaume Paumier
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:St%C3%A9phane_Richard_at_the_37th_G8_Summit_in_Deauville_003.jpg
+
+Dmitry Rybolovlev (Monaco)
+  fotos/monaco-dmitry-rybolovlev.png, cropped / zugeschnitten
+  Author / Urheber: Francknataf
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:DmitryRybolovlev1.JPG
+
+Laurent Nicollin (Montpellier HSC)
+  fotos/montpellier-hsc-laurent-nicollin.png, cropped / zugeschnitten
+  Author / Urheber: Nicollin34
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Laurent_Nicollin.jpg
+
+Pedro Obiang (Monza)
+  fotos/monza-pedro-obiang.png, cropped / zugeschnitten
+  Author / Urheber: Egghead06
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Obiang_West_Ham_2015.jpg
+
+Aurelio De Laurentiis (Napoli)
+  fotos/napoli-aurelio-de-laurentiis.png, cropped / zugeschnitten
+  Author / Urheber: Mireastar95
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Aurelio_De_Laurentiis.jpg
+
+Marco Landucci (Napoli)
+  fotos/napoli-marco-landucci.png, cropped / zugeschnitten
+  Author / Urheber: goatling
+  Licence / Lizenz: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Marco_Landucci_(cropped).jpg
+
+Alexander Hauser (Newcastle United)
+  fotos/newcastle-united-alexander-hauser.png, cropped / zugeschnitten
+  Author / Urheber: Steindy
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:SC_Wiener_Neustadt_vs._FC_Wacker_Innsbruck_2016-04-11_(053).jpg
+
+Steve Harper (Newcastle United)
+  fotos/newcastle-united-steve-harper.png, cropped / zugeschnitten
+  Author / Urheber: https://www.flickr.com/photos/mickyb59/
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Steve_Harper_v_Ipswich.jpg
+
+Yasir Al-Rumayyan (Newcastle United)
+  fotos/newcastle-united-yasir-al-rumayyan.png, cropped / zugeschnitten
+  Author / Urheber: Bryan Berlin
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Yasir_Al-Rumayyan_Argentina_v_Spain_19_July_2026-285.jpg
+
+Julien Sablé (Nice)
+  fotos/nice-julien-sable.png, cropped / zugeschnitten
+  Author / Urheber: Supporterhéninois
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Lens_-_Saint-Etienne_(03-10-2020)_42.jpg
+
+Leila Pereira (Palmeiras)
+  fotos/palmeiras-leila-pereira.png, cropped / zugeschnitten
+  Author / Urheber: Jefferson Rudy/Agência Senado
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Leila_Pereira_-_CPI_da_Manipula%C3%A7%C3%A3o_de_Jogos_e_Apostas_Esportivas_(cropped).jpg
+
+Ivan Savvidis (PAOK Thessaloniki)
+  fotos/paok-thessaloniki-ivan-savvidis.png, cropped / zugeschnitten
+  Author / Urheber: Kremlin.ru
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Council_for_Interethnic_Relations_(2026-11-03)_15.jpg
+
+Nasser Al-Khelaifi (Paris Saint-Germain)
+  fotos/paris-saint-germain-nasser-al-khelaifi.png, cropped / zugeschnitten
+  Author / Urheber: Aisha sahukar
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Nasser_Al-Khelaifi.jpg
+
+Kyle Krause (Parma)
+  fotos/parma-kyle-krause.png, cropped / zugeschnitten
+  Author / Urheber: Città di Parma
+  Licence / Lizenz: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Kyle_Krause_(Parma,_April_2021)_(cropped).jpg
+
+Damien Comolli (Pisa Sporting Club)
+  fotos/pisa-sporting-club-damien-comolli.png, cropped / zugeschnitten
+  Author / Urheber: Web Summit
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Damien_Comolli_Web_Summit_(cropped).jpg
+
+Earnie Stewart (PSV Eindhoven)
+  fotos/psv-eindhoven-earnie-stewart.png, cropped / zugeschnitten
+  Author / Urheber: Hans Reefman
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Earnest_stewart-1772637669.JPG
+
+Rob Maas (PSV Eindhoven)
+  fotos/psv-eindhoven-rob-maas.png, cropped / zugeschnitten
+  Author / Urheber: Conceited 2
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Rob_Maas_28062015.png
+
+Raúl Martín Presa (Rayo Vallecano)
+  fotos/rayo-vallecano-raul-martin-presa.png, cropped / zugeschnitten
+  Author / Urheber: Diario de Madrid
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Mart%C3%ADn_Presa_en_2017.jpg
+
+Florentino Pérez (Real Madrid)
+  fotos/real-madrid-florentino-perez.png, cropped / zugeschnitten
+  Author / Urheber: Barcex
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Florentino_P%C3%A9rez_-_240422_194826_(cropped).jpg
+
+Ömer Toprak (Real Sociedad)
+  fotos/real-sociedad-omer-toprak.png, cropped / zugeschnitten
+  Author / Urheber: Reto Stauffer
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Toprak170727.jpg
+
+Massimo Margiotta (Roma)
+  fotos/roma-massimo-margiotta.png, cropped / zugeschnitten
+  Author / Urheber: Pottercomuneo
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Massimo_Margiotta.jpg
+
+Youri Mulder (Schalke 04)
+  fotos/schalke-04-youri-mulder.png, cropped / zugeschnitten
+  Author / Urheber: DWDD
+  Licence / Lizenz: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Youri_Mulder_(2017).jpg
+
+Darijo Srna (Shakhtar Donetsk)
+  fotos/shakhtar-donetsk-darijo-srna.png, cropped / zugeschnitten
+  Author / Urheber: ТОВ "Динамоманія"
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:%D0%94%D0%B0%D1%80%D1%96%D0%B9%D0%BE_%D0%A1%D1%80%D0%BD%D0%B0._27_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2024_%E2%80%94_id1568632_(cropped).jpg
+
+Laurent Lairy (Stade Lavallois)
+  fotos/stade-lavallois-laurent-lairy.png, cropped / zugeschnitten
+  Author / Urheber: Nicolas Geslin
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Laurent_Lairy.jpg
+
+Marc Keller (Strasbourg)
+  fotos/strasbourg-marc-keller.png, cropped / zugeschnitten
+  Author / Urheber: Xaviyeah
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Marc_Keller_au_local_des_supporters_du_Racing_Club_de_Strasbourg_en_2017.jpg
+
+Martin Djetou (Strasbourg)
+  fotos/strasbourg-martin-djetou.png, cropped / zugeschnitten
+  Author / Urheber: Nicoleon
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Martin_Djetou_en_2018_(cropped).jpg
+
+Alessandro Barcherini (Sunderland)
+  fotos/sunderland-alessandro-barcherini.png, cropped / zugeschnitten
+  Author / Urheber: Timmy96
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Alessandro_Barcherini_05092026_(2).jpg
+
+Florent Ghisolfi (Sunderland)
+  fotos/sunderland-florent-ghisolfi.png, cropped / zugeschnitten
+  Author / Urheber: Supporterhéninois
+  Licence / Lizenz: CC0 - http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Original: https://commons.wikimedia.org/wiki/File:Entra%C3%AEnement_RC_Lens_-_3_juillet_2020_66.jpg
+
+Mike Frantz (SV Elversberg)
+  fotos/sv-elversberg-mike-frantz.png, cropped / zugeschnitten
+  Author / Urheber: James Steakley
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Mike_Frantz.jpg
+
+Dominik Deutschl (TSG Hoffenheim)
+  fotos/tsg-hoffenheim-dominik-deutschl.png, cropped / zugeschnitten
+  Author / Urheber: XaviYuahanda
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Kapfenberger_SV_vs_Wolfsberger_AC_(22).jpg
+
+Dirk Zingler (Union Berlin)
+  fotos/union-berlin-dirk-zingler.png, cropped / zugeschnitten
+  Author / Urheber: Lear 21
+  Licence / Lizenz: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+  Original: https://commons.wikimedia.org/wiki/File:DirkZingler_06.jpg
+
+Kiat Lim (Valencia)
+  fotos/valencia-kiat-lim.png, cropped / zugeschnitten
+  Author / Urheber: Sparky0910
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Kiat_Lim_at_Shaping_Hearts_Awards.jpg
+
+Fabian Wohlgemuth (VfB Stuttgart)
+  fotos/vfb-stuttgart-fabian-wohlgemuth.png, cropped / zugeschnitten
+  Author / Urheber: Joneedhelp
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Fabian_Wohlgemuth_(cropped).jpg
+
+Marc-André Kruska (VfL Bochum)
+  fotos/vfl-bochum-marc-andre-kruska.png, cropped / zugeschnitten
+  Author / Urheber: Northside
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Kruska,_Marc-Andr%C3%A9_CB_09-10_WP.JPG
+
+Jérôme Polenz (VfL Wolfsburg)
+  fotos/vfl-wolfsburg-jerome-polenz.png, cropped / zugeschnitten
+  Author / Urheber: Eric Berry aka Efcso
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Jerome_Polenz_WSW.jpg
+
+Pirmin Schwegler (VfL Wolfsburg)
+  fotos/vfl-wolfsburg-pirmin-schwegler.png, cropped / zugeschnitten
+  Author / Urheber: xtranews.de
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Pirmin_Schwegler_2012_(cropped).jpg
+
+Adrián López (Villarreal)
+  fotos/villarreal-adrian-lopez.png, cropped / zugeschnitten
+  Author / Urheber: henrikalexandersen
+  Licence / Lizenz: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+  Original: https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_L%C3%B3pez_U21_in_2011.jpg
+
+Hubertus Hess-Grunewald (Werder Bremen)
+  fotos/werder-bremen-hubertus-hess-grunewald.png, cropped / zugeschnitten
+  Author / Urheber: Mozamaniac
+  Licence / Lizenz: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+  Original: https://commons.wikimedia.org/wiki/File:Hubertus_Hess-Grunewald_(2026).jpg
+
+Rob McElhenney (Wrexham AFC)
+  fotos/wrexham-afc-rob-mcelhenney.png, cropped / zugeschnitten
+  Author / Urheber: Gage Skidmore
+  Licence / Lizenz: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0
+  Original: https://commons.wikimedia.org/wiki/File:Rob_McElhenney_by_Gage_Skidmore.jpg
