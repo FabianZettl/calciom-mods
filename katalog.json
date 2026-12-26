@@ -935,7 +935,7 @@
    "art": "ranglisten",
    "gruppe": "competitions",
    "pflicht": true,
-   "version": "1.0.2",
+   "version": "1.0.3",
    "autor": "Fabian Zettl",
    "lizenz": "Private use only. Facts from public sources (kassiesa.net after UEFA, Wikipedia, FIFA, footballdatabase.com), no game files.",
    "lizenz_de": "Nur zum privaten Gebrauch. Fakten aus öffentlichen Quellen (kassiesa.net nach UEFA, Wikipedia, FIFA, footballdatabase.com), keine Spieldateien.",
@@ -944,12 +944,12 @@
    "beschreibung_de": "UEFA-Länder- und Vereinswertung je Saison seit 2022/23, Klub-Weltrangliste, FIFA-Weltrangliste, die echten Europapokal-Teilnehmer und Nations-League-Gruppen 2026/27.",
    "hinweis": "Fully effective from CalcioM 1.0 on. Groups, participants and FIFA points apply to new careers, the UEFA coefficients to running ones too. The club world ranking (as of 1 Dec 2026) is a provider's, not an official one. Names belong to their owners.",
    "hinweis_de": "Voll wirksam ab CalcioM 1.0. Gruppen, Teilnehmer und FIFA-Punkte gelten für neue Karrieren, die UEFA-Wertungen auch für laufende. Die Klub-Weltrangliste (Stand 1.12.2026) ist die eines Anbieters, keine amtliche. Namen gehören ihren Inhabern.",
-   "groesse": 45392,
+   "groesse": 45462,
    "dateien": [
     {
      "pfad": "calciom-paket.toml",
      "groesse": 1430,
-     "sha256": "9bbf7f9a9bab701a56b5e5c9a3df4230246bb64fca11d60e1d49e5365b3363a8"
+     "sha256": "72ca4f0b203a6d07608025b3d21d56971477a868d2edd710b6930d8100e38e59"
     },
     {
      "pfad": "regeln/nationalwettbewerbe.toml",
@@ -958,8 +958,8 @@
     },
     {
      "pfad": "regeln/uefa.toml",
-     "groesse": 38634,
-     "sha256": "9213f6d6df75cebcd3628dbcdcb9494a3b4c57f75b951b931b4d576c24732aa2"
+     "groesse": 38704,
+     "sha256": "0366b7274fc375bfb08bcb49ecfd8d36cc4395429e3f6e0d53c6c8792bd35a54"
     }
    ]
   },

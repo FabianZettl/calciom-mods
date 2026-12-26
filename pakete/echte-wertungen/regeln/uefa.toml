@@ -123,8 +123,8 @@
 [teilnehmer]
 saison = 2026
 cl = ["Paris Saint-Germain", "Bayern München", "Real Madrid CF", "Liverpool FC", "Inter Milan", "Manchester City", "Arsenal FC", "FC Barcelona", "Atlético Madrid", "Borussia Dortmund", "AS Roma", "Sporting CP", "Aston Villa FC", "FC Porto", "Manchester United", "Club Brugge KV", "Real Betis", "PSV Eindhoven", "Feyenoord Rotterdam", "LOSC Lille", "FK Bodø/Glimt", "SSC Napoli", "RB Leipzig", "Villarreal CF", "Fenerbahçe SK", "Shakhtar Donetsk", "Galatasaray SK", "Slavia Prague", "Slovan Bratislava", "VfB Stuttgart", "AEK Athens", "LASK Linz", "Como 1907", "RC Lens", "Viking FK", "Sabah FK"]
-el = ["Bayer 04 Leverkusen", "SL Benfica", "Juventus FC", "AC Milan", "Olympique Lyonnais", "AZ Alkmaar", "Olympiakos Piraeus", "Real Sociedad", "Olympique Marseille", "Ferencváros TC", "FC Viktoria Plzeň", "Union Saint Gilloise", "GNK Dinamo Zagreb", "FC Red Bull Salzburg", "Celtic FC", "AC Sparta Prague", "Stade Rennais FC", "RSC Anderlecht", "SK Sturm Graz", "Lech Poznan", "Crystal Palace FC", "AFC Bournemouth", "Sunderland AFC", "NK Celje", "Jagiellonia Bialystok", "Omonia Nicosia", "Celta de Vigo", "TSG 1899 Hoffenheim", "Beşiktaş JK", "Torreense", "Hapoel Be'er-Sheva", "NEC Nijmegen", "OFI Crete", "Lillestrøm SK", "Levski Sofia", "Ararat-Armenia Yerevan"]
-uecl = ["Atalanta BC", "Sporting Braga", "Ajax Amsterdam", "SC Freiburg", "AS Monaco", "FC København", "FC Midtjylland", "FK Crvena Zvezda", "KAA Gent", "Panathinaikos FC", "Pafos FC", "Brighton & Hove Albion", "FC Lugano", "Getafe CF", "Kuopion Palloseura", "FC Twente", "Lincoln Red Imps FC", "FK Borac Banja Luka", "Sint-Truiden VV", "SK Brann", "Heart of Midlothian", "Qaırat Almaty", "Trabzonspor", "U Craiova 1948 CS", "Riga FC", "HNK Hajduk Split", "FK Jablonec", "FC Nordsjælland", "Aarhus GF", "FC Thun", "CSKA 1948 Sofia", "FK Kauno Žalgiris", "Mjällby AIF", "Iberia 1999 Tbilisi", "KF Egnatia"]
+el = ["Bayer 04 Leverkusen", "SL Benfica", "Juventus FC", "AC Milan", "Olympique Lyonnais", "AZ Alkmaar", "Olympiakos Piraeus", "Real Sociedad", "Olympique Marseille", "Ferencváros TC", "FC Viktoria Plzeň", "Union Saint Gilloise", "GNK Dinamo Zagreb", "RB Salzburg", "Celtic FC", "AC Sparta Prague", "Stade Rennais FC", "RSC Anderlecht", "SK Sturm Graz", "Lech Poznan", "Crystal Palace FC", "AFC Bournemouth", "Sunderland AFC", "NK Celje", "Jagiellonia Bialystok", "Omonia Nicosia", "Celta de Vigo", "TSG 1899 Hoffenheim", "Beşiktaş JK", "Torreense", "Hapoel Be'er-Sheva", "NEC Nijmegen", "OFI Crete", "Lillestrøm SK", "Levski Sofia", "Ararat-Armenia Yerevan"]
+uecl = ["Atalanta BC", "Sporting Braga", "Ajax Amsterdam", "SC Freiburg", "AS Monaco", "FC København", "FC Midtjylland", "FK Crvena Zvezda", "KAA Gent", "Panathinaikos FC", "Pafos FC", "Brighton & Hove Albion", "FC Lugano", "Getafe CF", "Kuopion Palloseura", "FC Twente", "Lincoln Red Imps FC", "FK Borac Banja Luka", "Sint-Truiden VV", "SK Brann", "Heart of Midlothian", "Qaırat Almaty", "Trabzonspor", "U Craiova 1948 CS", "Riga FC", "HNK Hajduk Split", "FK Jablonec", "FC Nordsjælland", "Aarhus GF", "FC Thun", "CSKA Sofia", "FK Kauno Žalgiris", "Mjällby AIF", "Iberia 1999 Tbilisi", "KF Egnatia", "Inter Club d'Escaldes"]
 
 # Vereine: Punkte je Saison wie oben (uefa), Punkte der Klub-Weltrangliste (welt).
 
@@ -1507,7 +1507,6 @@ uefa = [1.5, 0.0, 2.0, 0.0]
 [[klub]]
 name = "CSKA 1948 Sofia"
 land = "Bulgarien"
-auch = ["CSKA Sofia"]
 uefa = [0.0, 1.5, 2.0, 0.0]
 
 [[klub]]
@@ -2205,12 +2204,9 @@ id = 1907
 welt = 1629.0
 
 [[klub]]
-name = "FC Red Bull Salzburg"
-land = "Österreich"
-
-[[klub]]
 name = "FC Thun"
 land = "Schweiz"
+auch = ["FC Thun Berner Oberland"]
 
 [[klub]]
 name = "FK Jablonec"
@@ -2244,3 +2240,11 @@ id = 5194
 [[klub]]
 name = "Torreense"
 land = "Portugal"
+
+[[klub]]
+name = "CSKA Sofia"
+land = "Bulgarien"
+
+[[klub]]
+name = "Inter Club d'Escaldes"
+land = "Andorra"
