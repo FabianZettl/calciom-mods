@@ -1,0 +1,6558 @@
+{
+ "schema": 1,
+ "as_of": "2026-12-29",
+ "simulation_notice": {
+  "de": "Alle Werte und Vorlieben unter simulation_profile sind für CalcioM erfundene Spielwerte. Sie sind keine Bewertung und keine Aussage der realen Personen.",
+  "en": "All values and preferences under simulation_profile are invented game values for CalcioM. They are not ratings of, or statements by, the real people."
+ },
+ "directors": [
+  {
+   "director_id": "sd_0001",
+   "name": "Andrea Berta",
+   "nationality": "ITA",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Parma",
+     "role": "sporting_director",
+     "from": 2007,
+     "to": 2009
+    },
+    {
+     "club": "Genoa",
+     "role": "sporting_director",
+     "from": 2009,
+     "to": 2012
+    },
+    {
+     "club": "Atlético Madrid",
+     "role": "sporting_director",
+     "from": 2013,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Andrea_Berta"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     22,
+     29
+    ],
+    "preferred_markets": [
+     "ESP",
+     "ITA",
+     "FRA",
+     "ENG",
+     "POR",
+     "ARG"
+    ],
+    "wanted_types": [
+     "physical",
+     "disciplined",
+     "leader",
+     "proven"
+    ],
+    "unwanted_types": [
+     "passive",
+     "low_work_rate"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 13,
+     "youth_focus": 9,
+     "experience_focus": 16,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 18,
+     "risk_appetite": 11,
+     "squad_planning": 17,
+     "assertiveness": 17,
+     "loyalty": 13,
+     "ambition": 17
+    }
+   }
+  },
+  {
+   "director_id": "sd_0002",
+   "name": "Hugo Viana",
+   "nationality": "POR",
+   "birth_year": 1983,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Belenenses",
+     "role": "director_of_football",
+     "from": 2017,
+     "to": 2017
+    },
+    {
+     "club": "Sporting CP",
+     "role": "director_of_football",
+     "from": 2018,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Hugo_Viana"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "ESP",
+     "ARG",
+     "FRA",
+     "NED"
+    ],
+    "wanted_types": [
+     "technical",
+     "high_potential",
+     "versatile"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 14,
+     "youth_focus": 15,
+     "experience_focus": 10,
+     "market_knowledge": 17,
+     "network": 17,
+     "negotiation": 16,
+     "risk_appetite": 13,
+     "squad_planning": 17,
+     "assertiveness": 14,
+     "loyalty": 14,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0003",
+   "name": "Julian Ward",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Liverpool",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://www.liverpoolfc.com/news/julian-ward-appointed-lfc-sporting-director"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "POR",
+     "ESP",
+     "BRA",
+     "NED",
+     "ENG",
+     "FRA"
+    ],
+    "wanted_types": [
+     "analytic_fit",
+     "high_potential",
+     "character"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "disruptive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 17,
+     "youth_focus": 15,
+     "experience_focus": 9,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 14,
+     "risk_appetite": 11,
+     "squad_planning": 16,
+     "assertiveness": 13,
+     "loyalty": 15,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0004",
+   "name": "Phil Giles",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     25
+    ],
+    "preferred_markets": [
+     "DEN",
+     "FRA",
+     "GER",
+     "NED",
+     "NOR",
+     "BEL",
+     "ENG"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "analytic_fit",
+     "resale"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 20,
+     "youth_focus": 14,
+     "experience_focus": 6,
+     "market_knowledge": 17,
+     "network": 13,
+     "negotiation": 17,
+     "risk_appetite": 14,
+     "squad_planning": 17,
+     "assertiveness": 14,
+     "loyalty": 17,
+     "ambition": 10
+    }
+   }
+  },
+  {
+   "director_id": "sd_0005",
+   "name": "Tiago Pinto",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "POR",
+     "ITA",
+     "BRA",
+     "FRA",
+     "ESP",
+     "ARG"
+    ],
+    "wanted_types": [
+     "versatile",
+     "technical",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 14,
+     "youth_focus": 14,
+     "experience_focus": 10,
+     "market_knowledge": 17,
+     "network": 17,
+     "negotiation": 16,
+     "risk_appetite": 12,
+     "squad_planning": 16,
+     "assertiveness": 13,
+     "loyalty": 13,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0006",
+   "name": "Roberto Olabe",
+   "nationality": "ESP",
+   "birth_year": 1967,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Real Unión",
+     "role": "director_of_football",
+     "from": 2011,
+     "to": 2012
+    },
+    {
+     "club": "Real Sociedad",
+     "role": "director_of_football",
+     "from": 2018,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Roberto_Olabe_(footballer,_born_1967)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "ESP",
+     "FRA",
+     "POR",
+     "NED",
+     "JPN",
+     "ARG"
+    ],
+    "wanted_types": [
+     "intelligent",
+     "versatile",
+     "technical"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "disruptive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 14,
+     "youth_focus": 18,
+     "experience_focus": 9,
+     "market_knowledge": 15,
+     "network": 14,
+     "negotiation": 13,
+     "risk_appetite": 11,
+     "squad_planning": 19,
+     "assertiveness": 15,
+     "loyalty": 16,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0007",
+   "name": "Paul Winstanley",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "BRA",
+     "ENG",
+     "FRA",
+     "ARG",
+     "POR",
+     "ECU",
+     "BEL"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "athletic",
+     "resale"
+    ],
+    "unwanted_types": [
+     "declining",
+     "short_term"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 17,
+     "youth_focus": 16,
+     "experience_focus": 4,
+     "market_knowledge": 18,
+     "network": 16,
+     "negotiation": 14,
+     "risk_appetite": 17,
+     "squad_planning": 15,
+     "assertiveness": 13,
+     "loyalty": 14,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0008",
+   "name": "Laurence Stewart",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Chelsea",
+     "role": "sporting_director",
+     "from": null,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://roundtable.io/sports/soccer/premier-league/chelsea/news/chelsea-sporting-director-set-to-leave-club---details-revealed"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ENG",
+     "GER",
+     "BEL",
+     "BRA",
+     "NED"
+    ],
+    "wanted_types": [
+     "athletic",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 18,
+     "youth_focus": 16,
+     "experience_focus": 4,
+     "market_knowledge": 16,
+     "network": 14,
+     "negotiation": 13,
+     "risk_appetite": 15,
+     "squad_planning": 15,
+     "assertiveness": 11,
+     "loyalty": 13,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0009",
+   "name": "Johan Lange",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "DEN",
+     "SWE",
+     "NOR",
+     "ENG",
+     "FRA",
+     "NED",
+     "GER"
+    ],
+    "wanted_types": [
+     "versatile",
+     "adaptable",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "declining"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 17,
+     "youth_focus": 16,
+     "experience_focus": 7,
+     "market_knowledge": 16,
+     "network": 15,
+     "negotiation": 14,
+     "risk_appetite": 11,
+     "squad_planning": 16,
+     "assertiveness": 12,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0010",
+   "name": "Ross Wilson",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     27
+    ],
+    "preferred_markets": [
+     "ENG",
+     "SCO",
+     "FRA",
+     "NED",
+     "GER",
+     "ITA"
+    ],
+    "wanted_types": [
+     "balanced_squad",
+     "versatile",
+     "proven"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "high_wage"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 14,
+     "youth_focus": 14,
+     "experience_focus": 12,
+     "market_knowledge": 15,
+     "network": 15,
+     "negotiation": 15,
+     "risk_appetite": 10,
+     "squad_planning": 18,
+     "assertiveness": 15,
+     "loyalty": 13,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0011",
+   "name": "Florent Ghisolfi",
+   "nationality": "FRA",
+   "birth_year": 1985,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lens",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2022
+    },
+    {
+     "club": "Nice",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2024
+    },
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Florent_Ghisolfi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ITA",
+     "BEL",
+     "SUI",
+     "SEN",
+     "CIV",
+     "ENG"
+    ],
+    "wanted_types": [
+     "athletic",
+     "creative_attacker",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "declining",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 14,
+     "youth_focus": 16,
+     "experience_focus": 8,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 15,
+     "risk_appetite": 15,
+     "squad_planning": 15,
+     "assertiveness": 13,
+     "loyalty": 11,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0012",
+   "name": "Mike Cave",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "BEL",
+     "DEN",
+     "ECU",
+     "PAR",
+     "JPN",
+     "NED",
+     "GER"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "adaptable",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 18,
+     "youth_focus": 16,
+     "experience_focus": 5,
+     "market_knowledge": 17,
+     "network": 13,
+     "negotiation": 14,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 12,
+     "loyalty": 16,
+     "ambition": 10
+    }
+   }
+  },
+  {
+   "director_id": "sd_0013",
+   "name": "Matt Hobbs",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "ENG",
+     "SCO",
+     "FRA",
+     "BEL",
+     "NED",
+     "IRL"
+    ],
+    "wanted_types": [
+     "affordable",
+     "athletic",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "passive"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 13,
+     "youth_focus": 13,
+     "experience_focus": 11,
+     "market_knowledge": 14,
+     "network": 13,
+     "negotiation": 15,
+     "risk_appetite": 11,
+     "squad_planning": 15,
+     "assertiveness": 14,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0014",
+   "name": "Nick Cox",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Manchester United",
+     "role": "academy_director",
+     "from": 2019,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/nick-cox/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     16,
+     21
+    ],
+    "preferred_markets": [
+     "ENG",
+     "IRL",
+     "SCO",
+     "WAL",
+     "NED"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "high_potential",
+     "character"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "high_wage"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 11,
+     "youth_focus": 20,
+     "experience_focus": 5,
+     "market_knowledge": 12,
+     "network": 12,
+     "negotiation": 11,
+     "risk_appetite": 8,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 17,
+     "ambition": 8
+    }
+   }
+  },
+  {
+   "director_id": "sd_0015",
+   "name": "Tony Khan",
+   "nationality": "USA",
+   "birth_year": 1982,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Tony_Khan"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     28
+    ],
+    "preferred_markets": [
+     "ENG",
+     "USA",
+     "FRA",
+     "ESP",
+     "BRA",
+     "GER"
+    ],
+    "wanted_types": [
+     "analytic_fit",
+     "versatile",
+     "resale"
+    ],
+    "unwanted_types": [
+     "passive",
+     "injury_prone"
+    ],
+    "sales_strategy": "case_by_case",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 18,
+     "youth_focus": 11,
+     "experience_focus": 12,
+     "market_knowledge": 14,
+     "network": 14,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 14,
+     "assertiveness": 17,
+     "loyalty": 19,
+     "ambition": 3
+    }
+   }
+  },
+  {
+   "director_id": "sd_0016",
+   "name": "Adam Underwood",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "ENG",
+     "GER",
+     "NED",
+     "SCO",
+     "FRA"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "high_potential",
+     "character"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "disruptive"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 13,
+     "youth_focus": 18,
+     "experience_focus": 9,
+     "market_knowledge": 13,
+     "network": 12,
+     "negotiation": 13,
+     "risk_appetite": 9,
+     "squad_planning": 16,
+     "assertiveness": 13,
+     "loyalty": 17,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0017",
+   "name": "Dmitri Halajko",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "ENG",
+     "IRL",
+     "SCO",
+     "NED",
+     "DEN"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "high_potential",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 14,
+     "youth_focus": 18,
+     "experience_focus": 7,
+     "market_knowledge": 13,
+     "network": 12,
+     "negotiation": 13,
+     "risk_appetite": 10,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 15,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0018",
+   "name": "George Syrianos",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Nottingham Forest",
+     "role": "head_of_recruitment",
+     "from": 2021,
+     "to": 2023
+    },
+    {
+     "club": "Nottingham Forest",
+     "role": "technical_director",
+     "from": 2024,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/george-syrianos/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "BRA",
+     "ENG",
+     "FRA",
+     "GRE",
+     "NGA",
+     "POR"
+    ],
+    "wanted_types": [
+     "physical",
+     "analytic_fit",
+     "athletic"
+    ],
+    "unwanted_types": [
+     "low_work_rate",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 18,
+     "youth_focus": 13,
+     "experience_focus": 10,
+     "market_knowledge": 17,
+     "network": 16,
+     "negotiation": 14,
+     "risk_appetite": 14,
+     "squad_planning": 14,
+     "assertiveness": 12,
+     "loyalty": 14,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0019",
+   "name": "Michael Edwards",
+   "nationality": "ENG",
+   "birth_year": 1979,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Liverpool",
+     "role": "technical_director",
+     "from": 2015,
+     "to": 2016
+    },
+    {
+     "club": "Liverpool",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": 2022
+    },
+    {
+     "club": "Fenway Sports Group",
+     "role": "chief_executive",
+     "from": 2024,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Michael_Edwards_(football_executive)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "ENG",
+     "ITA",
+     "FRA",
+     "POR",
+     "NED"
+    ],
+    "wanted_types": [
+     "analytic_fit",
+     "proven",
+     "resale"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 20,
+     "youth_focus": 13,
+     "experience_focus": 10,
+     "market_knowledge": 18,
+     "network": 15,
+     "negotiation": 20,
+     "risk_appetite": 11,
+     "squad_planning": 19,
+     "assertiveness": 17,
+     "loyalty": 13,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0020",
+   "name": "Edu Gaspar",
+   "nationality": "BRA",
+   "birth_year": 1978,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Corinthians",
+     "role": "director_of_football",
+     "from": 2011,
+     "to": 2016
+    },
+    {
+     "club": "Brazil (NT)",
+     "role": "coordinator",
+     "from": 2016,
+     "to": 2019
+    },
+    {
+     "club": "Arsenal",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2024
+    },
+    {
+     "club": "Nottingham Forest",
+     "role": "director_of_football",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edu_Gaspar"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "BRA",
+     "ENG",
+     "ESP",
+     "ITA",
+     "ARG",
+     "POR"
+    ],
+    "wanted_types": [
+     "technical",
+     "character",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "declining"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 12,
+     "youth_focus": 15,
+     "experience_focus": 11,
+     "market_knowledge": 16,
+     "network": 18,
+     "negotiation": 14,
+     "risk_appetite": 12,
+     "squad_planning": 16,
+     "assertiveness": 15,
+     "loyalty": 11,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0021",
+   "name": "Christoph Freund",
+   "nationality": "AUT",
+   "birth_year": 1977,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Red Bull Salzburg",
+     "role": "sporting_director",
+     "from": 2015,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Christoph_Freund"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "AUT",
+     "GER",
+     "FRA",
+     "DEN",
+     "MLI",
+     "CRO",
+     "SUI"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "athletic",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 19,
+     "data_focus": 15,
+     "youth_focus": 19,
+     "experience_focus": 6,
+     "market_knowledge": 18,
+     "network": 16,
+     "negotiation": 15,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 12,
+     "loyalty": 16,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0022",
+   "name": "Max Eberl",
+   "nationality": "GER",
+   "birth_year": 1973,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Borussia Mönchengladbach",
+     "role": "sporting_director",
+     "from": 2008,
+     "to": 2022
+    },
+    {
+     "club": "RB Leipzig",
+     "role": "sport_board",
+     "from": 2022,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Max_Eberl"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     28
+    ],
+    "preferred_markets": [
+     "GER",
+     "ENG",
+     "FRA",
+     "ESP",
+     "SUI",
+     "NED"
+    ],
+    "wanted_types": [
+     "proven",
+     "balanced_squad",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "passive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 13,
+     "youth_focus": 13,
+     "experience_focus": 15,
+     "market_knowledge": 16,
+     "network": 17,
+     "negotiation": 14,
+     "risk_appetite": 12,
+     "squad_planning": 18,
+     "assertiveness": 16,
+     "loyalty": 12,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0023",
+   "name": "Simon Rolfes",
+   "nationality": "GER",
+   "birth_year": 1982,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Bayer Leverkusen",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Simon_Rolfes"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "NED",
+     "ESP",
+     "ARG",
+     "ECU",
+     "ENG"
+    ],
+    "wanted_types": [
+     "technical",
+     "intelligent",
+     "versatile"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 15,
+     "youth_focus": 16,
+     "experience_focus": 9,
+     "market_knowledge": 16,
+     "network": 15,
+     "negotiation": 17,
+     "risk_appetite": 12,
+     "squad_planning": 18,
+     "assertiveness": 14,
+     "loyalty": 18,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0024",
+   "name": "Kim Falkenberg",
+   "nationality": "GER",
+   "birth_year": 1988,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Bayer Leverkusen",
+     "role": "chief_scout",
+     "from": 2019,
+     "to": 2023
+    },
+    {
+     "club": "Bayer Leverkusen",
+     "role": "squad_manager",
+     "from": 2023,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Kim_Falkenberg"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "BEL",
+     "ARG",
+     "NED",
+     "DEN"
+    ],
+    "wanted_types": [
+     "balanced_squad",
+     "adaptable",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "one_dimensional"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 16,
+     "youth_focus": 15,
+     "experience_focus": 8,
+     "market_knowledge": 16,
+     "network": 13,
+     "negotiation": 12,
+     "risk_appetite": 11,
+     "squad_planning": 17,
+     "assertiveness": 11,
+     "loyalty": 16,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0025",
+   "name": "Nils-Ole Book",
+   "nationality": "GER",
+   "birth_year": 1986,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "SV Elversberg",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2022
+    },
+    {
+     "club": "SV Elversberg",
+     "role": "sport_board",
+     "from": 2022,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Nils-Ole_Book"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     23
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "BEL",
+     "DEN",
+     "FRA",
+     "ENG"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 15,
+     "youth_focus": 18,
+     "experience_focus": 5,
+     "market_knowledge": 14,
+     "network": 12,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 16,
+     "assertiveness": 12,
+     "loyalty": 15,
+     "ambition": 15
+    }
+   },
+   "also": [
+    "Ole Book"
+   ]
+  },
+  {
+   "director_id": "sd_0026",
+   "name": "Lars Ricken",
+   "nationality": "GER",
+   "birth_year": 1976,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Borussia Dortmund",
+     "role": "academy_director",
+     "from": 2021,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Lars_Ricken"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     24
+    ],
+    "preferred_markets": [
+     "GER",
+     "ENG",
+     "NED",
+     "BEL",
+     "FRA"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "character",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "short_term"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 11,
+     "youth_focus": 20,
+     "experience_focus": 9,
+     "market_knowledge": 13,
+     "network": 14,
+     "negotiation": 12,
+     "risk_appetite": 9,
+     "squad_planning": 15,
+     "assertiveness": 14,
+     "loyalty": 20,
+     "ambition": 3
+    }
+   }
+  },
+  {
+   "director_id": "sd_0027",
+   "name": "Marcel Schäfer",
+   "nationality": "GER",
+   "birth_year": 1984,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "VfL Wolfsburg",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2023
+    },
+    {
+     "club": "VfL Wolfsburg",
+     "role": "sport_board",
+     "from": 2023,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Marcel_Sch%C3%A4fer"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "BEL",
+     "NED",
+     "CIV",
+     "DEN",
+     "NOR"
+    ],
+    "wanted_types": [
+     "athletic",
+     "versatile",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "low_work_rate",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 15,
+     "youth_focus": 16,
+     "experience_focus": 9,
+     "market_knowledge": 15,
+     "network": 15,
+     "negotiation": 15,
+     "risk_appetite": 13,
+     "squad_planning": 16,
+     "assertiveness": 15,
+     "loyalty": 12,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0028",
+   "name": "Rouven Schröder",
+   "nationality": "GER",
+   "birth_year": 1975,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Mainz 05",
+     "role": "sport_board",
+     "from": 2016,
+     "to": 2020
+    },
+    {
+     "club": "Schalke 04",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2022
+    },
+    {
+     "club": "RB Leipzig",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2024
+    },
+    {
+     "club": "Red Bull Salzburg",
+     "role": "sport_board",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Rouven_Schr%C3%B6der"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     29
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "FRA",
+     "NED",
+     "SUI",
+     "JPN"
+    ],
+    "wanted_types": [
+     "proven",
+     "affordable",
+     "versatile"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "passive"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 12,
+     "youth_focus": 11,
+     "experience_focus": 15,
+     "market_knowledge": 16,
+     "network": 17,
+     "negotiation": 17,
+     "risk_appetite": 14,
+     "squad_planning": 13,
+     "assertiveness": 14,
+     "loyalty": 9,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0029",
+   "name": "Markus Krösche",
+   "nationality": "GER",
+   "birth_year": 1980,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "SC Paderborn",
+     "role": "sport_board",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "RB Leipzig",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2021
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "role": "sport_board",
+     "from": 2021,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://acmilan.com/en/news/articles/media/2026-12-01/ac-milan-announces-senior-leadership-appointment-markus-krosche-as-ceo-of-football"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "GER",
+     "EGY",
+     "DEN",
+     "BEL",
+     "SWE",
+     "ALG"
+    ],
+    "wanted_types": [
+     "dynamic",
+     "athletic",
+     "resale"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 15,
+     "youth_focus": 15,
+     "experience_focus": 7,
+     "market_knowledge": 18,
+     "network": 16,
+     "negotiation": 20,
+     "risk_appetite": 16,
+     "squad_planning": 16,
+     "assertiveness": 16,
+     "loyalty": 11,
+     "ambition": 18
+    }
+   }
+  },
+  {
+   "director_id": "sd_0030",
+   "name": "Timmo Hardung",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Eintracht Frankfurt",
+     "role": "squad_manager",
+     "from": 2021,
+     "to": 2023
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/timmo-hardung/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "GER",
+     "TUR",
+     "DEN",
+     "BEL",
+     "ENG"
+    ],
+    "wanted_types": [
+     "creative_attacker",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 14,
+     "youth_focus": 17,
+     "experience_focus": 8,
+     "market_knowledge": 16,
+     "network": 14,
+     "negotiation": 15,
+     "risk_appetite": 14,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 13,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0031",
+   "name": "Jochen Saier",
+   "nationality": "GER",
+   "birth_year": 1978,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "SC Freiburg",
+     "role": "sporting_director",
+     "from": 2013,
+     "to": 2014
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Jochen_Saier"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "SUI",
+     "FRA",
+     "JPN"
+    ],
+    "wanted_types": [
+     "character",
+     "disciplined",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "high_wage"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 11,
+     "youth_focus": 18,
+     "experience_focus": 10,
+     "market_knowledge": 13,
+     "network": 13,
+     "negotiation": 15,
+     "risk_appetite": 5,
+     "squad_planning": 18,
+     "assertiveness": 14,
+     "loyalty": 20,
+     "ambition": 3
+    }
+   }
+  },
+  {
+   "director_id": "sd_0032",
+   "name": "Klemens Hartenbach",
+   "nationality": "GER",
+   "birth_year": 1964,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "SC Freiburg",
+     "role": "chief_scout",
+     "from": 2008,
+     "to": 2013
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Klemens_Hartenbach"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "AUT",
+     "SUI",
+     "HUN"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "homegrown",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "disruptive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 12,
+     "youth_focus": 18,
+     "experience_focus": 8,
+     "market_knowledge": 14,
+     "network": 13,
+     "negotiation": 14,
+     "risk_appetite": 8,
+     "squad_planning": 16,
+     "assertiveness": 11,
+     "loyalty": 20,
+     "ambition": 2
+    }
+   }
+  },
+  {
+   "director_id": "sd_0033",
+   "name": "Christian Heidel",
+   "nationality": "GER",
+   "birth_year": 1963,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Mainz 05",
+     "role": "sport_board",
+     "from": 1992,
+     "to": 2016
+    },
+    {
+     "club": "Schalke 04",
+     "role": "sport_board",
+     "from": 2016,
+     "to": 2019
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Christian_Heidel"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     28
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "DEN",
+     "KOR",
+     "FRA",
+     "SUI"
+    ],
+    "wanted_types": [
+     "character",
+     "tactical_fit",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "expensive_star"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 9,
+     "youth_focus": 14,
+     "experience_focus": 13,
+     "market_knowledge": 14,
+     "network": 17,
+     "negotiation": 17,
+     "risk_appetite": 8,
+     "squad_planning": 17,
+     "assertiveness": 18,
+     "loyalty": 18,
+     "ambition": 5
+    }
+   }
+  },
+  {
+   "director_id": "sd_0034",
+   "name": "Niko Bungert",
+   "nationality": "GER",
+   "birth_year": 1986,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Niko_Bungert"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "DEN",
+     "SUI",
+     "KOR"
+    ],
+    "wanted_types": [
+     "character",
+     "team_player",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "low_work_rate"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 11,
+     "youth_focus": 16,
+     "experience_focus": 11,
+     "market_knowledge": 12,
+     "network": 11,
+     "negotiation": 12,
+     "risk_appetite": 8,
+     "squad_planning": 15,
+     "assertiveness": 11,
+     "loyalty": 19,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0035",
+   "name": "Andreas Schicker",
+   "nationality": "AUT",
+   "birth_year": 1986,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "SC Wiener Neustadt",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2018
+    },
+    {
+     "club": "Sturm Graz",
+     "role": "chief_scout",
+     "from": 2018,
+     "to": 2020
+    },
+    {
+     "club": "Sturm Graz",
+     "role": "sporting_director",
+     "from": 2020,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Andreas_Schicker"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "AUT",
+     "DEN",
+     "GER",
+     "FRA",
+     "CRO",
+     "MLI",
+     "GEO"
+    ],
+    "wanted_types": [
+     "athletic",
+     "pressing",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "low_work_rate",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 15,
+     "youth_focus": 16,
+     "experience_focus": 6,
+     "market_knowledge": 16,
+     "network": 13,
+     "negotiation": 16,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 14,
+     "loyalty": 13,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0036",
+   "name": "Paul Pajduch",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sturm Graz",
+     "role": "technical_director",
+     "from": 2024,
+     "to": 2024
+    },
+    {
+     "club": "TSG Hoffenheim",
+     "role": "technical_director",
+     "from": 2024,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/paul-pajduch/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "AUT",
+     "GER",
+     "DEN",
+     "FRA",
+     "GEO",
+     "CZE"
+    ],
+    "wanted_types": [
+     "analytic_fit",
+     "tactical_fit",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 18,
+     "youth_focus": 15,
+     "experience_focus": 5,
+     "market_knowledge": 15,
+     "network": 11,
+     "negotiation": 11,
+     "risk_appetite": 12,
+     "squad_planning": 16,
+     "assertiveness": 10,
+     "loyalty": 15,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0037",
+   "name": "Christian Gentner",
+   "nationality": "GER",
+   "birth_year": 1985,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "VfB Stuttgart",
+     "role": "squad_manager",
+     "from": 2023,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Christian_Gentner"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "SUI",
+     "NED",
+     "FRA"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "character",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "short_term"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 13,
+     "youth_focus": 14,
+     "experience_focus": 14,
+     "market_knowledge": 13,
+     "network": 15,
+     "negotiation": 11,
+     "risk_appetite": 10,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 17,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0038",
+   "name": "Fabian Wohlgemuth",
+   "nationality": "GER",
+   "birth_year": 1979,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Holstein Kiel",
+     "role": "sport_board",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "SC Paderborn",
+     "role": "sport_board",
+     "from": 2020,
+     "to": 2022
+    },
+    {
+     "club": "VfB Stuttgart",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Fabian_Wohlgemuth"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "NED",
+     "DEN",
+     "POR",
+     "SUI"
+    ],
+    "wanted_types": [
+     "balanced_squad",
+     "affordable",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 13,
+     "youth_focus": 15,
+     "experience_focus": 11,
+     "market_knowledge": 15,
+     "network": 14,
+     "negotiation": 17,
+     "risk_appetite": 11,
+     "squad_planning": 18,
+     "assertiveness": 14,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0039",
+   "name": "Horst Heldt",
+   "nationality": "GER",
+   "birth_year": 1969,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "VfB Stuttgart",
+     "role": "sporting_director",
+     "from": 2006,
+     "to": 2010
+    },
+    {
+     "club": "Schalke 04",
+     "role": "sport_board",
+     "from": 2010,
+     "to": 2016
+    },
+    {
+     "club": "Hannover 96",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "1. FC Köln",
+     "role": "sport_board",
+     "from": 2019,
+     "to": 2021
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Horst_Heldt"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     24,
+     31
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "DEN",
+     "SUI",
+     "NED"
+    ],
+    "wanted_types": [
+     "proven",
+     "leader",
+     "character"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "passive"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 12,
+     "data_focus": 9,
+     "youth_focus": 9,
+     "experience_focus": 18,
+     "market_knowledge": 14,
+     "network": 17,
+     "negotiation": 16,
+     "risk_appetite": 9,
+     "squad_planning": 14,
+     "assertiveness": 15,
+     "loyalty": 12,
+     "ambition": 10
+    }
+   }
+  },
+  {
+   "director_id": "sd_0040",
+   "name": "Frank Baumann",
+   "nationality": "GER",
+   "birth_year": 1975,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Werder Bremen",
+     "role": "sport_board",
+     "from": 2016,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://de.wikipedia.org/wiki/Frank_Baumann"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     27
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "DEN",
+     "BEL",
+     "SUI"
+    ],
+    "wanted_types": [
+     "team_player",
+     "homegrown",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 11,
+     "youth_focus": 15,
+     "experience_focus": 12,
+     "market_knowledge": 13,
+     "network": 14,
+     "negotiation": 14,
+     "risk_appetite": 6,
+     "squad_planning": 17,
+     "assertiveness": 12,
+     "loyalty": 18,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0041",
+   "name": "Piero Ausilio",
+   "nationality": "ITA",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Spezia",
+     "role": "sporting_director",
+     "from": 2004,
+     "to": 2005
+    },
+    {
+     "club": "Inter Milan",
+     "role": "sporting_director",
+     "from": 2010,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://www.inter.it/en/news/dario-baccin-inter-new-chief-sport-officer"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     29
+    ],
+    "preferred_markets": [
+     "ITA",
+     "FRA",
+     "ARG",
+     "GER",
+     "NED",
+     "TUR"
+    ],
+    "wanted_types": [
+     "technical",
+     "tactical_fit",
+     "proven"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 11,
+     "youth_focus": 13,
+     "experience_focus": 15,
+     "market_knowledge": 17,
+     "network": 19,
+     "negotiation": 17,
+     "risk_appetite": 12,
+     "squad_planning": 17,
+     "assertiveness": 14,
+     "loyalty": 18,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0042",
+   "name": "Cristiano Giuntoli",
+   "nationality": "ITA",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Carpi",
+     "role": "sporting_director",
+     "from": 2009,
+     "to": 2015
+    },
+    {
+     "club": "Napoli",
+     "role": "sporting_director",
+     "from": 2015,
+     "to": 2023
+    },
+    {
+     "club": "Juventus",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://it.wikipedia.org/wiki/Cristiano_Giuntoli"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "ITA",
+     "GEO",
+     "KOR",
+     "BEL",
+     "FRA",
+     "NED",
+     "BRA"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "high_potential",
+     "contract_chance"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 12,
+     "youth_focus": 14,
+     "experience_focus": 10,
+     "market_knowledge": 18,
+     "network": 16,
+     "negotiation": 17,
+     "risk_appetite": 16,
+     "squad_planning": 15,
+     "assertiveness": 16,
+     "loyalty": 13,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0043",
+   "name": "Marco Ottolini",
+   "nationality": null,
+   "birth_year": 1980,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Anderlecht",
+     "role": "scout",
+     "from": 2015,
+     "to": 2018
+    },
+    {
+     "club": "Juventus",
+     "role": "scout",
+     "from": 2018,
+     "to": 2022
+    },
+    {
+     "club": "Genoa",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/marco-ottolini/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "BEL",
+     "FRA",
+     "ITA",
+     "NED",
+     "POR",
+     "DEN",
+     "ROU"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "adaptable",
+     "resale"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 14,
+     "youth_focus": 16,
+     "experience_focus": 7,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 15,
+     "assertiveness": 11,
+     "loyalty": 14,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0044",
+   "name": "Igli Tare",
+   "nationality": "ALB",
+   "birth_year": 1973,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lazio",
+     "role": "sporting_director",
+     "from": 2009,
+     "to": 2023
+    },
+    {
+     "club": "AC Milan",
+     "role": "sporting_director",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://it.wikipedia.org/wiki/Igli_Tare"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     22,
+     29
+    ],
+    "preferred_markets": [
+     "ALB",
+     "SRB",
+     "CRO",
+     "ITA",
+     "ESP",
+     "GER",
+     "BIH"
+    ],
+    "wanted_types": [
+     "physical",
+     "proven",
+     "technical"
+    ],
+    "unwanted_types": [
+     "low_work_rate",
+     "one_dimensional"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 8,
+     "youth_focus": 10,
+     "experience_focus": 15,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 16,
+     "risk_appetite": 12,
+     "squad_planning": 14,
+     "assertiveness": 16,
+     "loyalty": 17,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0045",
+   "name": "Giovanni Manna",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ITA",
+     "ENG",
+     "NED",
+     "DEN",
+     "ESP",
+     "FRA"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "homegrown",
+     "athletic"
+    ],
+    "unwanted_types": [
+     "declining",
+     "disruptive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 13,
+     "youth_focus": 17,
+     "experience_focus": 10,
+     "market_knowledge": 15,
+     "network": 15,
+     "negotiation": 15,
+     "risk_appetite": 12,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 14,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0046",
+   "name": "Giovanni Sartori",
+   "nationality": "ITA",
+   "birth_year": 1957,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Chievo",
+     "role": "sporting_director",
+     "from": 1992,
+     "to": 2014
+    },
+    {
+     "club": "Atalanta",
+     "role": "technical_director",
+     "from": 2014,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://sport.sky.it/calcio/serie-a/serie-a-direttori-sportivi",
+    "https://it.wikipedia.org/wiki/Giovanni_Sartori_(calciatore)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "ITA",
+     "NED",
+     "BEL",
+     "SCO",
+     "DEN",
+     "SUI",
+     "CRO"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "high_potential",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 20,
+     "data_focus": 14,
+     "youth_focus": 15,
+     "experience_focus": 7,
+     "market_knowledge": 19,
+     "network": 14,
+     "negotiation": 17,
+     "risk_appetite": 14,
+     "squad_planning": 17,
+     "assertiveness": 12,
+     "loyalty": 17,
+     "ambition": 4
+    }
+   }
+  },
+  {
+   "director_id": "sd_0047",
+   "name": "Marco Di Vaio",
+   "nationality": "ITA",
+   "birth_year": 1976,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Bologna",
+     "role": "club_manager",
+     "from": 2015,
+     "to": 2019
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://it.wikipedia.org/wiki/Marco_Di_Vaio"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     28
+    ],
+    "preferred_markets": [
+     "ITA",
+     "ARG",
+     "NED",
+     "SCO",
+     "CAN"
+    ],
+    "wanted_types": [
+     "character",
+     "tactical_fit",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "passive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 10,
+     "youth_focus": 13,
+     "experience_focus": 13,
+     "market_knowledge": 13,
+     "network": 14,
+     "negotiation": 13,
+     "risk_appetite": 9,
+     "squad_planning": 14,
+     "assertiveness": 11,
+     "loyalty": 19,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0048",
+   "name": "Tony D'Amico",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Atalanta",
+     "role": "sporting_director",
+     "from": null,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://sport.sky.it/calcio/serie-a/serie-a-direttori-sportivi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "ITA",
+     "NED",
+     "BRA",
+     "SWE",
+     "NGA",
+     "SRB",
+     "DEN"
+    ],
+    "wanted_types": [
+     "athletic",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 16,
+     "youth_focus": 14,
+     "experience_focus": 8,
+     "market_knowledge": 16,
+     "network": 14,
+     "negotiation": 16,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 13,
+     "loyalty": 13,
+     "ambition": 16
+    }
+   }
+  },
+  {
+   "director_id": "sd_0049",
+   "name": "Fabio Paratici",
+   "nationality": "ITA",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sampdoria",
+     "role": "sporting_director",
+     "from": 2004,
+     "to": 2010
+    },
+    {
+     "club": "Juventus",
+     "role": "sporting_director",
+     "from": 2010,
+     "to": 2021
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://sport.sky.it/calcio/serie-a/serie-a-direttori-sportivi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     30
+    ],
+    "preferred_markets": [
+     "ITA",
+     "ARG",
+     "ENG",
+     "FRA",
+     "ESP",
+     "URU",
+     "SWE"
+    ],
+    "wanted_types": [
+     "proven",
+     "world_class",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "passive",
+     "one_dimensional"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 11,
+     "youth_focus": 9,
+     "experience_focus": 17,
+     "market_knowledge": 19,
+     "network": 20,
+     "negotiation": 16,
+     "risk_appetite": 19,
+     "squad_planning": 14,
+     "assertiveness": 18,
+     "loyalty": 12,
+     "ambition": 18
+    }
+   }
+  },
+  {
+   "director_id": "sd_0050",
+   "name": "Gianluca Petrachi",
+   "nationality": "ITA",
+   "birth_year": 1969,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Pisa",
+     "role": "sporting_director",
+     "from": 2007,
+     "to": 2008
+    },
+    {
+     "club": "Torino",
+     "role": "sporting_director",
+     "from": 2010,
+     "to": 2019
+    },
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2020
+    },
+    {
+     "club": "Salernitana",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://it.wikipedia.org/wiki/Gianluca_Petrachi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     23,
+     30
+    ],
+    "preferred_markets": [
+     "ITA",
+     "ARG",
+     "BRA",
+     "ESP",
+     "SRB"
+    ],
+    "wanted_types": [
+     "character",
+     "proven",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "passive",
+     "disruptive"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 7,
+     "youth_focus": 10,
+     "experience_focus": 16,
+     "market_knowledge": 15,
+     "network": 15,
+     "negotiation": 16,
+     "risk_appetite": 13,
+     "squad_planning": 13,
+     "assertiveness": 18,
+     "loyalty": 14,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0051",
+   "name": "Pantaleo Corvino",
+   "nationality": "ITA",
+   "birth_year": 1949,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lecce",
+     "role": "sporting_director",
+     "from": 1998,
+     "to": 2005
+    },
+    {
+     "club": "Fiorentina",
+     "role": "sporting_director",
+     "from": 2005,
+     "to": 2012
+    },
+    {
+     "club": "Bologna",
+     "role": "sporting_director",
+     "from": 2014,
+     "to": 2016
+    },
+    {
+     "club": "Fiorentina",
+     "role": "technical_director",
+     "from": 2016,
+     "to": 2019
+    },
+    {
+     "club": "Lecce",
+     "role": "technical_director",
+     "from": 2020,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://sport.sky.it/calcio/serie-a/2026/06/03/pantaleo-corvino-lecce-addio-conferenza-stampa",
+    "https://it.wikipedia.org/wiki/Pantaleo_Corvino"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     16,
+     22
+    ],
+    "preferred_markets": [
+     "SRB",
+     "MNE",
+     "BUL",
+     "ALB",
+     "ROU",
+     "DEN",
+     "ARG",
+     "FRA"
+    ],
+    "wanted_types": [
+     "unknown_talent",
+     "high_potential",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 20,
+     "data_focus": 7,
+     "youth_focus": 19,
+     "experience_focus": 4,
+     "market_knowledge": 18,
+     "network": 15,
+     "negotiation": 17,
+     "risk_appetite": 17,
+     "squad_planning": 13,
+     "assertiveness": 16,
+     "loyalty": 16,
+     "ambition": 3
+    }
+   }
+  },
+  {
+   "director_id": "sd_0052",
+   "name": "Walter Sabatini",
+   "nationality": "ITA",
+   "birth_year": 1955,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lazio",
+     "role": "sporting_director",
+     "from": 2006,
+     "to": 2008
+    },
+    {
+     "club": "Palermo",
+     "role": "sporting_director",
+     "from": 2008,
+     "to": 2010
+    },
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2011,
+     "to": 2016
+    },
+    {
+     "club": "Sampdoria",
+     "role": "technical_director",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "Bologna",
+     "role": "technical_director",
+     "from": 2019,
+     "to": 2021
+    },
+    {
+     "club": "Salernitana",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2022
+    },
+    {
+     "club": "Salernitana",
+     "role": "general_director",
+     "from": 2023,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://it.wikipedia.org/wiki/Walter_Sabatini"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "ARG",
+     "BRA",
+     "URU",
+     "BIH",
+     "ROU",
+     "FRA",
+     "JPN"
+    ],
+    "wanted_types": [
+     "creative_attacker",
+     "technical",
+     "unknown_talent"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 20,
+     "data_focus": 5,
+     "youth_focus": 14,
+     "experience_focus": 7,
+     "market_knowledge": 19,
+     "network": 17,
+     "negotiation": 15,
+     "risk_appetite": 20,
+     "squad_planning": 11,
+     "assertiveness": 17,
+     "loyalty": 9,
+     "ambition": 8
+    }
+   }
+  },
+  {
+   "director_id": "sd_0053",
+   "name": "Giuseppe Marotta",
+   "nationality": "ITA",
+   "birth_year": 1957,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sampdoria",
+     "role": "sport_board",
+     "from": 2002,
+     "to": 2010
+    },
+    {
+     "club": "Juventus",
+     "role": "sport_board",
+     "from": 2010,
+     "to": 2018
+    },
+    {
+     "club": "Inter Milan",
+     "role": "sport_board",
+     "from": 2018,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giuseppe_Marotta"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     24,
+     32
+    ],
+    "preferred_markets": [
+     "ITA",
+     "GER",
+     "FRA",
+     "NED",
+     "ARG"
+    ],
+    "wanted_types": [
+     "proven",
+     "contract_chance",
+     "balanced_squad"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 8,
+     "youth_focus": 8,
+     "experience_focus": 19,
+     "market_knowledge": 16,
+     "network": 20,
+     "negotiation": 20,
+     "risk_appetite": 8,
+     "squad_planning": 19,
+     "assertiveness": 19,
+     "loyalty": 16,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0054",
+   "name": "Frederic Massara",
+   "nationality": "ITA",
+   "birth_year": 1968,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": 2017
+    },
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2019
+    },
+    {
+     "club": "AC Milan",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2023
+    },
+    {
+     "club": "Rennes",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    },
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://www.milanofinanza.it/news/la-juventus-ridisegna-la-dirigenza-frederic-massara-chief-football-officer-e-giorgio-chiellini-promosso-202607071758391434",
+    "https://it.wikipedia.org/wiki/Frederic_Massara"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ITA",
+     "BEL",
+     "ESP",
+     "ALG",
+     "GER"
+    ],
+    "wanted_types": [
+     "technical",
+     "high_potential",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 13,
+     "youth_focus": 15,
+     "experience_focus": 9,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 15,
+     "risk_appetite": 12,
+     "squad_planning": 17,
+     "assertiveness": 11,
+     "loyalty": 12,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0055",
+   "name": "Daniele Pradè",
+   "nationality": "ITA",
+   "birth_year": 1967,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Roma",
+     "role": "sporting_director",
+     "from": 2004,
+     "to": 2011
+    },
+    {
+     "club": "Fiorentina",
+     "role": "sporting_director",
+     "from": 2012,
+     "to": 2016
+    },
+    {
+     "club": "Sampdoria",
+     "role": "technical_director",
+     "from": 2016,
+     "to": 2018
+    },
+    {
+     "club": "Udinese",
+     "role": "technical_director",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "Fiorentina",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://it.wikipedia.org/wiki/Daniele_Prad%C3%A8"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     23,
+     31
+    ],
+    "preferred_markets": [
+     "ITA",
+     "ESP",
+     "ARG",
+     "BRA",
+     "FRA",
+     "ENG"
+    ],
+    "wanted_types": [
+     "proven",
+     "contract_chance",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "passive",
+     "injury_prone"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 8,
+     "youth_focus": 11,
+     "experience_focus": 16,
+     "market_knowledge": 15,
+     "network": 18,
+     "negotiation": 16,
+     "risk_appetite": 12,
+     "squad_planning": 13,
+     "assertiveness": 12,
+     "loyalty": 16,
+     "ambition": 8
+    }
+   }
+  },
+  {
+   "director_id": "sd_0056",
+   "name": "Deco",
+   "nationality": "POR",
+   "birth_year": 1977,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Deco"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     25
+    ],
+    "preferred_markets": [
+     "ESP",
+     "BRA",
+     "POR",
+     "FRA",
+     "GER",
+     "NED"
+    ],
+    "wanted_types": [
+     "technical",
+     "intelligent",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "high_wage"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 10,
+     "youth_focus": 17,
+     "experience_focus": 10,
+     "market_knowledge": 16,
+     "network": 18,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 15,
+     "assertiveness": 15,
+     "loyalty": 16,
+     "ambition": 10
+    }
+   }
+  },
+  {
+   "director_id": "sd_0057",
+   "name": "Mateu Alemany",
+   "nationality": "ESP",
+   "birth_year": 1963,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Mallorca",
+     "role": "chief_executive",
+     "from": 1993,
+     "to": 2000
+    },
+    {
+     "club": "Mallorca",
+     "role": "president",
+     "from": 2000,
+     "to": 2005
+    },
+    {
+     "club": "Valencia",
+     "role": "director_of_football",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "Barcelona",
+     "role": "director_of_football",
+     "from": 2021,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://en.atleticodemadrid.com/noticias/mateu-alemany-new-director-of-men-s-professional-football",
+    "https://en.wikipedia.org/wiki/Mateu_Alemany"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     22,
+     29
+    ],
+    "preferred_markets": [
+     "ESP",
+     "ENG",
+     "FRA",
+     "ITA",
+     "DEN",
+     "GER"
+    ],
+    "wanted_types": [
+     "proven",
+     "contract_chance",
+     "affordable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "injury_prone"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 11,
+     "youth_focus": 11,
+     "experience_focus": 16,
+     "market_knowledge": 16,
+     "network": 17,
+     "negotiation": 20,
+     "risk_appetite": 9,
+     "squad_planning": 18,
+     "assertiveness": 17,
+     "loyalty": 12,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0058",
+   "name": "Braulio Vázquez",
+   "nationality": "ESP",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Valencia",
+     "role": "sporting_director",
+     "from": 2010,
+     "to": 2013
+    },
+    {
+     "club": "Real Valladolid",
+     "role": "sporting_director",
+     "from": 2014,
+     "to": 2017
+    },
+    {
+     "club": "Osasuna",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://es.wikipedia.org/wiki/Braulio_V%C3%A1zquez"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     27
+    ],
+    "preferred_markets": [
+     "ESP",
+     "CRO",
+     "ARG",
+     "POR",
+     "FRA"
+    ],
+    "wanted_types": [
+     "technical",
+     "affordable",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 11,
+     "youth_focus": 16,
+     "experience_focus": 12,
+     "market_knowledge": 14,
+     "network": 14,
+     "negotiation": 16,
+     "risk_appetite": 9,
+     "squad_planning": 16,
+     "assertiveness": 14,
+     "loyalty": 17,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0059",
+   "name": "Ramón Planes",
+   "nationality": "ESP",
+   "birth_year": 1967,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Espanyol",
+     "role": "sporting_director",
+     "from": 2007,
+     "to": 2012
+    },
+    {
+     "club": "Rayo Vallecano",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": 2017
+    },
+    {
+     "club": "Getafe",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2018
+    },
+    {
+     "club": "Barcelona",
+     "role": "technical_director",
+     "from": 2018,
+     "to": 2021
+    },
+    {
+     "club": "Real Betis",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2024
+    },
+    {
+     "club": "Al-Ittihad",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://africasoccer.com/al-ittihad-end-ramon-planes-contract-after-two-years-and-nine-months/",
+    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Planes"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ESP",
+     "BRA",
+     "URU",
+     "ARG",
+     "FRA",
+     "MEX"
+    ],
+    "wanted_types": [
+     "technical",
+     "playmaker",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 11,
+     "youth_focus": 15,
+     "experience_focus": 10,
+     "market_knowledge": 17,
+     "network": 16,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 14,
+     "assertiveness": 12,
+     "loyalty": 10,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0060",
+   "name": "Monchi",
+   "nationality": "ESP",
+   "birth_year": 1968,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sevilla",
+     "role": "director_of_football",
+     "from": 2000,
+     "to": 2017
+    },
+    {
+     "club": "Roma",
+     "role": "director_of_football",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "Sevilla",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2023
+    },
+    {
+     "club": "Aston Villa",
+     "role": "director_of_football",
+     "from": 2023,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Monchi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     26
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ESP",
+     "BRA",
+     "ARG",
+     "CRO",
+     "BEL",
+     "DEN",
+     "NED"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "analytic_fit",
+     "resale"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 19,
+     "data_focus": 18,
+     "youth_focus": 13,
+     "experience_focus": 11,
+     "market_knowledge": 20,
+     "network": 18,
+     "negotiation": 19,
+     "risk_appetite": 17,
+     "squad_planning": 15,
+     "assertiveness": 17,
+     "loyalty": 14,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0061",
+   "name": "Jordi Cruyff",
+   "nationality": "NED",
+   "birth_year": 1974,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "AEK Larnaca",
+     "role": "director_of_football",
+     "from": 2010,
+     "to": 2012
+    },
+    {
+     "club": "Maccabi Tel Aviv",
+     "role": "sporting_director",
+     "from": 2012,
+     "to": 2017
+    },
+    {
+     "club": "Barcelona",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jordi_Cruyff"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "NED",
+     "ESP",
+     "ISR",
+     "CHN",
+     "ECU",
+     "IDN",
+     "BEL"
+    ],
+    "wanted_types": [
+     "technical",
+     "intelligent",
+     "versatile"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "passive"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 11,
+     "youth_focus": 17,
+     "experience_focus": 9,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 13,
+     "risk_appetite": 12,
+     "squad_planning": 16,
+     "assertiveness": 13,
+     "loyalty": 11,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0062",
+   "name": "Carlos Bucero",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     23,
+     30
+    ],
+    "preferred_markets": [
+     "ESP",
+     "ARG",
+     "ENG",
+     "FRA",
+     "POR"
+    ],
+    "wanted_types": [
+     "proven",
+     "tactical_fit",
+     "leader"
+    ],
+    "unwanted_types": [
+     "passive",
+     "high_wage"
+    ],
+    "sales_strategy": "case_by_case",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 10,
+     "youth_focus": 9,
+     "experience_focus": 17,
+     "market_knowledge": 15,
+     "network": 17,
+     "negotiation": 17,
+     "risk_appetite": 9,
+     "squad_planning": 15,
+     "assertiveness": 13,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0063",
+   "name": "Fran Garagarza",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Eibar",
+     "role": "sporting_director",
+     "from": null,
+     "to": 2022
+    },
+    {
+     "club": "Espanyol",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://www.rcdespanyol.com/en/new/official-statement/19925"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     27
+    ],
+    "preferred_markets": [
+     "ESP",
+     "POR",
+     "ARG",
+     "FRA",
+     "CRO"
+    ],
+    "wanted_types": [
+     "affordable",
+     "undervalued",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "high_wage"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 11,
+     "youth_focus": 15,
+     "experience_focus": 11,
+     "market_knowledge": 13,
+     "network": 12,
+     "negotiation": 17,
+     "risk_appetite": 7,
+     "squad_planning": 17,
+     "assertiveness": 12,
+     "loyalty": 18,
+     "ambition": 5
+    }
+   }
+  },
+  {
+   "director_id": "sd_0064",
+   "name": "Víctor Orta",
+   "nationality": "ESP",
+   "birth_year": 1978,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sevilla",
+     "role": "technical_secretary",
+     "from": 2006,
+     "to": 2013
+    },
+    {
+     "club": "Zenit",
+     "role": "sporting_director",
+     "from": 2013,
+     "to": 2014
+    },
+    {
+     "club": "Elche",
+     "role": "sporting_director",
+     "from": 2014,
+     "to": 2015
+    },
+    {
+     "club": "Middlesbrough",
+     "role": "sporting_director",
+     "from": 2015,
+     "to": 2017
+    },
+    {
+     "club": "Leeds United",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2023
+    },
+    {
+     "club": "Sevilla",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://es.wikipedia.org/wiki/V%C3%ADctor_Orta"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     27
+    ],
+    "preferred_markets": [
+     "ESP",
+     "BRA",
+     "ARG",
+     "NED",
+     "ENG",
+     "BEL",
+     "NGA"
+    ],
+    "wanted_types": [
+     "tactical_fit",
+     "undervalued",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "passive",
+     "high_wage"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 14,
+     "youth_focus": 14,
+     "experience_focus": 11,
+     "market_knowledge": 19,
+     "network": 16,
+     "negotiation": 13,
+     "risk_appetite": 17,
+     "squad_planning": 14,
+     "assertiveness": 15,
+     "loyalty": 10,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0065",
+   "name": "Antonio Cordón",
+   "nationality": "ESP",
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Villarreal",
+     "role": "sporting_director",
+     "from": 1999,
+     "to": 2016
+    },
+    {
+     "club": "Monaco",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": 2017
+    },
+    {
+     "club": "Real Betis",
+     "role": "sporting_director",
+     "from": 2020,
+     "to": 2023
+    },
+    {
+     "club": "Olympiacos",
+     "role": "sporting_director",
+     "from": 2023,
+     "to": 2024
+    },
+    {
+     "club": "Sevilla",
+     "role": "director_of_football",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://www.iefimerida.gr/spor/olympiakos-erga-kai-imeres-kordon",
+    "https://sevillafc.es/en/current/news/antonio-cordon-new-director-of-football"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ESP",
+     "BRA",
+     "MEX",
+     "ARG",
+     "CHN",
+     "MAR",
+     "POR"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "technical",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 12,
+     "youth_focus": 17,
+     "experience_focus": 9,
+     "market_knowledge": 19,
+     "network": 19,
+     "negotiation": 15,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 14,
+     "loyalty": 10,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0066",
+   "name": "Miguel Ángel Gómez",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Real Valladolid",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2021
+    },
+    {
+     "club": "Eldense",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://alicanteplaza.es/alicanteplaza/deportesalicante/miguel-angel-gomez-pone-fin-a-su-etapa-como-director-deportivo-del-eldense"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "ESP",
+     "FRA",
+     "POR",
+     "MAR",
+     "UKR"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "affordable",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 13,
+     "youth_focus": 15,
+     "experience_focus": 9,
+     "market_knowledge": 15,
+     "network": 12,
+     "negotiation": 14,
+     "risk_appetite": 11,
+     "squad_planning": 14,
+     "assertiveness": 11,
+     "loyalty": 13,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0067",
+   "name": "Fernando Hierro",
+   "nationality": "ESP",
+   "birth_year": 1968,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Spain (FA)",
+     "role": "sporting_director",
+     "from": 2007,
+     "to": 2011
+    },
+    {
+     "club": "Málaga",
+     "role": "director_of_football",
+     "from": 2011,
+     "to": 2012
+    },
+    {
+     "club": "Spain (FA)",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2018
+    },
+    {
+     "club": "Guadalajara (MEX)",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2024
+    },
+    {
+     "club": "Al-Nassr",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://www.ysscores.com/en/news/13785831/Temporary-Replacement-for-Hierro-at-Al-Nassr",
+    "https://en.wikipedia.org/wiki/Fernando_Hierro"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     25,
+     33
+    ],
+    "preferred_markets": [
+     "ESP",
+     "MEX",
+     "POR",
+     "BRA",
+     "ARG",
+     "KSA"
+    ],
+    "wanted_types": [
+     "leader",
+     "proven",
+     "character"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "passive"
+    ],
+    "sales_strategy": "case_by_case",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 12,
+     "data_focus": 7,
+     "youth_focus": 9,
+     "experience_focus": 19,
+     "market_knowledge": 14,
+     "network": 19,
+     "negotiation": 14,
+     "risk_appetite": 10,
+     "squad_planning": 14,
+     "assertiveness": 17,
+     "loyalty": 12,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0068",
+   "name": "Luis Campos",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Monaco",
+     "role": "director_of_football",
+     "from": 2013,
+     "to": 2016
+    },
+    {
+     "club": "Lille",
+     "role": "director_of_football",
+     "from": 2017,
+     "to": 2020
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://directoroffootball.com/directors/luis-campos/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "FRA",
+     "POR",
+     "BRA",
+     "ESP",
+     "GEO",
+     "ECU",
+     "CIV"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "dynamic",
+     "technical"
+    ],
+    "unwanted_types": [
+     "declining",
+     "passive"
+    ],
+    "sales_strategy": "clear_surplus",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 20,
+     "data_focus": 14,
+     "youth_focus": 18,
+     "experience_focus": 7,
+     "market_knowledge": 20,
+     "network": 19,
+     "negotiation": 16,
+     "risk_appetite": 17,
+     "squad_planning": 17,
+     "assertiveness": 17,
+     "loyalty": 13,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0069",
+   "name": "Florian Maurice",
+   "nationality": "FRA",
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lyon",
+     "role": "head_of_recruitment",
+     "from": 2014,
+     "to": 2020
+    },
+    {
+     "club": "Rennes",
+     "role": "technical_director",
+     "from": 2020,
+     "to": 2024
+    },
+    {
+     "club": "Nice",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://fr.wikipedia.org/wiki/Florian_Maurice"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "BEL",
+     "SEN",
+     "CIV",
+     "NED",
+     "CMR"
+    ],
+    "wanted_types": [
+     "technical",
+     "creative_attacker",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "declining",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 12,
+     "youth_focus": 16,
+     "experience_focus": 7,
+     "market_knowledge": 16,
+     "network": 15,
+     "negotiation": 14,
+     "risk_appetite": 13,
+     "squad_planning": 14,
+     "assertiveness": 11,
+     "loyalty": 13,
+     "ambition": 11
+    }
+   }
+  },
+  {
+   "director_id": "sd_0070",
+   "name": "Grégory Lorenzi",
+   "nationality": "FRA",
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Brest",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Lorenzi"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     27
+    ],
+    "preferred_markets": [
+     "FRA",
+     "BEL",
+     "MLI",
+     "SEN",
+     "SUI"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "affordable",
+     "team_player"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "high_wage"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 11,
+     "youth_focus": 12,
+     "experience_focus": 12,
+     "market_knowledge": 14,
+     "network": 13,
+     "negotiation": 18,
+     "risk_appetite": 9,
+     "squad_planning": 17,
+     "assertiveness": 14,
+     "loyalty": 16,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0071",
+   "name": "Matthieu Louis-Jean",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ENG",
+     "POR",
+     "CZE",
+     "BRA",
+     "BEL"
+    ],
+    "wanted_types": [
+     "technical",
+     "analytic_fit",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 16,
+     "youth_focus": 15,
+     "experience_focus": 8,
+     "market_knowledge": 17,
+     "network": 13,
+     "negotiation": 14,
+     "risk_appetite": 12,
+     "squad_planning": 14,
+     "assertiveness": 11,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0072",
+   "name": "Loïc Perrin",
+   "nationality": "FRA",
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Saint-Étienne",
+     "role": "coordinator",
+     "from": 2021,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://fr.wikipedia.org/wiki/Lo%C3%AFc_Perrin"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     25
+    ],
+    "preferred_markets": [
+     "FRA",
+     "BEL",
+     "SEN",
+     "SUI",
+     "CIV"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "character",
+     "leader"
+    ],
+    "unwanted_types": [
+     "disruptive",
+     "short_term"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 9,
+     "youth_focus": 18,
+     "experience_focus": 11,
+     "market_knowledge": 11,
+     "network": 12,
+     "negotiation": 11,
+     "risk_appetite": 7,
+     "squad_planning": 14,
+     "assertiveness": 12,
+     "loyalty": 20,
+     "ambition": 2
+    }
+   }
+  },
+  {
+   "director_id": "sd_0073",
+   "name": "David Weir",
+   "nationality": "SCO",
+   "birth_year": 1970,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Brighton & Hove Albion",
+     "role": "technical_director",
+     "from": 2022,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/David_Weir_(Scottish_footballer)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ENG",
+     "BEL",
+     "ARG",
+     "PAR",
+     "DEN",
+     "NED"
+    ],
+    "wanted_types": [
+     "athletic",
+     "high_potential",
+     "analytic_fit"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 17,
+     "youth_focus": 17,
+     "experience_focus": 5,
+     "market_knowledge": 16,
+     "network": 13,
+     "negotiation": 13,
+     "risk_appetite": 13,
+     "squad_planning": 15,
+     "assertiveness": 12,
+     "loyalty": 14,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0074",
+   "name": "Olivier Létang",
+   "nationality": "FRA",
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Reims",
+     "role": "general_director",
+     "from": 2006,
+     "to": 2012
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "role": "sporting_director",
+     "from": 2016,
+     "to": 2017
+    },
+    {
+     "club": "Rennes",
+     "role": "president",
+     "from": 2018,
+     "to": 2020
+    }
+   ],
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Olivier_L%C3%A9tang"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     29
+    ],
+    "preferred_markets": [
+     "FRA",
+     "BEL",
+     "ENG",
+     "POR",
+     "TUR"
+    ],
+    "wanted_types": [
+     "proven",
+     "leader",
+     "resale"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 14,
+     "data_focus": 10,
+     "youth_focus": 12,
+     "experience_focus": 15,
+     "market_knowledge": 15,
+     "network": 17,
+     "negotiation": 19,
+     "risk_appetite": 11,
+     "squad_planning": 16,
+     "assertiveness": 19,
+     "loyalty": 15,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0075",
+   "name": "Leonardo",
+   "nationality": "BRA",
+   "birth_year": 1969,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "AC Milan",
+     "role": "technical_director",
+     "from": 2008,
+     "to": 2009
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "role": "director_of_football",
+     "from": 2011,
+     "to": 2013
+    },
+    {
+     "club": "AC Milan",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_Ara%C3%BAjo"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     22,
+     31
+    ],
+    "preferred_markets": [
+     "BRA",
+     "ITA",
+     "FRA",
+     "ARG",
+     "ESP"
+    ],
+    "wanted_types": [
+     "world_class",
+     "technical",
+     "proven"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "passive"
+    ],
+    "sales_strategy": "case_by_case",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 6,
+     "youth_focus": 9,
+     "experience_focus": 18,
+     "market_knowledge": 17,
+     "network": 20,
+     "negotiation": 14,
+     "risk_appetite": 17,
+     "squad_planning": 13,
+     "assertiveness": 16,
+     "loyalty": 8,
+     "ambition": 17
+    }
+   }
+  },
+  {
+   "director_id": "sd_0076",
+   "name": "Antero Henrique",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "FC Porto",
+     "role": "director_of_football",
+     "from": null,
+     "to": 2016
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2019
+    }
+   ],
+   "sources": [
+    "https://qsl.qa/en/news/qatar-stars-league-appoints-antero-henrique-sporting-director"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     28
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "ARG",
+     "COL",
+     "FRA",
+     "QAT"
+    ],
+    "wanted_types": [
+     "technical",
+     "proven",
+     "resale"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 9,
+     "youth_focus": 10,
+     "experience_focus": 15,
+     "market_knowledge": 19,
+     "network": 20,
+     "negotiation": 18,
+     "risk_appetite": 15,
+     "squad_planning": 13,
+     "assertiveness": 16,
+     "loyalty": 13,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0077",
+   "name": "Juninho Pernambucano",
+   "nationality": "BRA",
+   "birth_year": 1975,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Lyon",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2021
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Juninho_Pernambucano"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "BRA",
+     "FRA",
+     "POR",
+     "ARG",
+     "NED"
+    ],
+    "wanted_types": [
+     "playmaker",
+     "technical",
+     "intelligent"
+    ],
+    "unwanted_types": [
+     "one_dimensional",
+     "low_work_rate"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 7,
+     "youth_focus": 15,
+     "experience_focus": 11,
+     "market_knowledge": 14,
+     "network": 14,
+     "negotiation": 11,
+     "risk_appetite": 13,
+     "squad_planning": 13,
+     "assertiveness": 13,
+     "loyalty": 16,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0078",
+   "name": "Earnest Stewart",
+   "nationality": "USA",
+   "birth_year": 1969,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "VVV-Venlo",
+     "role": "technical_director",
+     "from": 2005,
+     "to": 2006
+    },
+    {
+     "club": "NAC Breda",
+     "role": "technical_director",
+     "from": 2006,
+     "to": 2010
+    },
+    {
+     "club": "AZ Alkmaar",
+     "role": "director_of_football",
+     "from": 2010,
+     "to": 2015
+    },
+    {
+     "club": "Philadelphia Union",
+     "role": "sporting_director",
+     "from": 2015,
+     "to": 2018
+    },
+    {
+     "club": "USA (FA)",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2023
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Earnie_Stewart"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "NED",
+     "USA",
+     "BEL",
+     "MAR",
+     "DEN",
+     "NOR"
+    ],
+    "wanted_types": [
+     "technical",
+     "high_potential",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 16,
+     "youth_focus": 16,
+     "experience_focus": 9,
+     "market_knowledge": 16,
+     "network": 14,
+     "negotiation": 15,
+     "risk_appetite": 10,
+     "squad_planning": 17,
+     "assertiveness": 12,
+     "loyalty": 14,
+     "ambition": 11
+    }
+   },
+   "also": [
+    "Earnie Stewart"
+   ]
+  },
+  {
+   "director_id": "sd_0079",
+   "name": "Max Huiberts",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "AZ Alkmaar",
+     "role": "director_of_football",
+     "from": 2015,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://nos.nl/artikel/2615454-na-drie-decennia-vertrekt-huiberts-door-voordeur-az-heeft-goedgevulde-bankrekening"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     22
+    ],
+    "preferred_markets": [
+     "NED",
+     "DEN",
+     "NOR",
+     "SWE",
+     "BEL",
+     "JPN"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "homegrown",
+     "resale"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 17,
+     "youth_focus": 19,
+     "experience_focus": 4,
+     "market_knowledge": 15,
+     "network": 13,
+     "negotiation": 18,
+     "risk_appetite": 9,
+     "squad_planning": 17,
+     "assertiveness": 11,
+     "loyalty": 19,
+     "ambition": 5
+    }
+   }
+  },
+  {
+   "director_id": "sd_0080",
+   "name": "Marcel Brands",
+   "nationality": "NED",
+   "birth_year": 1962,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "RKC Waalwijk",
+     "role": "technical_director",
+     "from": 1997,
+     "to": 2005
+    },
+    {
+     "club": "AZ Alkmaar",
+     "role": "technical_director",
+     "from": 2005,
+     "to": 2010
+    },
+    {
+     "club": "PSV Eindhoven",
+     "role": "technical_director",
+     "from": 2010,
+     "to": 2018
+    },
+    {
+     "club": "Everton",
+     "role": "director_of_football",
+     "from": 2018,
+     "to": 2021
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Marcel_Brands"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     27
+    ],
+    "preferred_markets": [
+     "NED",
+     "BEL",
+     "MEX",
+     "BRA",
+     "DEN",
+     "ENG"
+    ],
+    "wanted_types": [
+     "balanced_squad",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "injury_prone"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 11,
+     "youth_focus": 15,
+     "experience_focus": 12,
+     "market_knowledge": 16,
+     "network": 16,
+     "negotiation": 16,
+     "risk_appetite": 9,
+     "squad_planning": 18,
+     "assertiveness": 15,
+     "loyalty": 16,
+     "ambition": 7
+    }
+   }
+  },
+  {
+   "director_id": "sd_0081",
+   "name": "John de Jong",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "PSV Eindhoven",
+     "role": "technical_director",
+     "from": 2018,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://www.fcupdate.nl/voetbalnieuws/2024/01/john-de-jong-vindt-anderhalf-jaar-na-psv-vertrek-nieuwe-baan"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     23
+    ],
+    "preferred_markets": [
+     "NED",
+     "GER",
+     "BEL",
+     "ENG",
+     "FRA"
+    ],
+    "wanted_types": [
+     "technical",
+     "high_potential",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 11,
+     "youth_focus": 17,
+     "experience_focus": 7,
+     "market_knowledge": 14,
+     "network": 13,
+     "negotiation": 12,
+     "risk_appetite": 11,
+     "squad_planning": 14,
+     "assertiveness": 11,
+     "loyalty": 16,
+     "ambition": 8
+    }
+   }
+  },
+  {
+   "director_id": "sd_0082",
+   "name": "Sven Mislintat",
+   "nationality": "GER",
+   "birth_year": 1972,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Borussia Dortmund",
+     "role": "chief_scout",
+     "from": 2006,
+     "to": 2017
+    },
+    {
+     "club": "Arsenal",
+     "role": "chief_scout",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "VfB Stuttgart",
+     "role": "sporting_director",
+     "from": 2019,
+     "to": 2022
+    },
+    {
+     "club": "Ajax",
+     "role": "director_of_football",
+     "from": 2023,
+     "to": 2023
+    },
+    {
+     "club": "Borussia Dortmund",
+     "role": "technical_director",
+     "from": 2024,
+     "to": 2025
+    },
+    {
+     "club": "Fortuna Düsseldorf",
+     "role": "sport_board",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://www.sport1.de/news/fussball/2-bundesliga/2026/05/aus-von-sven-mislintat-bei-absteiger-besiegelt"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "JPN",
+     "CRO",
+     "POL",
+     "BEL",
+     "CGO"
+    ],
+    "wanted_types": [
+     "unknown_talent",
+     "athletic",
+     "technical"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 20,
+     "data_focus": 18,
+     "youth_focus": 18,
+     "experience_focus": 3,
+     "market_knowledge": 18,
+     "network": 14,
+     "negotiation": 12,
+     "risk_appetite": 19,
+     "squad_planning": 12,
+     "assertiveness": 16,
+     "loyalty": 6,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0083",
+   "name": "Frank Arnesen",
+   "nationality": "DEN",
+   "birth_year": 1956,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "PSV Eindhoven",
+     "role": "director_of_football",
+     "from": 1994,
+     "to": 2004
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "role": "director_of_football",
+     "from": 2004,
+     "to": 2005
+    },
+    {
+     "club": "Chelsea",
+     "role": "director_of_football",
+     "from": 2005,
+     "to": 2010
+    },
+    {
+     "club": "Hamburger SV",
+     "role": "sporting_director",
+     "from": 2011,
+     "to": 2013
+    },
+    {
+     "club": "PAOK",
+     "role": "sporting_director",
+     "from": 2015,
+     "to": 2016
+    },
+    {
+     "club": "Feyenoord",
+     "role": "sporting_director",
+     "from": null,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Frank_Arnesen"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     16,
+     22
+    ],
+    "preferred_markets": [
+     "NED",
+     "DEN",
+     "BRA",
+     "ENG",
+     "BEL",
+     "NOR"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "homegrown",
+     "technical"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "declining"
+    ],
+    "sales_strategy": "loan_pathway",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 6,
+     "youth_focus": 19,
+     "experience_focus": 6,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 14,
+     "risk_appetite": 12,
+     "squad_planning": 15,
+     "assertiveness": 13,
+     "loyalty": 11,
+     "ambition": 7
+    }
+   }
+  },
+  {
+   "director_id": "sd_0084",
+   "name": "Marc Overmars",
+   "nationality": "NED",
+   "birth_year": 1973,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Ajax",
+     "role": "director_of_football",
+     "from": 2012,
+     "to": 2022
+    },
+    {
+     "club": "Royal Antwerp",
+     "role": "director_of_football",
+     "from": 2022,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marc_Overmars",
+    "https://directoroffootball.com/director-index/"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "NED",
+     "BEL",
+     "BRA",
+     "DEN",
+     "ARG",
+     "MEX"
+    ],
+    "wanted_types": [
+     "technical",
+     "dynamic",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "declining",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 8,
+     "youth_focus": 19,
+     "experience_focus": 7,
+     "market_knowledge": 15,
+     "network": 15,
+     "negotiation": 20,
+     "risk_appetite": 10,
+     "squad_planning": 15,
+     "assertiveness": 14,
+     "loyalty": 13,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0085",
+   "name": "Peter Verbeke",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "KAA Gent",
+     "role": "sporting_director",
+     "from": null,
+     "to": 2020
+    },
+    {
+     "club": "Anderlecht",
+     "role": "sporting_director",
+     "from": 2020,
+     "to": 2023
+    },
+    {
+     "club": "Anderlecht",
+     "role": "academy_director",
+     "from": 2023,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://www.rsca.be/en/news/peter-verbeke-chooses-new-challenge"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "BEL",
+     "DEN",
+     "FRA",
+     "NOR",
+     "NED",
+     "CZE"
+    ],
+    "wanted_types": [
+     "analytic_fit",
+     "undervalued",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "expensive_star",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 19,
+     "youth_focus": 17,
+     "experience_focus": 6,
+     "market_knowledge": 15,
+     "network": 12,
+     "negotiation": 13,
+     "risk_appetite": 11,
+     "squad_planning": 15,
+     "assertiveness": 11,
+     "loyalty": 14,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0086",
+   "name": "Michael Zorc",
+   "nationality": "GER",
+   "birth_year": 1962,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Borussia Dortmund",
+     "role": "sporting_director",
+     "from": 2005,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael_Zorc"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "GER",
+     "ENG",
+     "FRA",
+     "USA",
+     "POL",
+     "NOR",
+     "BEL"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "technical",
+     "resale"
+    ],
+    "unwanted_types": [
+     "declining",
+     "passive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 19,
+     "data_focus": 15,
+     "youth_focus": 19,
+     "experience_focus": 10,
+     "market_knowledge": 18,
+     "network": 18,
+     "negotiation": 17,
+     "risk_appetite": 13,
+     "squad_planning": 20,
+     "assertiveness": 18,
+     "loyalty": 17,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0087",
+   "name": "Ralf Rangnick",
+   "nationality": "GER",
+   "birth_year": 1958,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "RB Leipzig",
+     "role": "director_of_football",
+     "from": 2012,
+     "to": 2019
+    },
+    {
+     "club": "Red Bull Salzburg",
+     "role": "director_of_football",
+     "from": 2012,
+     "to": 2015
+    },
+    {
+     "club": "Lokomotiv Moscow",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2021
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ralf_Rangnick",
+    "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/rangnick-extends-austria-deal-to-2028-amid-ac-milan-interest-2026-06-13"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     17,
+     23
+    ],
+    "preferred_markets": [
+     "GER",
+     "AUT",
+     "FRA",
+     "DEN",
+     "MLI",
+     "GUI",
+     "BRA"
+    ],
+    "wanted_types": [
+     "pressing",
+     "athletic",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "low_work_rate",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 19,
+     "data_focus": 16,
+     "youth_focus": 19,
+     "experience_focus": 2,
+     "market_knowledge": 17,
+     "network": 16,
+     "negotiation": 14,
+     "risk_appetite": 15,
+     "squad_planning": 20,
+     "assertiveness": 20,
+     "loyalty": 9,
+     "ambition": 14
+    }
+   }
+  },
+  {
+   "director_id": "sd_0088",
+   "name": "Txiki Begiristain",
+   "nationality": "ESP",
+   "birth_year": 1964,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Barcelona",
+     "role": "director_of_football",
+     "from": 2003,
+     "to": 2010
+    },
+    {
+     "club": "Manchester City",
+     "role": "director_of_football",
+     "from": 2012,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Txiki_Begiristain"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     21,
+     27
+    ],
+    "preferred_markets": [
+     "ESP",
+     "POR",
+     "BRA",
+     "ENG",
+     "GER",
+     "NED"
+    ],
+    "wanted_types": [
+     "technical",
+     "intelligent",
+     "versatile"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "one_dimensional"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 14,
+     "youth_focus": 12,
+     "experience_focus": 14,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 17,
+     "risk_appetite": 7,
+     "squad_planning": 20,
+     "assertiveness": 17,
+     "loyalty": 19,
+     "ambition": 5
+    }
+   }
+  },
+  {
+   "director_id": "sd_0089",
+   "name": "Michael Reschke",
+   "nationality": "GER",
+   "birth_year": 1957,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Bayer Leverkusen",
+     "role": "squad_manager",
+     "from": 2004,
+     "to": 2014
+    },
+    {
+     "club": "Bayern Munich",
+     "role": "technical_director",
+     "from": 2014,
+     "to": 2017
+    },
+    {
+     "club": "VfB Stuttgart",
+     "role": "sport_board",
+     "from": 2017,
+     "to": 2019
+    },
+    {
+     "club": "Schalke 04",
+     "role": "technical_director",
+     "from": 2019,
+     "to": 2020
+    }
+   ],
+   "sources": [
+    "https://de.wikipedia.org/wiki/Michael_Reschke"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "GER",
+     "FRA",
+     "BRA",
+     "BEL",
+     "CHI",
+     "ARG"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "undervalued",
+     "contract_chance"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 9,
+     "youth_focus": 14,
+     "experience_focus": 10,
+     "market_knowledge": 18,
+     "network": 19,
+     "negotiation": 15,
+     "risk_appetite": 15,
+     "squad_planning": 13,
+     "assertiveness": 11,
+     "loyalty": 13,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0090",
+   "name": "Paul Mitchell",
+   "nationality": "ENG",
+   "birth_year": 1981,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Southampton",
+     "role": "head_of_recruitment",
+     "from": 2012,
+     "to": 2014
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "role": "head_of_recruitment",
+     "from": 2014,
+     "to": 2016
+    },
+    {
+     "club": "RB Leipzig",
+     "role": "head_of_recruitment",
+     "from": 2018,
+     "to": 2020
+    },
+    {
+     "club": "Monaco",
+     "role": "sporting_director",
+     "from": 2020,
+     "to": 2023
+    },
+    {
+     "club": "Newcastle United",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://directoroffootball.com/director-index/",
+    "https://en.wikipedia.org/wiki/Paul_Mitchell_(footballer,_born_1981)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "FRA",
+     "ENG",
+     "BEL",
+     "NED",
+     "GER",
+     "DEN",
+     "JPN"
+    ],
+    "wanted_types": [
+     "athletic",
+     "high_potential",
+     "analytic_fit"
+    ],
+    "unwanted_types": [
+     "declining",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 18,
+     "youth_focus": 15,
+     "experience_focus": 6,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 13,
+     "risk_appetite": 14,
+     "squad_planning": 16,
+     "assertiveness": 17,
+     "loyalty": 7,
+     "ambition": 17
+    }
+   }
+  },
+  {
+   "director_id": "sd_0091",
+   "name": "Dougie Freedman",
+   "nationality": "SCO",
+   "birth_year": 1974,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Crystal Palace",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2025
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dougie_Freedman"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "ENG",
+     "FRA",
+     "ESP",
+     "COL",
+     "GER",
+     "IRL"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "affordable",
+     "dynamic"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 12,
+     "youth_focus": 14,
+     "experience_focus": 9,
+     "market_knowledge": 16,
+     "network": 15,
+     "negotiation": 17,
+     "risk_appetite": 12,
+     "squad_planning": 15,
+     "assertiveness": 14,
+     "loyalty": 14,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0092",
+   "name": "Dan Ashworth",
+   "nationality": "ENG",
+   "birth_year": 1971,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "West Bromwich Albion",
+     "role": "technical_director",
+     "from": 2007,
+     "to": 2012
+    },
+    {
+     "club": "England (FA)",
+     "role": "technical_director",
+     "from": 2012,
+     "to": 2018
+    },
+    {
+     "club": "Brighton & Hove Albion",
+     "role": "technical_director",
+     "from": 2019,
+     "to": 2022
+    },
+    {
+     "club": "Newcastle United",
+     "role": "sporting_director",
+     "from": 2022,
+     "to": 2024
+    },
+    {
+     "club": "Manchester United",
+     "role": "sporting_director",
+     "from": 2024,
+     "to": 2024
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dan_Ashworth"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ENG",
+     "ECU",
+     "BEL",
+     "DEN",
+     "NED",
+     "ARG"
+    ],
+    "wanted_types": [
+     "balanced_squad",
+     "high_potential",
+     "homegrown"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "high_wage"
+    ],
+    "sales_strategy": "planned_renewal",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 17,
+     "youth_focus": 18,
+     "experience_focus": 7,
+     "market_knowledge": 15,
+     "network": 16,
+     "negotiation": 13,
+     "risk_appetite": 8,
+     "squad_planning": 20,
+     "assertiveness": 13,
+     "loyalty": 9,
+     "ambition": 13
+    }
+   }
+  },
+  {
+   "director_id": "sd_0093",
+   "name": "Steve Hitchen",
+   "nationality": null,
+   "birth_year": 1976,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Tottenham Hotspur",
+     "role": "chief_scout",
+     "from": 2017,
+     "to": 2022
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Steve_Hitchen"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     25
+    ],
+    "preferred_markets": [
+     "FRA",
+     "NED",
+     "BEL",
+     "ENG",
+     "ESP",
+     "DEN"
+    ],
+    "wanted_types": [
+     "technical",
+     "versatile",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "case_by_case",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 11,
+     "youth_focus": 13,
+     "experience_focus": 9,
+     "market_knowledge": 17,
+     "network": 15,
+     "negotiation": 13,
+     "risk_appetite": 11,
+     "squad_planning": 13,
+     "assertiveness": 11,
+     "loyalty": 14,
+     "ambition": 9
+    }
+   }
+  },
+  {
+   "director_id": "sd_0094",
+   "name": "Les Reed",
+   "nationality": "ENG",
+   "birth_year": 1952,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "England (FA)",
+     "role": "technical_director",
+     "from": 2002,
+     "to": 2004
+    },
+    {
+     "club": "Fulham",
+     "role": "director_of_football",
+     "from": 2007,
+     "to": 2008
+    },
+    {
+     "club": "Southampton",
+     "role": "director_of_football",
+     "from": 2010,
+     "to": 2018
+    },
+    {
+     "club": "England (FA)",
+     "role": "technical_director",
+     "from": 2019,
+     "to": 2020
+    },
+    {
+     "club": "Wrexham",
+     "role": "adviser",
+     "from": 2021,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Les_Reed_(football_manager)"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     16,
+     23
+    ],
+    "preferred_markets": [
+     "ENG",
+     "NED",
+     "JPN",
+     "SCO",
+     "WAL",
+     "AUT"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "high_potential",
+     "adaptable"
+    ],
+    "unwanted_types": [
+     "short_term",
+     "expensive_star"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 15,
+     "youth_focus": 20,
+     "experience_focus": 6,
+     "market_knowledge": 13,
+     "network": 13,
+     "negotiation": 13,
+     "risk_appetite": 9,
+     "squad_planning": 18,
+     "assertiveness": 13,
+     "loyalty": 16,
+     "ambition": 4
+    }
+   }
+  },
+  {
+   "director_id": "sd_0095",
+   "name": "Rui Pedro Braz",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Benfica",
+     "role": "sporting_director",
+     "from": 2021,
+     "to": 2025
+    },
+    {
+     "club": "Al-Ahli",
+     "role": "sporting_director",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://www.abola.pt/noticias/rui-pedro-braz-saida-al-ahli-2026090807014301699",
+    "https://en.alahlifc.sa/news/al-ahli-appoints-rui-pedro-braz-as-sporting-director"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     20,
+     28
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "ARG",
+     "URU",
+     "DEN",
+     "KSA"
+    ],
+    "wanted_types": [
+     "technical",
+     "proven",
+     "resale"
+    ],
+    "unwanted_types": [
+     "passive",
+     "one_dimensional"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "elite",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 11,
+     "youth_focus": 12,
+     "experience_focus": 14,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 16,
+     "risk_appetite": 15,
+     "squad_planning": 13,
+     "assertiveness": 13,
+     "loyalty": 12,
+     "ambition": 15
+    }
+   }
+  },
+  {
+   "director_id": "sd_0096",
+   "name": "Frederico Varandas",
+   "nationality": "POR",
+   "birth_year": 1979,
+   "fl27_person_id": null,
+   "career_history": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frederico_Varandas"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     24
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "DEN",
+     "ESP",
+     "SWE"
+    ],
+    "wanted_types": [
+     "homegrown",
+     "high_potential",
+     "resale"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "disruptive"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "stay",
+    "values_1_to_20": {
+     "talent_eye": 13,
+     "data_focus": 12,
+     "youth_focus": 18,
+     "experience_focus": 9,
+     "market_knowledge": 13,
+     "network": 14,
+     "negotiation": 17,
+     "risk_appetite": 9,
+     "squad_planning": 17,
+     "assertiveness": 19,
+     "loyalty": 20,
+     "ambition": 1
+    }
+   }
+  },
+  {
+   "director_id": "sd_0097",
+   "name": "Luís Gonçalves",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "FC Porto",
+     "role": "director_of_football",
+     "from": 2016,
+     "to": null
+    }
+   ],
+   "sources": [
+    "https://www.rtp.pt/noticias/futebol-nacional/luis-goncalves-lidera-o-futebol-do-fc-porto_d944536"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     19,
+     26
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "COL",
+     "ARG",
+     "MEX"
+    ],
+    "wanted_types": [
+     "technical",
+     "high_potential",
+     "contract_chance"
+    ],
+    "unwanted_types": [
+     "passive",
+     "high_wage"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 16,
+     "data_focus": 8,
+     "youth_focus": 14,
+     "experience_focus": 11,
+     "market_knowledge": 16,
+     "network": 16,
+     "negotiation": 16,
+     "risk_appetite": 14,
+     "squad_planning": 12,
+     "assertiveness": 15,
+     "loyalty": 18,
+     "ambition": 6
+    }
+   }
+  },
+  {
+   "director_id": "sd_0098",
+   "name": "Carlos Freitas",
+   "nationality": null,
+   "birth_year": null,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Sporting CP",
+     "role": "sporting_director",
+     "from": null,
+     "to": null
+    },
+    {
+     "club": "Fiorentina",
+     "role": "sporting_director",
+     "from": 2017,
+     "to": 2019
+    }
+   ],
+   "sources": [
+    "https://www.record.pt/internacional/paises/italia/fiorentina/detalhe/carlos-freitas-sai-da-fiorentina-no-final-da-epoca"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     23,
+     31
+    ],
+    "preferred_markets": [
+     "POR",
+     "BRA",
+     "ITA",
+     "GRE",
+     "FRA",
+     "ARG"
+    ],
+    "wanted_types": [
+     "affordable",
+     "proven",
+     "contract_chance"
+    ],
+    "unwanted_types": [
+     "high_wage",
+     "injury_prone"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "any",
+    "values_1_to_20": {
+     "talent_eye": 15,
+     "data_focus": 7,
+     "youth_focus": 9,
+     "experience_focus": 17,
+     "market_knowledge": 17,
+     "network": 18,
+     "negotiation": 17,
+     "risk_appetite": 11,
+     "squad_planning": 13,
+     "assertiveness": 12,
+     "loyalty": 10,
+     "ambition": 10
+    }
+   }
+  },
+  {
+   "director_id": "sd_0099",
+   "name": "Nicolas Burdisso",
+   "nationality": "ARG",
+   "birth_year": 1981,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Boca Juniors",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "Fiorentina",
+     "role": "technical_director",
+     "from": 2021,
+     "to": 2024
+    },
+    {
+     "club": "Monza",
+     "role": "sporting_director",
+     "from": 2025,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Burdisso"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ARG",
+     "ITA",
+     "URU",
+     "PAR",
+     "COL",
+     "BRA"
+    ],
+    "wanted_types": [
+     "high_potential",
+     "technical_defender",
+     "character"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "sell_at_peak",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 17,
+     "data_focus": 9,
+     "youth_focus": 15,
+     "experience_focus": 9,
+     "market_knowledge": 16,
+     "network": 15,
+     "negotiation": 12,
+     "risk_appetite": 13,
+     "squad_planning": 14,
+     "assertiveness": 13,
+     "loyalty": 14,
+     "ambition": 12
+    }
+   }
+  },
+  {
+   "director_id": "sd_0100",
+   "name": "Pablo Longoria",
+   "nationality": "ESP",
+   "birth_year": 1986,
+   "fl27_person_id": null,
+   "career_history": [
+    {
+     "club": "Valencia",
+     "role": "sporting_director",
+     "from": 2018,
+     "to": 2019
+    },
+    {
+     "club": "Marseille",
+     "role": "sporting_director",
+     "from": 2020,
+     "to": 2021
+    },
+    {
+     "club": "Marseille",
+     "role": "president",
+     "from": 2021,
+     "to": 2026
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pablo_Longoria",
+    "https://442.perfil.com/noticias/futbol/river-confirmo-que-pablo-longoria-seguira-en-2027-el-respaldo-de-francescoli-y-su-funcion-en-el-club.phtml"
+   ],
+   "simulation_profile": {
+    "preferred_age": [
+     18,
+     25
+    ],
+    "preferred_markets": [
+     "ARG",
+     "FRA",
+     "ESP",
+     "ITA",
+     "BRA",
+     "URU",
+     "COL"
+    ],
+    "wanted_types": [
+     "undervalued",
+     "resale",
+     "high_potential"
+    ],
+    "unwanted_types": [
+     "passive",
+     "declining"
+    ],
+    "sales_strategy": "opportunistic",
+    "career_goal": "top",
+    "values_1_to_20": {
+     "talent_eye": 18,
+     "data_focus": 14,
+     "youth_focus": 12,
+     "experience_focus": 11,
+     "market_knowledge": 20,
+     "network": 18,
+     "negotiation": 16,
+     "risk_appetite": 19,
+     "squad_planning": 12,
+     "assertiveness": 16,
+     "loyalty": 11,
+     "ambition": 14
+    }
+   }
+  }
+ ]
+}

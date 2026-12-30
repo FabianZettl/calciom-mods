@@ -1,0 +1,16 @@
+[paket]
+id = "echte-sportdirektoren"
+name = "Real sporting directors"
+name_de = "Echte Sportdirektoren"
+art = "vereine"
+gruppe = "clubs"
+pflicht = true
+version = "1.0.0"
+autor = "Fabian Zettl"
+lizenz = "Private use only. Names and career facts from public sources, linked per person. No game files."
+lizenz_de = "Nur zum privaten Gebrauch. Namen und Laufbahnen aus öffentlichen Quellen, je Person verlinkt. Keine Spieldateien."
+calciom = ">=2.4.1"
+beschreibung = "100 real sporting directors with their club. How they work in the game is made up: invented game values, not a rating of or a statement by the real person."
+beschreibung_de = "100 echte Sportdirektoren mit ihrem Verein. Wie sie im Spiel arbeiten, ist ausgedacht: erfundene Spielwerte, keine Bewertung und keine Aussage der realen Person."
+hinweis = "Contains names of real people, as of 29 Dec 2026. All values and preferences are invented game values for CalcioM. They are not ratings of, or statements by, the real people."
+hinweis_de = "Enthält Namen echter Personen, Stand 29.12.2026. Alle Werte und Vorlieben sind für CalcioM erfundene Spielwerte. Sie sind keine Bewertung und keine Aussage der realen Personen."
